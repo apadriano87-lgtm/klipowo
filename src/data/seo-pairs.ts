@@ -6,6 +6,12 @@ const pairs = [
   ['napisy-do-youtube-shorts', 'add-subtitles-to-youtube-shorts'],
   ['submagic-cena', 'submagic-pricing-plans'],
   ['submagic-opinie', 'submagic-review-2026'],
+  ['jak-dodac-napisy-do-filmu-na-telefonie', 'how-to-add-captions-to-a-video-on-iphone'],
+  ['jak-dodac-napisy-do-rolki-na-facebooku', 'how-to-add-captions-to-facebook-reels'],
+  ['jak-dodac-napisy-w-capcut', 'how-to-add-captions-in-capcut-without-pro'],
+  ['jak-przetlumaczyc-napisy-z-angielskiego-na-polski', 'how-to-translate-captions-on-tiktok'],
+  ['jak-przerobic-film-na-shorts', 'how-to-make-shorts-from-a-long-video'],
+  ['jak-zrobic-napisy-do-filmu-ai', 'how-to-burn-captions-into-video'],
 ] as const;
 
 export function pathsForSlug(slug: string) {
