@@ -1,0 +1,77 @@
+---
+import PostLayout from '../../../components/PostLayout.astro';
+import { getPost } from '../../../data/site';
+
+const post = getPost('hooks');
+const captions = getPost('captions');
+---
+
+<PostLayout lang="en" post={post}>
+  <p>
+    The first three seconds are not a title sequence. They are the only sentence someone sees before a thumb moves on.
+    Below are five shapes you can say out loud and put on screen as the first caption.
+    The lines are samples. Rewrite them in your own topic. They are not results from anyone’s account.
+  </p>
+
+  <h2 id="result">1. The result, before the story</h2>
+  <p>Start with what is at the end, not with the journey.</p>
+  <p><span class="tag">Example</span> to rewrite</p>
+  <blockquote>This week of filming fits on one sheet of paper.</blockquote>
+  <p>
+    The weaker open is “Today I’m going to tell you how I plan my content”. The viewer gets the thing before you ask for their time.
+    That does not promise they will stay. It gives them a reason to stay one more second. A second is the whole window you actually have.
+  </p>
+
+  <h2 id="contradict">2. Contradict a habit</h2>
+  <p><span class="tag">Example</span> to rewrite</p>
+  <blockquote>Don’t open a short by saying hello.</blockquote>
+  <p>
+    Then you explain what to do instead of “hey”. The first caption is a cut or an instruction, not the cold open of a show.
+    If you can delete the first sentence and the video still makes sense, that sentence was a runway.
+  </p>
+
+  <h2 id="list">3. A list with a number</h2>
+  <p><span class="tag">Example</span> to rewrite</p>
+  <blockquote>Three things that wreck AI captions.</blockquote>
+  <p>
+    The number is a contract: the viewer knows when the video ends. Keep it. If you say three, don’t add a fourth in the last second.
+    A list with nothing inside it is bait. Shorter, and actually three, is better.
+  </p>
+
+  <h2 id="mistake">4. A mistake someone is making right now</h2>
+  <p><span class="tag">Example</span> to rewrite</p>
+  <blockquote>If the type sits at the bottom, TikTok covers it.</blockquote>
+  <p>
+    A specific mistake beats “avoid these mistakes”. The viewer checks their own video in their head. They either have the problem, or they swipe.
+    Both outcomes are fair. A vague warning is not.
+  </p>
+
+  <h2 id="question">5. A question this video actually answers</h2>
+  <p><span class="tag">Example</span> to rewrite</p>
+  <blockquote>CapCut, or a separate editor for captions?</blockquote>
+  <p>
+    A question you never answer in this clip is bait. A question you answer a moment later is a table of contents.
+    People stay because the answer is in this file, not in a “part two” you never promised.
+  </p>
+
+  <h2 id="onscreen">The first caption is that sentence</h2>
+  <p>
+    Someone with the sound off never hears the hook if it isn’t on screen. Big type, one idea, the middle of the frame.
+    The rest of the video can be denser. The practical path through the editor is in <a href={captions.en.path}>{captions.en.title}</a>.
+  </p>
+
+  <h2 id="dont">What we won’t do here</h2>
+  <ul>
+    <li>We won’t write “the algorithm hates this”. We don’t know that.</li>
+    <li>We won’t open with “nobody will tell you this” and then repeat the first page of a help doc.</li>
+    <li>We won’t drop view-count percentages we don’t have. “I grew a few hundred percent” with no account to show is a bluff. There are no numbers like that on this page.</li>
+    <li>We won’t bury the first word under louder music. A person loses it, and so does the transcript.</li>
+  </ul>
+
+  <h2 id="exercise">An exercise on your last video</h2>
+  <p>
+    Take your last short. Write down the first sentence. If you could have said it only after second three and nothing would be lost, it was not a hook. It was a runway.
+    Cut the runway. Keep the sentence that carries a thing, or that points at a specific mistake.
+  </p>
+  <p>Then put that sentence on screen as the first caption, not as a quiet intro under a track.</p>
+</PostLayout>

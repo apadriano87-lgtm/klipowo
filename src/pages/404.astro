@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import { pages } from '../data/site';
+import { ui } from '../i18n/ui';
+
+const pl = ui.pl;
+const en = ui.en;
+---
+
+<Base
+  lang="pl"
+  title="Nie ma tej strony — Klipowo"
+  description="Ten adres nie istnieje na Klipowo."
+  pathPl={pages.home.pl}
+  pathEn={pages.home.en}
+  current="none"
+  noindex
+>
+  <div class="wrap not-found">
+    <section lang="pl">
+      <h1>{pl.notFoundTitle}</h1>
+      <p class="lead">{pl.notFoundText}</p>
+      <a class="btn" href={pages.home.pl}>{pl.home}</a>
+    </section>
+    <section lang="en">
+      <h2>{en.notFoundTitle}</h2>
+      <p class="lead">{en.notFoundText}</p>
+      <a class="btn ghost" href={pages.home.en}>{en.home}</a>
+    </section>
+  </div>
+</Base>

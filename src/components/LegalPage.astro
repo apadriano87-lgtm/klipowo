@@ -1,0 +1,88 @@
+---
+import { CONTACT_EMAIL, CONTENT_UPDATED, PUBLISHER_ADDRESS, PUBLISHER_NAME } from '../config';
+import { pages, type Lang } from '../data/site';
+import { legalCopy } from '../i18n/legal';
+import { formatDate } from '../lib/format';
+import Base from '../layouts/Base.astro';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = legalCopy(lang);
+const publishedName = PUBLISHER_NAME.trim();
+const publishedAddress = PUBLISHER_ADDRESS.trim();
+---
+
+<Base
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  pathPl={pages.legal.pl}
+  pathEn={pages.legal.en}
+  current="legal"
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{t.kicker}</p>
+      <h1>{t.h1}</h1>
+      <p class="meta-line">
+        {t.updatedLabel}: <time datetime={CONTENT_UPDATED}>{formatDate(CONTENT_UPDATED, lang)}</time>
+      </p>
+      <p class="fine">{t.disclaimer}</p>
+    </header>
+    <div class="stack">
+      <section>
+        <h2>{lang === 'pl' ? 'Wydawca' : 'Publisher'}</h2>
+        <p>{t.publisherLead}</p>
+        {
+          publishedName && publishedAddress ? (
+            <p>
+              {publishedName}
+              <br />
+              {publishedAddress}
+            </p>
+          ) : (
+            <p class="publisher-note">{t.publisherMissing}</p>
+          )
+        }
+        <p>
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        </p>
+      </section>
+      {
+        t.sections.map((section) => (
+          <section id={section.id}>
+            <h2>{section.h2}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p>
+                {paragraph.split('{{email}}').map((part, index, all) => (
+                  <span>
+                    {part}
+                    {index < all.length - 1 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}
+                  </span>
+                ))}
+              </p>
+            ))}
+            {'links' in section && section.links && (
+              <p>
+                {section.links.map((link) => (
+                  <a href={link.href} rel="noopener noreferrer">{link.label}</a>
+                ))}
+              </p>
+            )}
+            {'cta' in section && section.cta && (
+              <>
+                <CtaLink lang={lang} id={`legal-${section.id}`} />
+                <Disclosure lang={lang} />
+              </>
+            )}
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</Base>

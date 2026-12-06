@@ -1,0 +1,20 @@
+{
+  "name": "klipowo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "dev": "node scripts/assets.mjs && astro dev",
+    "build": "node scripts/assets.mjs && astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-dist.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.16.0",
+    "sharp": "^0.34.5"
+  }
+}

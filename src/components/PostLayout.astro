@@ -1,0 +1,112 @@
+---
+import { absolute, SITE_NAME } from '../config';
+import { otherPosts, pages, type Lang, type Post } from '../data/site';
+import { ui } from '../i18n/ui';
+import { formatDate, seoTitle } from '../lib/format';
+import Base from '../layouts/Base.astro';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+
+interface Props {
+  lang: Lang;
+  post: Post;
+}
+
+const { lang, post } = Astro.props;
+const copy = post[lang];
+const t = ui[lang];
+const title = seoTitle(copy.seoTitle ?? copy.title);
+const related = otherPosts(post.key);
+const homeName = lang === 'pl' ? 'Start' : 'Home';
+
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: copy.title,
+  description: copy.description,
+  datePublished: post.date,
+  dateModified: post.date,
+  inLanguage: lang === 'pl' ? 'pl-PL' : 'en-US',
+  author: {
+    '@type': 'Organization',
+    name: SITE_NAME,
+    url: absolute(pages.home[lang]),
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_NAME,
+    url: absolute('/'),
+  },
+  mainEntityOfPage: absolute(copy.path),
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: homeName, item: absolute(pages.home[lang]) },
+    { '@type': 'ListItem', position: 2, name: t.blog, item: absolute(pages.blog[lang]) },
+    { '@type': 'ListItem', position: 3, name: copy.title, item: absolute(copy.path) },
+  ],
+};
+---
+
+<Base
+  lang={lang}
+  title={title}
+  description={copy.description}
+  pathPl={post.pl.path}
+  pathEn={post.en.path}
+  current="blog"
+  type="article"
+  published={post.date}
+  jsonLd={[articleLd, breadcrumbLd]}
+>
+  <div class="wrap">
+    <nav class="crumbs" aria-label={t.breadcrumb}>
+      <ol>
+        <li><a href={pages.home[lang]}>{homeName}</a></li>
+        <li><a href={pages.blog[lang]}>{t.blog}</a></li>
+        <li aria-current="page">{copy.title}</li>
+      </ol>
+    </nav>
+    <header class="page-hero">
+      <p class="kicker">{copy.kicker}</p>
+      <h1>{copy.title}</h1>
+      <p class="meta-line">
+        <time datetime={post.date}>{formatDate(post.date, lang)}</time>
+        {' · '}
+        {post.minutes} {t.read}
+        {' · '}
+        <span translate="no">{SITE_NAME}</span>
+      </p>
+      <p class="lead">{copy.description}</p>
+    </header>
+    <article class="prose">
+      <slot />
+    </article>
+    <aside class="related">
+      <h2>{t.related}</h2>
+      <ul>
+        {
+          related.map((item) => (
+            <li>
+              <a href={item[lang].path}>
+                <span>{item[lang].title}</span>
+                <small>
+                  <time datetime={item.date}>{formatDate(item.date, lang)}</time>
+                </small>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </aside>
+    <aside class="end-cta">
+      <h2>{t.endCtaTitle}</h2>
+      <p class="fine">{t.endCtaText}</p>
+      <CtaLink lang={lang} id={`end-${post.key}`} />
+      <Disclosure lang={lang} />
+    </aside>
+  </div>
+</Base>

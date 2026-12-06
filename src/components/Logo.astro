@@ -1,0 +1,15 @@
+---
+interface Props {
+  href: string;
+}
+const { href } = Astro.props;
+---
+
+<a class="logo" href={href}>
+  <svg viewBox="0 0 36 36" aria-hidden="true">
+    <rect width="36" height="36" rx="10" fill="#DFF64A"></rect>
+    <path d="M14.2 11.2v13.6L26.4 18 14.2 11.2z" fill="#151807"></path>
+    <path d="M10 28.2h16" stroke="#151807" stroke-width="2.2" stroke-linecap="round" opacity=".55"></path>
+  </svg>
+  <span translate="no">Klipowo</span>
+</a>

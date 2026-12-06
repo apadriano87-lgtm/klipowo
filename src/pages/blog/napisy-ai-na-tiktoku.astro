@@ -1,0 +1,91 @@
+---
+import PostLayout from '../../components/PostLayout.astro';
+import { getPost } from '../../data/site';
+
+const post = getPost('captions');
+const hooks = getPost('hooks');
+const compare = getPost('compare');
+---
+
+<PostLayout lang="pl" post={post}>
+  <nav class="toc" aria-label="W tym tekście">
+    <ol>
+      <li><a href="#nagranie">Co przygotować w nagraniu</a></li>
+      <li><a href="#przebieg">Jak przejść przez Submagic</a></li>
+      <li><a href="#korekta">Jak czytać transkrypcję</a></li>
+      <li><a href="#kadr">Gdzie położyć tekst</a></li>
+      <li><a href="#odpuscic">Kiedy lepiej odpuścić</a></li>
+      <li><a href="#reszta">Shorts, Reels i plik SRT</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="nagranie">Co przygotować w nagraniu</h2>
+  <p>
+    Napisy nie robią z filmu hitu. Robią tyle, że ktoś bez dźwięku w ogóle rozumie, co mówisz.
+    Reszta tego tekstu jest o jednym krótkim pliku: od telefonu do pionowego wideo, w którym słowa idą za głosem.
+  </p>
+  <ul>
+    <li>Mówi jedna osoba. Dwie naraz psują transkrypcję, bo model nie wie, które zdanie jest czyje.</li>
+    <li>Telefon stoi blisko i pionowo. Światło z okna z boku jest lepsze niż lampa za głową.</li>
+    <li>Muzyka na zero, dopóki mówisz. Podkład, jeśli w ogóle, dokładaj ciszej niż głos i dopiero po napisach.</li>
+    <li>Pierwsze zdanie jest gotowym podpisem. Nie „cześć, witajcie na kanale”. Od razu konkret. Układy pierwszych sekund są w tekście <a href={hooks.pl.path}>{hooks.pl.title}</a>.</li>
+  </ul>
+  <p>
+    Mów wolniej niż w rozmowie przy stole. Nazwę, którą łatwo przekręcić, przeliteruj: „Klipowo, przez k”.
+    Długość ma twardy próg po stronie narzędzia. Na cenniku Submagic, odczytanym 5 grudnia 2026, jeden plik ma limit 2 minut na planie Starter, 5 na Pro i 30 na Business. Progi się zmieniają. Dłuższe nagranie potnij wcześniej albo sprawdź u nich Magic Clips, czyli osobną funkcję wycinania shortów z długiego materiału.
+  </p>
+
+  <h2 id="przebieg">Jak przejść przez Submagic</h2>
+  <p>
+    Nie będziemy udawać, że znamy na pamięć każdą etykietę przycisku. Interfejs się przesuwa. Kolejność sensu jest stała i zgadza się z tym, co Submagic opisuje publicznie na stronie o napisach.
+  </p>
+  <ol>
+    <li>Załóż konto albo zaloguj się. Link z tej strony jest partnerski, co widać przy przycisku i w stopce.</li>
+    <li>Wgraj MP4 albo MOV.</li>
+    <li>Ustaw język, w którym naprawdę mówisz. Polski jest na ich publicznej liście. Nie zostawiaj angielskiego „bo i tak zgadnie”.</li>
+    <li>Wybierz styl słowo po słowie, nie jednolity pasek na dole. Podają kilkadziesiąt stylów. Zostaw jeden, który da się czytać na telefonie w słońcu: duży kontrast, mało ozdobników.</li>
+    <li>Poczekaj na transkrypcję. Potem jesteś przy tekście, nie na klasycznej osi czasu.</li>
+  </ol>
+  <p>
+    Według ich własnego opisu eksport gotowego pliku z wypalonymi napisami jest w planie płatnym. Na koncie próbnym da się zobaczyć napisy i pobrać SRT. Zanim zapłacisz, sprawdź, czy tekst w ogóle nadaje się do publikacji. Aktualne kwoty są w porównaniu <a href={compare.pl.path}>{compare.pl.title}</a>, a i tak odśwież je na submagic.co, bo to nie jest nasza oferta.
+  </p>
+
+  <h2 id="korekta">Jak czytać transkrypcję</h2>
+  <p>Przeczytaj całość na głos, patrząc w ekran. Szukaj czterech rzeczy.</p>
+  <ul>
+    <li>Imiona, marki, liczby. „CapCut” łatwo staje się zlepkiem podobnych sylab. Słownik własnych słów Submagic pokazuje przy wyższych planach. Zanim go włączysz, popraw ręcznie.</li>
+    <li>Słowa, których model nie jest pewien. W ich poradniku są oznaczane na czerwono. Czerwień to prośba o sprawdzenie, nie wyrok.</li>
+    <li>Puste wstępy: „yyyy”, „dobra, to lecimy”, odchrząknięcie. Jak masz cięcie z transkrypcji, kasujesz zdanie w tekście i schodzi ono z filmu.</li>
+    <li>Linijki za długie. Dwie do czterech krótkich linii lepiej niż akapit. Na shortach nikt nie czyta akapitu.</li>
+  </ul>
+  <p>
+    Nie poprawiaj tekstu na „ładniejszą polszczyznę”, jeśli w nagraniu brzmi inaczej. Napis ma zgadzać się z głosem. Inaczej ktoś, kto słyszy, ogląda dwa filmy naraz.
+  </p>
+
+  <h2 id="kadr">Gdzie położyć tekst</h2>
+  <p>
+    TikTok zasłania prawą krawędź (polubienie, komentarz, udostępnienie) i dół (opis). Trzymaj napisy w środkowym pasie, nad klatką piersiową albo tuż pod twarzą, nie na ustach. Zasłonięte usta zabierają ruch warg ludziom, którzy z niego korzystają, i gaszą twarz.
+  </p>
+  <p>
+    Ten sam plik 9:16 wrzucisz na Reels i Shorts. Na Reelsach dolny pasek bywa grubszy. Po eksporcie zrób podgląd w aplikacji, choćby jako roboczą wersję, zanim puścisz film publicznie. Submagic pisze o safe zone przy eksporcie. Traktuj to jako pomoc, nie jako zwolnienie z jednego spojrzenia w aplikacji, do której naprawdę wrzucasz.
+  </p>
+
+  <h2 id="odpuscic">Kiedy lepiej odpuścić</h2>
+  <ul>
+    <li>Głośna muzyka albo ulica siedzi w mikrofonie.</li>
+    <li>Dwie osoby wchodzą sobie w słowo.</li>
+    <li>Dowcip jest czysto wizualny i tekst na ekranie nic nie wnosi.</li>
+    <li>Materiał jest dłuższy niż limit planu, którego nie chcesz ciąć.</li>
+  </ul>
+  <p>
+    Wtedy albo poprawiasz warunki nagrania, albo zostajesz przy ręcznych napisach w CapCut. Kiedy które narzędzie, jest osobnym tekstem, nie dopiskiem pod cennikiem.
+  </p>
+
+  <h2 id="reszta">Shorts, Reels i plik SRT</h2>
+  <p>
+    Ten sam pionowy plik idzie na trzy aplikacje. Na YouTube warto dodatkowo wgrać SRT jako ścieżkę napisów, tam gdzie platforma to przyjmuje. Wypalone napisy nie dają się wyłączyć ani przeczytać czytnikowi ekranu. SRT załatwia dostępność lepiej niż sam obraz. Na TikToku i Reelsach i tak liczy się tekst w kadrze, bo tam mało kto włącza napisy platformy.
+  </p>
+  <p>
+    Nie mierzyliśmy Twoich wyświetleń i nie wiemy, czy styl „karaoke” podniesie retencję na Twoim koncie. Wiemy, że film mówiony bez tekstu bywa niemy w połowie sytuacji, w których ktoś go otworzy. Temat, hook i montaż zostają Twoje.
+  </p>
+</PostLayout>

@@ -1,0 +1,35 @@
+---
+interface Props {
+  beforeLabel: string;
+  afterLabel: string;
+  beforeLine: string;
+  words: readonly string[];
+}
+
+const { beforeLabel, afterLabel, beforeLine, words } = Astro.props;
+---
+
+<div class="phones" aria-hidden="true">
+  <figure class="phone phone-before">
+    <figcaption>{beforeLabel}</figcaption>
+    <div class="screen">
+      <div class="blob"></div>
+      <p class="plain-cap">{beforeLine}</p>
+    </div>
+  </figure>
+  <figure class="phone phone-after">
+    <figcaption>{afterLabel}</figcaption>
+    <div class="screen">
+      <div class="blob"></div>
+      <p class="word-cap">
+        {
+          words.map((word, index) => (
+            <span class="word" style={`--i:${index}`}>
+              {word}
+            </span>
+          ))
+        }
+      </p>
+    </div>
+  </figure>
+</div>

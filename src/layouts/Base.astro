@@ -1,0 +1,142 @@
+---
+import '../styles/global.css';
+import { absolute, jsonScript, SITE_NAME } from '../config';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  pathPl: string;
+  pathEn: string;
+  current: 'home' | 'blog' | 'about' | 'legal' | 'none';
+  noindex?: boolean;
+  type?: 'website' | 'article';
+  published?: string;
+  jsonLd?: unknown[];
+}
+
+const {
+  lang,
+  title,
+  description,
+  pathPl,
+  pathEn,
+  current,
+  noindex = false,
+  type = 'website',
+  published,
+  jsonLd = [],
+} = Astro.props;
+
+const t = ui[lang];
+const path = lang === 'pl' ? pathPl : pathEn;
+const canonical = absolute(path);
+const plUrl = absolute(pathPl);
+const enUrl = absolute(pathEn);
+const ogImage = absolute(lang === 'pl' ? '/og-pl.png' : '/og-en.png');
+const locale = lang === 'pl' ? 'pl_PL' : 'en_US';
+const altLocale = lang === 'pl' ? 'en_US' : 'pl_PL';
+
+const webPage = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: title,
+  description,
+  url: canonical,
+  inLanguage: lang === 'pl' ? 'pl-PL' : 'en-US',
+  isPartOf: {
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    url: absolute('/'),
+  },
+};
+
+const blocks = noindex ? [] : [webPage, ...jsonLd];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={SITE_NAME} />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {
+      !noindex && (
+        <>
+          <link rel="alternate" hreflang="pl" href={plUrl} />
+          <link rel="alternate" hreflang="en" href={enUrl} />
+          <link rel="alternate" hreflang="x-default" href={plUrl} />
+        </>
+      )
+    }
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content={locale} />
+    <meta property="og:locale:alternate" content={altLocale} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.ogAlt} />
+    {published && <meta property="article:published_time" content={published} />}
+    {published && <meta property="article:modified_time" content={published} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    {
+      blocks.map((block) => (
+        <script type="application/ld+json" set:html={jsonScript(block)} />
+      ))
+    }
+  </head>
+  <body>
+    <a class="skip" href="#content">{t.skip}</a>
+    <Header lang={lang} pathPl={pathPl} pathEn={pathEn} current={current} />
+    <main id="content">
+      <slot />
+    </main>
+    <Footer lang={lang} pathPl={pathPl} pathEn={pathEn} />
+    <script>
+      document.querySelectorAll('[data-copy]').forEach((node) => {
+        if (!(node instanceof HTMLButtonElement)) return;
+        let timer = 0;
+        node.addEventListener('click', async () => {
+          const value = node.dataset.copy ?? '';
+          const label = node.dataset.label ?? node.textContent ?? '';
+          const status = node.parentElement?.querySelector('[data-copy-status]');
+          let message = node.dataset.failed ?? '';
+          try {
+            await navigator.clipboard.writeText(value);
+            message = node.dataset.copied ?? message;
+          } catch {
+            message = node.dataset.failed ?? message;
+          }
+          node.textContent = message;
+          if (status) status.textContent = message;
+          window.clearTimeout(timer);
+          timer = window.setTimeout(() => {
+            node.textContent = label;
+          }, 1800);
+        });
+      });
+    </script>
+  </body>
+</html>

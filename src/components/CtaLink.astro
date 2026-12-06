@@ -1,0 +1,49 @@
+---
+import { AFFILIATE_HOST, AFFILIATE_URL } from '../config';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  id: string;
+  label?: string;
+  size?: 'md' | 'sm';
+  meta?: boolean;
+}
+
+const { lang, id, label, size = 'md', meta = true } = Astro.props;
+const t = ui[lang];
+const text = label ?? t.cta;
+const partnerId = `${id}-partner`;
+---
+
+<div class="cta-block">
+  <a
+    class:list={['btn', size === 'sm' && 'btn-sm']}
+    href={AFFILIATE_URL}
+    rel="sponsored noopener noreferrer"
+    target="_blank"
+    aria-describedby={meta ? partnerId : undefined}
+  >
+    {text}
+    <span class="sr-only"> ({t.newTab})</span>
+    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+      <path
+        d="M4 12L12 4M6 4h6v6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"></path>
+    </svg>
+  </a>
+  {
+    meta && (
+      <p class="partner-line" id={partnerId}>
+        <span>{t.partnerTag}</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span translate="no">{AFFILIATE_HOST}</span>
+      </p>
+    )
+  }
+</div>

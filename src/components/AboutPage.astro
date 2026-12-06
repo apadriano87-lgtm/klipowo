@@ -1,0 +1,60 @@
+---
+import { CONTACT_EMAIL } from '../config';
+import { getPost, pages, type Lang } from '../data/site';
+import { aboutCopy } from '../i18n/about';
+import { ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = aboutCopy(lang);
+const labels = ui[lang];
+const compare = getPost('compare');
+---
+
+<Base
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  pathPl={pages.about.pl}
+  pathEn={pages.about.en}
+  current="about"
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{t.kicker}</p>
+      <h1>{t.h1}</h1>
+      <p class="lead">{t.lead}</p>
+    </header>
+    <div class="stack">
+      {
+        t.sections.map((section) => (
+          <section>
+            <h2>{section.h2}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
+        ))
+      }
+      <section>
+        <h2>{labels.contact}</h2>
+        <p>
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        </p>
+        <CtaLink lang={lang} id="about" />
+        <Disclosure lang={lang} />
+      </section>
+    </div>
+    <nav class="link-row" aria-label={labels.related}>
+      <a href={pages.blog[lang]}>{labels.blog}</a>
+      <a href={compare[lang].path}>{compare[lang].title}</a>
+      <a href={pages.legal[lang]}>{labels.legal}</a>
+    </nav>
+  </div>
+</Base>

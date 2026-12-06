@@ -1,0 +1,40 @@
+---
+import { PROMO_CODE } from '../config';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+
+const { lang, id } = Astro.props;
+const t = ui[lang];
+---
+
+<section class="section" id={id}>
+  <div class="wrap">
+    <div class="promo">
+      <p class="kicker">{t.promoKicker}</p>
+      <h2>{t.promoTitle}</h2>
+      <p class="code" id={`${id}-value`} translate="no">{PROMO_CODE}</p>
+      <button
+        class="btn"
+        type="button"
+        data-copy={PROMO_CODE}
+        data-label={t.copy}
+        data-copied={t.copied}
+        data-failed={t.copyFail}
+        aria-describedby={`${id}-value`}
+      >
+        {t.copy}
+      </button>
+      <p class="sr-only" aria-live="polite" data-copy-status></p>
+      <p class="fine">{t.promoText}</p>
+      <CtaLink lang={lang} id={`${id}-cta`} />
+      <Disclosure lang={lang} />
+    </div>
+  </div>
+</section>

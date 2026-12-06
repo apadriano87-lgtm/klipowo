@@ -1,0 +1,100 @@
+---
+import PostLayout from '../../../components/PostLayout.astro';
+import { getPost } from '../../../data/site';
+
+const post = getPost('compare');
+const captions = getPost('captions');
+---
+
+<PostLayout lang="en" post={post}>
+  <div class="callout">
+    <p>
+      We earn a commission if you buy Submagic from this site. So here, not only in the footer: the topic is biased.
+      Below are also the cases where we tell you to stay in CapCut. We don’t have a CapCut affiliate deal. Sending you to their site pays us nothing.
+    </p>
+  </div>
+
+  <h2 id="short">The short version</h2>
+  <p>
+    Pick Submagic if you record talking-head shorts and you want animated captions, cuts made from the text, and a vertical export without learning a timeline.
+  </p>
+  <p>
+    Pick CapCut if you edit more than a talking head, you want to keep a free export, or you edit on a phone in a full editor.
+    CapCut is a ByteDance product, the same company as TikTok. You can use both: a rough cut in one, captions in the other. There is no loyalty oath.
+  </p>
+
+  <h2 id="table">Side by side</h2>
+  <div class="table-wrap">
+    <table>
+      <caption>As of 5 December 2026. Check limits and prices at the source before you pay.</caption>
+      <thead>
+        <tr>
+          <th scope="col"> </th>
+          <th scope="col">Submagic</th>
+          <th scope="col">CapCut</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">What it is</th>
+          <td>A browser editor for shorts, built around captions.</td>
+          <td>A full editor: phone, desktop and the web.</td>
+        </tr>
+        <tr>
+          <th scope="row">Captions</th>
+          <td>Word-by-word styles. Their site lists 30-plus styles and 118 languages, Polish included.</td>
+          <td>Auto captions are in the product. A karaoke look usually takes templates and manual work.</td>
+        </tr>
+        <tr>
+          <th scope="row">Editing</th>
+          <td>Cuts from the transcript. Higher on the price list: audio cleanup, silence and bad-take removal, b-roll.</td>
+          <td>A timeline, effects, templates, keying, lots of tracks.</td>
+        </tr>
+        <tr>
+          <th scope="row">Free export</th>
+          <td>By their description, a trial lets you see captions and download an SRT. The burned-in video file is on a paid plan.</td>
+          <td>Ordinary edits export on the free plan. Some AI features are paid and depend on the region.</td>
+        </tr>
+        <tr>
+          <th scope="row">Long recordings</th>
+          <td>Plan caps of 2, 5 or 30 minutes. Longer material: their Magic Clips feature.</td>
+          <td>More room on a long timeline, limited by the machine rather than a caption-minute plan.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="prices">Submagic prices, as read on 5 December 2026</h2>
+  <p>
+    From the pricing page and the price notes on the captions page, billed yearly: Starter is USD 12 a month (USD 144 a year), Pro is USD 23 (USD 276 a year), Business is USD 41 (USD 492 a year). Month to month they list USD 19, 39 and 69.
+  </p>
+  <p>
+    Export quality on that same page: 1080p at 30 fps on Starter, 2K at 30 fps on Pro, 4K at 60 fps on Business. Paid plans are described as exporting without a watermark. This is not an offer from Klipowo. Refresh the prices on submagic.co before you pay. Currency, tax and the checkout screen can differ from the marketing table.
+  </p>
+  <p>
+    We are not quoting CapCut in dollars. Their price is often labelled as a reference until you sign in, and it changes by country. Open the price on <a href="https://www.capcut.com/" rel="noopener noreferrer">capcut.com</a>, not in this paragraph.
+  </p>
+
+  <h2 id="unknown">What we will not settle</h2>
+  <ul>
+    <li>Which model hears your recording better. You hear that from one test, not from a table.</li>
+    <li>Accuracy figures Submagic publishes about itself. That is their marketing, not our measurement. Noise still eats quality, and you still read the unsure words.</li>
+    <li>Which tool “makes things go viral”. Neither.</li>
+  </ul>
+
+  <h2 id="decide">A decision in twenty minutes</h2>
+  <ol>
+    <li>Take one real recording: about a minute, in a quiet room, in the language you post in.</li>
+    <li>If you already have CapCut, run auto captions. See how much you fix, and whether the style is readable with the sound off.</li>
+    <li>Upload the same file to Submagic. Read the transcript. Don’t pay until you have seen the words. The step-by-step is in <a href={captions.en.path}>{captions.en.title}</a>.</li>
+    <li>Keep the tool where the fix takes less time than recording again. If both want half the sentences rewritten, the problem is the sound, not the subscription.</li>
+  </ol>
+
+  <h2 id="dont-buy">When not to buy Submagic</h2>
+  <ul>
+    <li>You need a free file today.</li>
+    <li>You are cutting many shots, stickers and timing to a beat.</li>
+    <li>You want an SRT track, not burned-in type. The SRT is often available from the trial, without a plan built for video export.</li>
+    <li>The first transcript of a noisy recording needs a full rewrite. A second subscription will not fix the microphone.</li>
+  </ul>
+</PostLayout>

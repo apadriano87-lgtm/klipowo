@@ -1,0 +1,157 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { AFFILIATE_URL, PROMO_CODE, SITE_URL } from '../site.config.mjs';
+
+const root = path.resolve(import.meta.dirname, '..');
+const dist = path.join(root, 'dist');
+const disclosurePl =
+  'Linki partnerskie: jeśli kupisz, dostaniemy prowizję bez dodatkowych kosztów dla Ciebie.';
+const disclosureEn =
+  'Affiliate links: if you buy, we earn a commission at no extra cost to you.';
+
+const expected = [
+  'index.html',
+  'blog/index.html',
+  'blog/napisy-ai-na-tiktoku/index.html',
+  'blog/5-hakow-na-pierwsze-3-sekundy/index.html',
+  'blog/submagic-czy-capcut/index.html',
+  'o-nas/index.html',
+  'prawne/index.html',
+  'en/index.html',
+  'en/blog/index.html',
+  'en/blog/ai-captions-for-tiktok/index.html',
+  'en/blog/5-hooks-for-the-first-3-seconds/index.html',
+  'en/blog/submagic-vs-capcut/index.html',
+  'en/about/index.html',
+  'en/legal/index.html',
+  '404.html',
+  'sitemap.xml',
+  'robots.txt',
+  'favicon.svg',
+  '.htaccess',
+];
+
+const failures = [];
+function fail(message) {
+  failures.push(message);
+}
+
+function walk(dir, acc = []) {
+  for (const name of fs.readdirSync(dir)) {
+    const full = path.join(dir, name);
+    if (fs.statSync(full).isDirectory()) walk(full, acc);
+    else acc.push(full);
+  }
+  return acc;
+}
+
+function decode(value) {
+  return value
+    .replaceAll('&amp;', '&')
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#39;', "'");
+}
+
+if (!fs.existsSync(dist)) fail('dist/ is missing. Run npm run build first.');
+
+for (const rel of expected) {
+  if (!fs.existsSync(path.join(dist, rel))) fail(`missing ${rel}`);
+}
+
+const htmlFiles = fs.existsSync(dist)
+  ? walk(dist).filter((file) => file.endsWith('.html'))
+  : [];
+
+for (const file of htmlFiles) {
+  const rel = path.relative(dist, file);
+  const html = fs.readFileSync(file, 'utf8');
+  const h1 = html.match(/<h1[\s>]/g) ?? [];
+  if (h1.length !== 1) fail(`${rel} has ${h1.length} h1 tags`);
+
+  const isEn = rel === 'en' || rel.startsWith(`en${path.sep}`);
+  const is404 = rel === '404.html';
+  if (!is404 && !html.includes(isEn ? 'lang="en"' : 'lang="pl"')) {
+    fail(`${rel} has the wrong html lang`);
+  }
+  if (!html.includes(isEn ? disclosureEn : disclosurePl)) {
+    fail(`${rel} is missing the affiliate disclosure`);
+  }
+  if (is404) {
+    if (!html.includes('noindex')) fail('404 is indexable');
+    continue;
+  }
+
+  if (!html.includes('rel="canonical"')) fail(`${rel} has no canonical`);
+  if (!html.includes('hreflang="pl"') || !html.includes('hreflang="en"') || !html.includes('hreflang="x-default"')) {
+    fail(`${rel} is missing hreflang`);
+  }
+  if (!html.includes('property="og:title"') || !html.includes('name="description"')) {
+    fail(`${rel} is missing title metadata`);
+  }
+  if (html.includes('og:image') && !html.includes(`${SITE_URL}/og-`)) {
+    fail(`${rel} og:image is not on ${SITE_URL}`);
+  }
+
+  const anchors = html.match(/<a\b[^>]*>/g) ?? [];
+  for (const tag of anchors) {
+    const hrefMatch = tag.match(/href="([^"]*)"/);
+    if (!hrefMatch) continue;
+    const href = decode(hrefMatch[1]);
+    if (href.includes('submagic.co') && href !== AFFILIATE_URL) {
+      fail(`${rel} has a non-config Submagic href: ${href}`);
+    }
+    if (href === AFFILIATE_URL && !tag.includes('sponsored')) {
+      fail(`${rel} affiliate anchor is missing rel=sponsored`);
+    }
+    if (href.startsWith('/') && !href.startsWith('//')) {
+      const clean = href.split('#')[0].split('?')[0];
+      const target = clean.endsWith('/')
+        ? path.join(dist, clean, 'index.html')
+        : path.join(dist, clean);
+      if (!fs.existsSync(target)) fail(`${rel} links to missing ${href}`);
+    }
+  }
+}
+
+const home = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+const homeEn = fs.readFileSync(path.join(dist, 'en/index.html'), 'utf8');
+if (!home.includes(PROMO_CODE) || !homeEn.includes(PROMO_CODE)) {
+  fail('home pages do not show the promo code');
+}
+if (!home.includes('Rób viralowe shorty') || !homeEn.includes('Make viral shorts')) {
+  fail('hero copy is missing');
+}
+
+const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
+if (!robots.includes(`${SITE_URL}/sitemap.xml`)) fail('robots.txt sitemap URL is wrong');
+
+const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
+for (const needle of [
+  `${SITE_URL}/`,
+  `${SITE_URL}/en/`,
+  `${SITE_URL}/blog/napisy-ai-na-tiktoku/`,
+  `${SITE_URL}/en/blog/ai-captions-for-tiktok/`,
+  `${SITE_URL}/o-nas/`,
+  `${SITE_URL}/en/about/`,
+  `${SITE_URL}/prawne/`,
+  `${SITE_URL}/en/legal/`,
+]) {
+  if (!sitemap.includes(needle)) fail(`sitemap missing ${needle}`);
+}
+
+const banned = ['lorem ipsum', 'TODO', '98.8', '4,000,000', '4 million users'];
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, 'utf8').toLowerCase();
+  for (const word of banned) {
+    if (html.includes(word.toLowerCase())) {
+      fail(`${path.relative(dist, file)} contains banned copy: ${word}`);
+    }
+  }
+}
+
+if (failures.length) {
+  console.error(failures.join('\n'));
+  process.exit(1);
+}
+
+console.log(`Checked ${htmlFiles.length} HTML files and ${expected.length} expected outputs.`);

@@ -1,0 +1,91 @@
+---
+import PostLayout from '../../../components/PostLayout.astro';
+import { getPost } from '../../../data/site';
+
+const post = getPost('captions');
+const hooks = getPost('hooks');
+const compare = getPost('compare');
+---
+
+<PostLayout lang="en" post={post}>
+  <nav class="toc" aria-label="In this piece">
+    <ol>
+      <li><a href="#record">What to fix before you hit record</a></li>
+      <li><a href="#pass">The pass through Submagic</a></li>
+      <li><a href="#read">How to read the transcript</a></li>
+      <li><a href="#place">Where the type should sit</a></li>
+      <li><a href="#skip">When to skip the AI pass</a></li>
+      <li><a href="#elsewhere">Shorts, Reels and the SRT file</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="record">What to fix before you hit record</h2>
+  <p>
+    Captions will not make a hit. They do one job: a person with the sound off can still tell what you said.
+    Everything below is about a single short file, from a phone to a vertical video whose words follow the voice.
+  </p>
+  <ul>
+    <li>One person talks. Two people at once wreck a transcript, because the model cannot tell whose sentence is whose.</li>
+    <li>The phone is close and vertical. Window light from the side beats a lamp behind your head.</li>
+    <li>Music stays at zero while you talk. If you add a bed later, it sits under the voice, and only after the captions exist.</li>
+    <li>The first sentence is already the on-screen line. Not “hey, welcome to the channel”. The point, immediately. Shapes for that opening live in <a href={hooks.en.path}>{hooks.en.title}</a>.</li>
+  </ul>
+  <p>
+    Speak a notch slower than you would across a table. Spell a name that is easy to mangle.
+    Length has a hard cap on the tool’s side. On Submagic’s pricing page, as read on 5 December 2026, one upload is capped at 2 minutes on Starter, 5 on Pro and 30 on Business. Those caps move. Cut a longer recording first, or look at Magic Clips, their separate feature for pulling shorts out of a long video.
+  </p>
+
+  <h2 id="pass">The pass through Submagic</h2>
+  <p>
+    We are not going to pretend the button labels are frozen. The interface shifts. The order of the work does not, and it matches what Submagic describes on its public captions page.
+  </p>
+  <ol>
+    <li>Create an account or sign in. The link from this site is an affiliate link. The button and the footer both say so.</li>
+    <li>Upload an MP4 or a MOV.</li>
+    <li>Set the language you actually spoke. Polish is on their public list, and so is English. Don’t leave the wrong language on because “it will guess”.</li>
+    <li>Pick a word-by-word style, not a single bar glued to the bottom. They list a few dozen styles. Keep one you can read on a phone in sunlight: high contrast, little decoration.</li>
+    <li>Wait for the transcript. After that you are in the text, not on a classic timeline.</li>
+  </ol>
+  <p>
+    By their own description, exporting the finished file with captions burned in sits on a paid plan. A free try lets you see the words and download an SRT. Read the text before you pay. Current figures are in <a href={compare.en.path}>{compare.en.title}</a>, and you should still refresh them on submagic.co. Those prices are not an offer from us.
+  </p>
+
+  <h2 id="read">How to read the transcript</h2>
+  <p>Read the whole thing out loud while you watch the picture. Look for four things.</p>
+  <ul>
+    <li>Names, brands, numbers. “CapCut” happily turns into a pile of similar syllables. Submagic’s custom-word list shows up on higher plans. Until you turn it on, fix those words by hand.</li>
+    <li>Words the model is unsure about. Their guide marks those in red. Red is a request to check, not a verdict.</li>
+    <li>Empty openings: “uh”, “okay so”, a cough. If you can cut from the transcript, deleting the sentence takes it off the video too.</li>
+    <li>Lines that are too long. Two to four short lines beat a paragraph. Nobody reads a paragraph in a short.</li>
+  </ul>
+  <p>
+    Don’t tidy the wording into cleaner English if that isn’t what you said. The caption has to match the voice. Otherwise anyone with the sound on is watching two videos at once.
+  </p>
+
+  <h2 id="place">Where the type should sit</h2>
+  <p>
+    TikTok covers the right edge (like, comment, share) and the bottom (the caption). Keep the type in the middle band, on the chest or just under the face, not across the mouth. A covered mouth takes lip-reading away from people who use it, and it kills the face.
+  </p>
+  <p>
+    The same 9:16 file goes to Reels and Shorts. Reels often has a thicker bottom bar. After export, preview it inside the app, even as a draft, before you post it publicly. Submagic talks about a safe zone on export. Treat that as a help, not as permission to skip one look inside the app you actually publish to.
+  </p>
+
+  <h2 id="skip">When to skip the AI pass</h2>
+  <ul>
+    <li>Loud music or a street is sitting in the mic.</li>
+    <li>Two people talk over each other.</li>
+    <li>The joke is purely visual and type on screen adds nothing.</li>
+    <li>The recording is longer than the plan you are willing to cut down to.</li>
+  </ul>
+  <p>
+    Then you either fix the recording, or you stay with manual captions in CapCut. Which tool is which job is its own piece, not a footnote under a price.
+  </p>
+
+  <h2 id="elsewhere">Shorts, Reels and the SRT file</h2>
+  <p>
+    One vertical file feeds three apps. On YouTube it is worth uploading the SRT as a caption track where the platform accepts one. Burned-in captions cannot be switched off, and a screen reader cannot read them. An SRT is the better accessibility file. On TikTok and Reels the type inside the frame still matters, because almost nobody turns the platform’s own captions on.
+  </p>
+  <p>
+    We have not measured your views, and we don’t know whether a karaoke style will lift retention on your account. A talking video with no type is mute in half the situations someone opens it. The topic, the hook and the edit stay yours.
+  </p>
+</PostLayout>

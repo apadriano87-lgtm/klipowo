@@ -1,0 +1,28 @@
+/**
+ * Klipowo — the only place that stores the affiliate link, promo code and domain.
+ * Every page reads this file. Do not hardcode these values anywhere else.
+ *
+ * SITE_URL       Public origin for canonical URLs, Open Graph, sitemap and robots.
+ *                No trailing slash. Placeholder domain until DNS is live.
+ * AFFILIATE_URL  Submagic affiliate link. Replace PLACEHOLDER when you have it.
+ * PROMO_CODE     Partner code printed on the site and copied from the promo box.
+ */
+
+export const SITE_NAME = 'Klipowo';
+export const SITE_URL = 'https://klipowo.pl';
+export const AFFILIATE_URL = 'https://www.submagic.co/';
+export const PROMO_CODE = 'KLIPOWO';
+
+/** Public contact. Not a Submagic support address. */
+export const CONTACT_EMAIL = 'kontakt@klipowo.pl';
+
+/**
+ * Publisher identity for the privacy page. Leave blank until you can publish
+ * a real name and address — the legal page then says they are not filled in,
+ * instead of inventing a company.
+ */
+export const PUBLISHER_NAME = 'Adrian Płaziński';
+export const PUBLISHER_ADDRESS = 'Grudziądz, Polska';
+
+/** Shown on the legal page and used as sitemap lastmod. YYYY-MM-DD. */
+export const CONTENT_UPDATED = '2026-12-05';

@@ -1,0 +1,156 @@
+---
+import { absolute, SITE_NAME } from '../config';
+import type { Lang } from '../data/site';
+import { homeCopy } from '../i18n/home';
+import { pages } from '../data/site';
+import Base from '../layouts/Base.astro';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+import PhoneDemo from './PhoneDemo.astro';
+import Promo from './Promo.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = homeCopy(lang);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: t.faq.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  url: absolute(pages.home[lang]),
+  inLanguage: ['pl-PL', 'en-US'],
+  description: t.metaDescription,
+};
+---
+
+<Base
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  pathPl={pages.home.pl}
+  pathEn={pages.home.en}
+  current="home"
+  jsonLd={[websiteLd, faqLd]}
+>
+  <section class="hero">
+    <div class="wrap hero-copy">
+      <p class="kicker">{t.eyebrow}</p>
+      <h1>{t.h1Before}<em>{t.h1Mark}</em>{t.h1After}</h1>
+      <p class="lead">{t.lead}</p>
+      <p class="fine">{t.fine}</p>
+      <div class="cta-row">
+        <CtaLink lang={lang} id="hero" label={t.cta} />
+        <a class="btn ghost" href={`#${t.stepsId}`}>{t.cta2}</a>
+      </div>
+      <ul class="notes">
+        {t.notes.map((note) => <li>{note}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap preview-grid">
+      <div class="section-head">
+        <p class="kicker">{t.previewKicker}</p>
+        <h2>{t.previewTitle}</h2>
+        <p class="lead">{t.previewText}</p>
+        <p class="preview-note">{t.previewNote}</p>
+      </div>
+      <PhoneDemo
+        beforeLabel={t.beforeLabel}
+        afterLabel={t.afterLabel}
+        beforeLine={t.beforeLine}
+        words={t.words}
+      />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{t.benefitKicker}</p>
+        <h2>{t.benefitTitle}</h2>
+      </div>
+      <ul class="cards">
+        {
+          t.benefits.map((item) => (
+            <li>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id={t.stepsId}>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{t.stepsKicker}</p>
+        <h2>{t.stepsTitle}</h2>
+        <p class="lead">{t.stepsIntro}</p>
+      </div>
+      <div class="steps">
+        {
+          t.steps.map((step, index) => (
+            <article>
+              <p class="num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</p>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <Promo lang={lang} id={t.codeId} />
+
+  <section class="section" id={t.faqId}>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{t.faqKicker}</p>
+        <h2>{t.faqTitle}</h2>
+      </div>
+      <div class="faq">
+        {
+          t.faq.map((item) => (
+            <details>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section final">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{t.finalTitle}</h2>
+        <p class="lead">{t.finalText}</p>
+      </div>
+      <CtaLink lang={lang} id="final" label={t.cta} />
+      <div style="height: 0.8rem"></div>
+      <Disclosure lang={lang} />
+    </div>
+  </section>
+</Base>

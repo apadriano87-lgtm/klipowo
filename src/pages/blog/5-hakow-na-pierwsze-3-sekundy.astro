@@ -1,0 +1,77 @@
+---
+import PostLayout from '../../components/PostLayout.astro';
+import { getPost } from '../../data/site';
+
+const post = getPost('hooks');
+const captions = getPost('captions');
+---
+
+<PostLayout lang="pl" post={post}>
+  <p>
+    Pierwsze trzy sekundy to nie czołówka. To jedyne zdanie, które ktoś widzi, zanim palec poleci dalej.
+    Poniżej jest pięć układów, które da się powiedzieć na głos i jednocześnie pokazać jako pierwszy napis.
+    Linijki są przykładowe. Przepisz je swoim tematem. To nie są wyniki żadnego konta.
+  </p>
+
+  <h2 id="wynik">1. Wynik, zanim padnie historia</h2>
+  <p>Zacznij od tego, co jest na końcu, nie od drogi.</p>
+  <p><span class="tag">Przykład</span> do przerobienia</p>
+  <blockquote>Ten tygodniowy plan nagrań mieści się na jednej kartce.</blockquote>
+  <p>
+    Słabszy start brzmi: „Dziś opowiem, jak planuję treści”. Widz dostaje rzecz, zanim poprosisz go o czas.
+    To nie obiecuje, że zostanie. Daje powód, żeby zostać sekundę dłużej. Sekunda to całe okno, jakie realnie masz.
+  </p>
+
+  <h2 id="zaprzeczenie">2. Zaprzeczenie nawyku</h2>
+  <p><span class="tag">Przykład</span> do przerobienia</p>
+  <blockquote>Nie zaczynaj shorta od przywitania.</blockquote>
+  <p>
+    Potem dopiero tłumaczysz, co zamiast „cześć”. Pierwszy napis jest cięciem albo poleceniem, nie wstępem do programu.
+    Jak pierwsze zdanie da się wyciąć i film nadal ma sens, to zdanie było rozbiegiem.
+  </p>
+
+  <h2 id="lista">3. Lista z liczbą</h2>
+  <p><span class="tag">Przykład</span> do przerobienia</p>
+  <blockquote>Trzy rzeczy, które psują napisy AI.</blockquote>
+  <p>
+    Liczba jest umową: widz wie, kiedy film się skończy. Dotrzymaj jej. Jak powiesz „trzy”, nie dokładaj czwartej w ostatniej sekundzie.
+    Lista bez rzeczy w środku jest przynętą. Lepiej krócej i naprawdę trzy.
+  </p>
+
+  <h2 id="blad">4. Błąd, który ktoś właśnie robi</h2>
+  <p><span class="tag">Przykład</span> do przerobienia</p>
+  <blockquote>Jeśli tekst siedzi na dole kadru, TikTok go zasłania.</blockquote>
+  <p>
+    Konkretna pomyłka jest lepsza niż „unikaj błędów”. Widz sprawdza własny film w głowie. Albo ma ten problem, albo scrolluje.
+    Oba wyniki są uczciwe. Ogólnik nie jest.
+  </p>
+
+  <h2 id="pytanie">5. Pytanie z odpowiedzią w tym samym filmie</h2>
+  <p><span class="tag">Przykład</span> do przerobienia</p>
+  <blockquote>CapCut czy osobny edytor do napisów?</blockquote>
+  <p>
+    Pytanie, na które nie odpowiadasz w tym klipie, jest przynętą. Pytanie, na które odpowiadasz za chwilę, jest spisem treści.
+    Widz zostaje, bo wie, że odpowiedź jest w tym pliku, nie w „części drugiej”, której nie ma w zapowiedzi.
+  </p>
+
+  <h2 id="napisy">Pierwszy napis jest tym zdaniem</h2>
+  <p>
+    Osoba bez dźwięku nie słyszy hooka, jeśli nie ma go na ekranie. Duże litery, jedna myśl, środek kadru.
+    Reszta filmu może być gęstsza. Techniczna ścieżka, jak to złożyć w edytorze, jest w tekście <a href={captions.pl.path}>{captions.pl.title}</a>.
+  </p>
+
+  <h2 id="czego-nie">Czego tu nie robimy</h2>
+  <ul>
+    <li>Nie piszemy „algorytm tego nienawidzi”. Nie wiemy tego.</li>
+    <li>Nie otwieramy filmu zdaniem „nikt wam tego nie powie”, po którym pada rzecz z pierwszej strony pomocy.</li>
+    <li>Nie wstawiamy procentów zasięgu, których nie mamy. „Urosłem o kilkaset procent” bez konta, które to pokazuje, jest ściemą. Tu takich liczb nie ma.</li>
+    <li>Nie przykrywamy pierwszego słowa głośniejszą muzyką. Gubi się i człowiek, i transkrypcja.</li>
+  </ul>
+
+  <h2 id="cwiczenie">Ćwiczenie na ostatnim filmie</h2>
+  <p>
+    Weź ostatni short. Zapisz pierwsze zdanie. Jeśli da się je powiedzieć dopiero po trzeciej sekundzie i nic nie ginie, to nie był hook, tylko rozbieg.
+    Wytnij rozbieg. Zostaw zdanie, które niesie rzecz albo wskazuje konkretny błąd.
+  </p>
+  <p>Potem wstaw to zdanie jako pierwszy ekran napisów, nie jako cichy wstęp pod muzykę.</p>
+</PostLayout>

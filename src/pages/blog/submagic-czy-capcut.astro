@@ -1,0 +1,100 @@
+---
+import PostLayout from '../../components/PostLayout.astro';
+import { getPost } from '../../data/site';
+
+const post = getPost('compare');
+const captions = getPost('captions');
+---
+
+<PostLayout lang="pl" post={post}>
+  <div class="callout">
+    <p>
+      Dostajemy prowizję, jeśli kupisz Submagic z tej strony. Dlatego na początku, nie tylko w stopce: temat jest wybrany stronniczo.
+      Poniżej są też sytuacje, w których zostawiamy Cię przy CapCut. Nie mamy programu partnerskiego CapCut. Odesłanie na ich stronę nic nam nie płaci.
+    </p>
+  </div>
+
+  <h2 id="krotko">Krótko</h2>
+  <p>
+    Wybierz Submagic, jeśli nagrywasz mówione shorty i chcesz animowane napisy, cięcie z tekstu i eksport pionowy bez nauki osi czasu.
+  </p>
+  <p>
+    Wybierz CapCut, jeśli montujesz szerzej niż talking head, chcesz zostać przy darmowym eksporcie albo edytujesz na telefonie w pełnym edytorze.
+    CapCut jest narzędziem ByteDance, tej samej firmy co TikTok. Da się używać obu: szorstki montaż w jednym, napisy w drugim. Nie ma obowiązku wierności.
+  </p>
+
+  <h2 id="tabela">Obok siebie</h2>
+  <div class="table-wrap">
+    <table>
+      <caption>Zestawienie na 5 grudnia 2026. Limity i ceny sprawdzaj u źródła, zanim zapłacisz.</caption>
+      <thead>
+        <tr>
+          <th scope="col"> </th>
+          <th scope="col">Submagic</th>
+          <th scope="col">CapCut</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Co to jest</th>
+          <td>Edytor shortów w przeglądarce, zbudowany wokół napisów.</td>
+          <td>Pełny edytor: telefon, komputer i przeglądarka.</td>
+        </tr>
+        <tr>
+          <th scope="row">Napisy</th>
+          <td>Style słowo po słowie. Na swojej stronie podają ponad 30 stylów i 118 języków, w tym polski.</td>
+          <td>Auto-napisy są w produkcie. Dopracowanie wyglądu „karaoke” zwykle wymaga szablonów i ręcznej roboty.</td>
+        </tr>
+        <tr>
+          <th scope="row">Montaż</th>
+          <td>Cięcie z transkrypcji. Wyżej w cenniku: czyszczenie audio, wycinanie ciszy i nieudanych ujęć, b-roll.</td>
+          <td>Oś czasu, efekty, szablony, kluczowanie, wiele ścieżek.</td>
+        </tr>
+        <tr>
+          <th scope="row">Eksport za darmo</th>
+          <td>Według ich opisu próba pozwala zobaczyć napisy i pobrać SRT. Wypalony plik wideo jest w planie płatnym.</td>
+          <td>Zwykły montaż da się wyeksportować w planie darmowym. Część funkcji AI bywa płatna i zależy od regionu.</td>
+        </tr>
+        <tr>
+          <th scope="row">Długie nagrania</th>
+          <td>Limity długości planu: 2, 5 albo 30 minut. Dłuższe rzeczy: ich funkcja Magic Clips.</td>
+          <td>Swobodniej na długiej osi czasu, z limitem sprzętu, nie abonamentu na minuty napisów.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="ceny">Ceny Submagic, odczyt z 5 grudnia 2026</h2>
+  <p>
+    Ze strony cen i z opisu cennika na stronie napisów, przy płatności za rok: Starter 12 USD miesięcznie (144 USD za rok), Pro 23 USD (276 USD za rok), Business 41 USD (492 USD za rok). Miesiąc do miesiąca podają jako 19, 39 i 69 USD.
+  </p>
+  <p>
+    Do tego dochodzi jakość eksportu z tej samej strony: 1080p i 30 kl./s na Starterze, 2K i 30 kl./s na Pro, 4K i 60 kl./s na Business. Płatne plany opisują jako eksport bez znaku wodnego. To nie jest oferta Klipowo. Zanim zapłacisz, odśwież cennik na submagic.co. Waluta, podatek i to, co zobaczysz przy kasie, mogą się różnić od tabelki na stronie marketingowej.
+  </p>
+  <p>
+    CapCut nie cytujemy w dolarach. Ich cena bywa opisana jako orientacyjna do momentu logowania i różni się krajem. Otwórz cennik na <a href="https://www.capcut.com/" rel="noopener noreferrer">capcut.com</a>, nie w naszym akapicie.
+  </p>
+
+  <h2 id="nie-wiemy">Czego nie rozstrzygamy</h2>
+  <ul>
+    <li>Który model lepiej słyszy polski na Twoim nagraniu. To słychać po jednej próbie, nie z tabelki.</li>
+    <li>Liczb dokładności, które Submagic podaje u siebie. To ich materiał marketingowy, nie nasz pomiar. Hałas i tak zjada jakość, a niepewne słowa i tak czytasz.</li>
+    <li>Które narzędzie „daje wirale”. Żadne.</li>
+  </ul>
+
+  <h2 id="decyzja">Decyzja w dwadzieścia minut</h2>
+  <ol>
+    <li>Weź jedno prawdziwe nagranie: około minuty, po polsku, w cichym pokoju.</li>
+    <li>Jeśli masz CapCut, odpal auto-napisy. Zobacz, ile poprawiasz i czy styl da się czytać bez dźwięku.</li>
+    <li>W Submagic wgraj ten sam plik. Przeczytaj transkrypcję. Nie płać, dopóki nie zobaczysz tekstu. Ścieżka krok po kroku jest w tekście <a href={captions.pl.path}>{captions.pl.title}</a>.</li>
+    <li>Zostaw narzędzie, w którym poprawka zajmuje mniej czasu niż ponowne nagranie. Jeśli oba wymagają przepisywania połowy zdań, problem jest w dźwięku, nie w abonamencie.</li>
+  </ol>
+
+  <h2 id="zostaw">Kiedy nie kupować Submagic</h2>
+  <ul>
+    <li>Potrzebujesz darmowego pliku na już.</li>
+    <li>Składasz materiał z wielu ujęć, naklejek i tempa pod bit.</li>
+    <li>Nie chcesz wypalonych napisów, tylko ścieżkę SRT. Sam SRT często da się zabrać z próby, bez planu pod eksport wideo.</li>
+    <li>Pierwsza transkrypcja polskiego w hałasie wymaga przepisania całości. Drugi abonament nie naprawi mikrofonu.</li>
+  </ul>
+</PostLayout>

@@ -1,0 +1,45 @@
+---
+import { CONTACT_EMAIL, SITE_NAME } from '../config';
+import { pages, type Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Disclosure from './Disclosure.astro';
+import Logo from './Logo.astro';
+
+interface Props {
+  lang: Lang;
+  pathPl: string;
+  pathEn: string;
+}
+
+const { lang, pathPl, pathEn } = Astro.props;
+const t = ui[lang];
+const year = 2026;
+---
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <Logo href={pages.home[lang]} />
+      <p class="fine">{t.footerBlurb}</p>
+    </div>
+    <nav class="footer-nav" aria-label={t.navFooter}>
+      <a href={pages.home[lang]}>{t.home}</a>
+      <a href={pages.blog[lang]}>{t.blog}</a>
+      <a href={pages.about[lang]}>{t.about}</a>
+      <a href={pages.legal[lang]}>{t.legal}</a>
+      <a href={lang === 'pl' ? pathEn : pathPl} hreflang={lang === 'pl' ? 'en' : 'pl'}>
+        {lang === 'pl' ? 'English' : 'Polski'}
+      </a>
+    </nav>
+    <div>
+      <Disclosure lang={lang} />
+      <p class="fine">{t.notThem}</p>
+      <p class="fine">
+        {t.contact}: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© {year} {SITE_NAME}. {t.rights}</p>
+  </div>
+</footer>

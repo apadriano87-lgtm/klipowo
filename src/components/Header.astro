@@ -1,0 +1,74 @@
+---
+import { pages, type Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import CtaLink from './CtaLink.astro';
+import Disclosure from './Disclosure.astro';
+import Logo from './Logo.astro';
+
+interface Props {
+  lang: Lang;
+  pathPl: string;
+  pathEn: string;
+  current: 'home' | 'blog' | 'about' | 'legal' | 'none';
+}
+
+const { lang, pathPl, pathEn, current } = Astro.props;
+const t = ui[lang];
+const items = [
+  { id: 'home', href: pages.home[lang], label: t.home },
+  { id: 'blog', href: pages.blog[lang], label: t.blog },
+  { id: 'about', href: pages.about[lang], label: t.about },
+];
+---
+
+<header class="header">
+  <div class="wrap header-inner">
+    <Logo href={pages.home[lang]} />
+    <nav class="desk-nav" aria-label={t.navMain}>
+      {
+        items.map((item) => (
+          <a href={item.href} aria-current={item.id === current ? 'page' : undefined}>
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+    <div class="bar-end">
+      <nav class="langs" aria-label={t.langLabel}>
+        <a href={pathPl} hreflang="pl" lang="pl" aria-current={lang === 'pl' ? 'true' : undefined}>PL</a>
+        <a href={pathEn} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
+      </nav>
+      <div class="desk-cta">
+        <CtaLink lang={lang} id="header-desk" size="sm" meta={false} />
+      </div>
+      <details class="nav-details">
+        <summary>
+          <span class="sr-only">{t.menu}</span>
+          <span class="burger" aria-hidden="true"></span>
+        </summary>
+        <div class="panel">
+          <nav aria-label={t.navMain}>
+            {
+              items.map((item) => (
+                <a
+                  class="nav-link"
+                  href={item.href}
+                  aria-current={item.id === current ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              ))
+            }
+          </nav>
+          <CtaLink lang={lang} id="header-menu" meta={false} />
+          <Disclosure lang={lang} />
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="disclose-bar">
+    <div class="wrap">
+      <Disclosure lang={lang} />
+    </div>
+  </div>
+</header>
