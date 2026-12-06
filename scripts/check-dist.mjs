@@ -25,6 +25,8 @@ const expected = [
   'en/about/index.html',
   'en/legal/index.html',
   '404.html',
+  '50-hookow.pdf',
+  'en/50-hooks.pdf',
   'sitemap.xml',
   'robots.txt',
   'favicon.svg',
@@ -120,6 +122,12 @@ if (PROMO_CODE && (!home.includes(PROMO_CODE) || !homeEn.includes(PROMO_CODE))) 
 }
 if (!home.includes('Rób viralowe shorty') || !homeEn.includes('Make viral shorts')) {
   fail('hero copy is missing');
+}
+if (!home.includes('Pobierz za darmo 50 hooków') || !home.includes('/50-hookow.pdf')) {
+  fail('Polish home is missing the lead-magnet download');
+}
+if (!homeEn.includes('Free: 50 hooks') || !homeEn.includes('/en/50-hooks.pdf')) {
+  fail('English home is missing the lead-magnet download');
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');

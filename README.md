@@ -114,3 +114,7 @@ npm run build
 6. Wejdź na `/`, `/en/`, jeden tekst z bloga i `/prawne/`. Przy błędzie 500 usuń `.htaccess` i odśwież. Strony i tak działają: każdy adres to katalog z `index.html`.
 
 Ceny w porównaniu Submagic i CapCut są odczytem z publicznych stron Submagic z 5 grudnia 2026. Jak się zmienią, popraw ten tekst. Nie dokładaj opinii, liczb wyświetleń ani obietnic zarobku.
+
+## Lead magnet
+
+Darmowy PDF bez zapisu: [`/50-hookow.pdf`](https://klipowo.pl/50-hookow.pdf) (PL) i [`/en/50-hooks.pdf`](https://klipowo.pl/en/50-hooks.pdf) (EN).
