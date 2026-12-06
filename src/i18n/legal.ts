@@ -44,13 +44,12 @@ const legal = {
       },
       {
         id: 'affiliate',
-        h2: 'Linki partnerskie i kod',
+        h2: 'Linki partnerskie',
         paragraphs: [
           'Część linków prowadzi do Submagic (domena submagic.co). W kodzie strony mają atrybut rel="sponsored". Adres zawiera parametr polecenia, żeby Submagic mógł rozpoznać wejście z Klipowo.',
           'Jeśli później kupisz u nich plan, możemy otrzymać prowizję. Nie podnosi to Twojej ceny. Za samo kliknięcie prowizji nie ma.',
           'Nie dostajemy Twojego hasła, treści filmów ani danych karty. Nie jesteśmy Submagic, nie reprezentujemy tej marki i nie jesteśmy jej sklepem.',
           'Opis funkcji opieramy na publicznych stronach Submagic. Funkcje i ceny zmieniają się u nich. Zanim zapłacisz, przeczytaj aktualny cennik już na ich stronie.',
-          'Kod partnerski pokazujemy z konfiguracji tej strony. Nie gwarantujemy zniżki ani tego, że pole kodu będzie przy płatności.',
         ],
         cta: true,
       },
@@ -110,13 +109,12 @@ const legal = {
       },
       {
         id: 'affiliate',
-        h2: 'Affiliate links and the code',
+        h2: 'Affiliate links',
         paragraphs: [
           'Some links go to Submagic (the submagic.co domain). In the page markup they use rel="sponsored". The address includes a referral parameter so Submagic can tell the visit came from Klipowo.',
           'If you later buy a plan from them, we may earn a commission. It does not raise your price. A click on its own pays us nothing.',
           'We never receive your password, your videos or your card details. We are not Submagic, we don’t represent that brand and we are not their store.',
           'Feature descriptions follow Submagic’s public pages. Features and prices change on their side. Read the current pricing on their site before you pay.',
-          'The partner code is printed from this site’s configuration. We don’t guarantee a discount, or that a code field will be on the payment page.',
         ],
         cta: true,
       },

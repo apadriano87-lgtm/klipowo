@@ -11,8 +11,8 @@ Edit only [`site.config.mjs`](site.config.mjs):
 | Value | Role |
 | --- | --- |
 | `SITE_URL` | Public origin for canonical URLs, Open Graph, `sitemap.xml` and `robots.txt`. No trailing slash. Placeholder: `https://klipowo.pl`. |
-| `AFFILIATE_URL` | The Submagic affiliate link used by every button. Placeholder: `https://www.submagic.co/` (replace with the real affiliate link). |
-| `PROMO_CODE` | Partner code shown in the promo box. Placeholder: `KLIPOWO`. |
+| `AFFILIATE_URL` | The Submagic affiliate link used by every button. Set to the real FirstPromoter link (`fp_sid=web`). |
+| `PROMO_CODE` | Partner code. Empty = promo box and all code wording are hidden. |
 | `CONTACT_EMAIL` | Address on the about and legal pages. |
 | `PUBLISHER_NAME`, `PUBLISHER_ADDRESS` | Leave empty until you can publish a real name and address. The legal page says they are missing instead of inventing a company. |
 | `CONTENT_UPDATED` | Date on the legal page (`YYYY-MM-DD`). |
@@ -83,7 +83,7 @@ Jedno miejsce: [`site.config.mjs`](site.config.mjs).
 
 - `SITE_URL` — adres w linkach kanonicznych, Open Graph, mapie strony i robots. Bez ukośnika na końcu. Na razie `https://klipowo.pl`.
 - `AFFILIATE_URL` — link partnerski Submagic. Na razie `https://www.submagic.co/` (replace with the real affiliate link).
-- `PROMO_CODE` — kod w ramce. Na razie `KLIPOWO`.
+- `PROMO_CODE` — kod w ramce. Na razie pusty (ramka ukryta).
 - `CONTACT_EMAIL` — poczta na stronach O nas i Prawne.
 - `PUBLISHER_NAME` i `PUBLISHER_ADDRESS` — zostaw puste, dopóki nie ma prawdziwych danych wydawcy. Strona prawna mówi wtedy, że danych brakuje, zamiast wymyślać firmę.
 - `CONTENT_UPDATED` — data na stronie prawnej, format `RRRR-MM-DD`.

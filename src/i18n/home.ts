@@ -1,10 +1,9 @@
-import { PROMO_CODE } from '../config';
 import type { Lang } from '../data/site';
 
 const home = {
   pl: {
     metaTitle: 'Klipowo — shorty z napisami AI',
-    metaDescription: `Poradnik, jak składać TikToki, Shorty i Reels z animowanymi napisami. Polecamy edytor Submagic. Link partnerski i kod ${PROMO_CODE}.`,
+    metaDescription: `Poradnik, jak składać TikToki, Shorty i Reels z animowanymi napisami. Polecamy edytor Submagic. Link partnerski i jasne oznaczenie reklamy.`,
     eyebrow: 'Poradnik dla twórców shortów',
     h1Before: 'Rób viralowe shorty z ',
     h1Mark: 'napisami AI',
@@ -70,7 +69,7 @@ const home = {
       },
       {
         title: 'Przeczytaj, skróć, wyślij',
-        text: `Popraw niepewne słowa, wytnij puste wstępy i sprawdź, czy tekst nie wchodzi w przyciski aplikacji. Przy płatności możesz wpisać kod ${PROMO_CODE}, jeśli pole jest na stronie.`,
+        text: `Popraw niepewne słowa, wytnij puste wstępy i sprawdź, czy tekst nie wchodzi w przyciski aplikacji.`,
       },
     ],
     finalTitle: 'Otwórz edytor na własnym klipie',
@@ -92,10 +91,6 @@ const home = {
         a: 'Za samo kliknięcie nie. Jeśli kupisz plan Submagic po przejściu z naszego linku, możemy dostać od nich prowizję. Dla Ciebie cena nie rośnie o tę prowizję.',
       },
       {
-        q: 'Czy kod obniża cenę?',
-        a: `Nie podajemy kwoty zniżki, bo jej nie ustalamy. Kod ${PROMO_CODE} jest partnerski. Przy płatności zobaczysz aktualną ofertę Submagic albo informację, że kod nie działa. Wtedy decydujesz sam.`,
-      },
-      {
         q: 'Czy napisy AI zrobią z filmu viral?',
         a: 'Nie. Napisy pomagają zrozumieć film bez dźwięku i trzymać rytm zdania. Temat, pierwsze sekundy i to, czy masz coś do powiedzenia, zostają po Twojej stronie. Nie publikujemy cudzych wyników jako obietnicy.',
       },
@@ -114,7 +109,7 @@ const home = {
   },
   en: {
     metaTitle: 'Klipowo — shorts with AI captions',
-    metaDescription: `A guide to TikToks, Shorts and Reels with animated captions. We recommend Submagic. Affiliate link and code ${PROMO_CODE}.`,
+    metaDescription: `A guide to TikToks, Shorts and Reels with animated captions. We recommend Submagic. Affiliate link and clear ad disclosure.`,
     eyebrow: 'A field guide for short-form creators',
     h1Before: 'Make viral shorts with ',
     h1Mark: 'AI captions',
@@ -180,7 +175,7 @@ const home = {
       },
       {
         title: 'Read it, cut it, export',
-        text: `Fix uncertain words, delete the empty intro and check that type isn’t sitting under the app’s buttons. At checkout you can enter ${PROMO_CODE} if the field is there.`,
+        text: `Fix uncertain words, delete the empty intro and check that type isn’t sitting under the app’s buttons.`,
       },
     ],
     finalTitle: 'Open the editor on your own clip',
@@ -200,10 +195,6 @@ const home = {
       {
         q: 'Do you get paid if I click?',
         a: 'Not for the click itself. If you buy a Submagic plan after coming from our link, we may earn a commission from them. That commission is not added to your price.',
-      },
-      {
-        q: 'Does the code lower the price?',
-        a: `We don’t state a discount, because we don’t set one. ${PROMO_CODE} is a partner code. At checkout you’ll see Submagic’s current offer, or a note that the code doesn’t apply. You decide from that screen.`,
       },
       {
         q: 'Will AI captions make a video go viral?',

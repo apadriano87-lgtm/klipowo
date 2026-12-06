@@ -115,7 +115,7 @@ for (const file of htmlFiles) {
 
 const home = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const homeEn = fs.readFileSync(path.join(dist, 'en/index.html'), 'utf8');
-if (!home.includes(PROMO_CODE) || !homeEn.includes(PROMO_CODE)) {
+if (PROMO_CODE && (!home.includes(PROMO_CODE) || !homeEn.includes(PROMO_CODE))) {
   fail('home pages do not show the promo code');
 }
 if (!home.includes('Rób viralowe shorty') || !homeEn.includes('Make viral shorts')) {

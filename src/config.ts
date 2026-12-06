@@ -27,10 +27,6 @@ function assertHttps(value: string, name: string) {
 assertHttps(SITE_URL, 'SITE_URL');
 assertHttps(AFFILIATE_URL, 'AFFILIATE_URL');
 
-if (!PROMO_CODE.trim()) {
-  throw new Error('PROMO_CODE is empty');
-}
-
 export {
   AFFILIATE_URL,
   CONTACT_EMAIL,

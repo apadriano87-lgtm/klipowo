@@ -4,14 +4,15 @@
  *
  * SITE_URL       Public origin for canonical URLs, Open Graph, sitemap and robots.
  *                No trailing slash. Placeholder domain until DNS is live.
- * AFFILIATE_URL  Submagic affiliate link. Replace PLACEHOLDER when you have it.
- * PROMO_CODE     Partner code printed on the site and copied from the promo box.
+ * AFFILIATE_URL  Submagic affiliate link. FirstPromoter link, fp_sid=web marks site traffic.
+ * PROMO_CODE     Partner code. Leave empty until a real code exists: the promo box and
+ *                all code/discount wording are then hidden.
  */
 
 export const SITE_NAME = 'Klipowo';
 export const SITE_URL = 'https://klipowo.pl';
-export const AFFILIATE_URL = 'https://www.submagic.co/';
-export const PROMO_CODE = 'KLIPOWO';
+export const AFFILIATE_URL = 'https://submagic.co/?via=adrian-99c6f8&fp_sid=web';
+export const PROMO_CODE = '';
 
 /** Public contact. Not a Submagic support address. */
 export const CONTACT_EMAIL = 'kontakt@klipowo.pl';
