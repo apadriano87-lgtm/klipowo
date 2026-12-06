@@ -168,7 +168,7 @@ h2 {
   font-weight: 800;
   letter-spacing: -0.04em;
   font-size: 1.2rem;
-  color: var(--ink);
+  color: #FF4F01;
   min-height: 44px;
 }
 
@@ -180,7 +180,7 @@ h2 {
 
 .logo--light,
 .logo--light:visited {
-  color: #fff7f2;
+  color: #FF4F01;
 }
 
 .desk-nav,

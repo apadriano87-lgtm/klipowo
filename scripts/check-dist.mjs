@@ -43,6 +43,8 @@ const expected = [
   'en/50-hooks.pdf',
   'sitemap.xml',
   'robots.txt',
+  'llms.txt',
+  'llms-full.txt',
   'favicon.svg',
   '.htaccess',
 ];
@@ -158,6 +160,59 @@ if (!homeEn.includes('Free: 50 hooks') || !homeEn.includes('/en/50-hooks.pdf')) 
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
 if (!robots.includes(`${SITE_URL}/sitemap.xml`)) fail('robots.txt sitemap URL is wrong');
+if (!robots.includes('User-agent: *') || !robots.includes('Allow: /')) fail('robots.txt is missing the global allow');
+for (const agent of [
+  'Googlebot',
+  'Bingbot',
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'PerplexityBot',
+  'ClaudeBot',
+  'Claude-SearchBot',
+  'Google-Extended',
+  'Applebot-Extended',
+  'CCBot',
+]) {
+  if (!robots.includes(`User-agent: ${agent}`)) fail(`robots.txt is missing ${agent}`);
+}
+
+const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
+const llmsFull = fs.readFileSync(path.join(dist, 'llms-full.txt'), 'utf8');
+for (const [name, body] of [
+  ['llms.txt', llms],
+  ['llms-full.txt', llmsFull],
+]) {
+  if (!body.startsWith('# Klipowo')) fail(`${name} is missing the H1 title`);
+  if (!body.includes(`${SITE_URL}/`)) fail(`${name} is missing the site URL`);
+  if (!body.includes(`${SITE_URL}/en/`)) fail(`${name} is missing the English home URL`);
+  if (!body.includes(`${SITE_URL}/50-hookow.pdf`)) fail(`${name} is missing the Polish PDF`);
+  if (!body.includes(`${SITE_URL}/en/50-hooks.pdf`)) fail(`${name} is missing the English PDF`);
+  if (!body.includes(`${SITE_URL}/blog/automatyczne-napisy-tiktok-nie-dzialaja/`)) {
+    fail(`${name} is missing a Polish blog URL`);
+  }
+  if (!body.includes(`${SITE_URL}/en/blog/tiktok-auto-captions-not-working/`)) {
+    fail(`${name} is missing an English blog URL`);
+  }
+}
+
+const indexNowKeys = fs
+  .readdirSync(dist)
+  .filter((name) => /^[A-Za-z0-9-]{8,128}\.txt$/.test(name) && !['robots.txt', 'llms.txt', 'llms-full.txt'].includes(name));
+if (indexNowKeys.length !== 1) {
+  fail(`expected exactly one IndexNow key file in dist/, found ${indexNowKeys.join(', ') || 'none'}`);
+} else {
+  const key = indexNowKeys[0].slice(0, -4);
+  const body = fs.readFileSync(path.join(dist, indexNowKeys[0]), 'utf8').trim();
+  if (body !== key) fail(`IndexNow key file ${indexNowKeys[0]} does not contain its own key`);
+}
+
+if (!home.includes('"@type":"Organization"') || !homeEn.includes('"@type":"Organization"')) {
+  fail('home pages are missing Organization JSON-LD');
+}
+if (!home.includes('"@type":"WebSite"') || !homeEn.includes('"@type":"WebSite"')) {
+  fail('home pages are missing WebSite JSON-LD');
+}
 
 const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
 for (const needle of [

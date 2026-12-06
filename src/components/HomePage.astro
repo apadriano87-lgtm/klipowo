@@ -1,5 +1,5 @@
 ---
-import { absolute, SITE_NAME } from '../config';
+import { absolute, CONTACT_EMAIL, SITE_NAME } from '../config';
 import { examples, pages, type Lang } from '../data/site';
 import { homeCopy } from '../i18n/home';
 import { ui } from '../i18n/ui';
@@ -31,13 +31,28 @@ const faqLd = {
   })),
 };
 
+const organizationLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': absolute('/#organization'),
+  name: SITE_NAME,
+  url: absolute('/'),
+  email: CONTACT_EMAIL,
+  logo: {
+    '@type': 'ImageObject',
+    url: absolute('/icon-512.png'),
+  },
+};
+
 const websiteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
+  '@id': absolute(lang === 'pl' ? '/#website' : '/en/#website'),
   name: SITE_NAME,
   url: absolute(pages.home[lang]),
   inLanguage: ['pl-PL', 'en-US'],
   description: t.metaDescription,
+  publisher: { '@id': absolute('/#organization') },
 };
 ---
 
@@ -48,7 +63,7 @@ const websiteLd = {
   pathPl={pages.home.pl}
   pathEn={pages.home.en}
   current="home"
-  jsonLd={[websiteLd, faqLd]}
+  jsonLd={[organizationLd, websiteLd, faqLd]}
 >
   <section class="hero">
     <div class="wrap hero-grid">
