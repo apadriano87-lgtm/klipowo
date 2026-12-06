@@ -14,12 +14,12 @@
   --muted: #5c5658;
   --line: #e4d9d4;
   --orange: #ff4f01;
-  --red: #e11d2e;
+  --red: #ff8a1f;
   --link: #b81500;
   --max: 1120px;
   --font: "Open Sans", "Segoe UI", sans-serif;
   --mono: ui-monospace, "Segoe UI Mono", Consolas, monospace;
-  --grad: linear-gradient(120deg, #ff4f01 0%, #ff3b1a 48%, #e11d2e 100%);
+  --grad: linear-gradient(120deg, #ff5a00 0%, #ff7a1a 50%, #ff9a3c 100%);
   color-scheme: light;
 }
 

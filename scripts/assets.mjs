@@ -18,7 +18,7 @@ function ogCard({ eyebrow, subtitle }) {
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#F6F6F8"/>
   <rect width="1200" height="14" fill="#FF4F01"/>
-  <rect x="0" y="0" width="280" height="14" fill="#E11D2E"/>
+  <rect x="0" y="0" width="280" height="14" fill="#FF9A3C"/>
   <circle cx="96" cy="168" r="10" fill="#FF4F01"/>
   <text x="120" y="176" fill="#B81500" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" letter-spacing="4">${escape(eyebrow)}</text>
   <text x="80" y="320" fill="#201515" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="124" font-weight="800">Klipowo</text>
@@ -26,7 +26,7 @@ function ogCard({ eyebrow, subtitle }) {
   <text x="84" y="540" fill="#201515" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700">klipowo.pl</text>
   <rect x="860" y="110" width="230" height="420" rx="36" fill="none" stroke="#201515" stroke-opacity="0.35" stroke-width="4"/>
   <rect x="910" y="360" width="130" height="36" rx="8" fill="#FF4F01"/>
-  <rect x="940" y="414" width="80" height="18" rx="6" fill="#E11D2E"/>
+  <rect x="940" y="414" width="80" height="18" rx="6" fill="#FF9A3C"/>
 </svg>`;
 }
 
@@ -35,7 +35,7 @@ const mark = `<?xml version="1.0" encoding="UTF-8"?>
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FF4F01"/>
-      <stop offset="1" stop-color="#E11D2E"/>
+      <stop offset="1" stop-color="#FF9A3C"/>
     </linearGradient>
   </defs>
   <rect width="36" height="36" rx="10" fill="url(#g)"/>
