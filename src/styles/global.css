@@ -238,6 +238,10 @@ h2 {
   position: static;
 }
 
+.nav-details:not([open]) .panel {
+  display: none;
+}
+
 .nav-details summary {
   list-style: none;
   width: 44px;
@@ -721,7 +725,10 @@ h2 {
 }
 
 .prose {
-  max-width: 68ch;
+  width: 100%;
+  max-width: min(68ch, 100%);
+  min-width: 0;
+  overflow-x: auto;
   padding-bottom: 1rem;
 }
 
@@ -795,6 +802,7 @@ blockquote {
 
 .table-wrap {
   overflow-x: auto;
+  max-width: 100%;
   margin-top: 1rem;
   border: 1px solid var(--line);
   border-radius: 16px;

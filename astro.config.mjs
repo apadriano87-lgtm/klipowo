@@ -1,17 +1,29 @@
 import { defineConfig } from 'astro/config';
 import { SITE_URL } from './site.config.mjs';
 
-function rehypeAffiliateLinks() {
+function rehypeArticleHtml() {
   const walk = (node) => {
-    if (!node || typeof node !== 'object') return;
-    if (node.type === 'element' && node.tagName === 'a') {
-      const href = String(node.properties?.href ?? '');
-      if (href.includes('submagic.co')) {
-        node.properties.rel = 'sponsored noopener noreferrer';
-        node.properties.target = '_blank';
+    if (!node || typeof node !== 'object' || !Array.isArray(node.children)) return;
+    for (let i = 0; i < node.children.length; i += 1) {
+      const child = node.children[i];
+      if (child?.type === 'element' && child.tagName === 'table') {
+        node.children[i] = {
+          type: 'element',
+          tagName: 'div',
+          properties: { className: ['table-wrap'] },
+          children: [child],
+        };
+        continue;
       }
+      if (child?.type === 'element' && child.tagName === 'a') {
+        const href = String(child.properties?.href ?? '');
+        if (href.includes('submagic.co')) {
+          child.properties.rel = 'sponsored noopener noreferrer';
+          child.properties.target = '_blank';
+        }
+      }
+      walk(child);
     }
-    for (const child of node.children ?? []) walk(child);
   };
   return (tree) => walk(tree);
 }
@@ -20,7 +32,7 @@ export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
   markdown: {
-    rehypePlugins: [rehypeAffiliateLinks],
+    rehypePlugins: [rehypeArticleHtml],
   },
   build: {
     format: 'directory',
