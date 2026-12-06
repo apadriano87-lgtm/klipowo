@@ -3,7 +3,6 @@ import { PROMO_CODE } from '../config';
 import type { Lang } from '../data/site';
 import { ui } from '../i18n/ui';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
 
 interface Props {
   lang: Lang;
@@ -34,8 +33,7 @@ const t = ui[lang];
       </button>
       <p class="sr-only" aria-live="polite" data-copy-status></p>
       <p class="fine">{t.promoText}</p>
-      <CtaLink lang={lang} id={`${id}-cta`} />
-      <Disclosure lang={lang} />
+      <CtaLink lang={lang} id={`${id}-cta`} meta={false} />
     </div>
   </div>
 </section>

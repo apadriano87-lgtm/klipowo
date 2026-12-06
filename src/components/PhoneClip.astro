@@ -1,0 +1,28 @@
+---
+interface Props {
+  src: string;
+  poster: string;
+  title: string;
+}
+
+const { src, poster, title } = Astro.props;
+---
+
+<figure class="device">
+  <div class="device-screen">
+    <video
+      poster={poster}
+      muted
+      playsinline
+      loop
+      preload="none"
+      controls
+      width="1080"
+      height="1920"
+      aria-label={title}
+    >
+      <source src={src} type="video/mp4" />
+    </video>
+  </div>
+  <figcaption>{title}</figcaption>
+</figure>

@@ -16,24 +16,31 @@ function escape(value) {
 function ogCard({ eyebrow, subtitle }) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#09090b"/>
-  <rect width="1200" height="14" fill="#DFF64A"/>
-  <circle cx="96" cy="168" r="10" fill="#DFF64A"/>
-  <text x="120" y="176" fill="#DFF64A" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" letter-spacing="4">${escape(eyebrow)}</text>
-  <text x="80" y="320" fill="#F6F3EC" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="124" font-weight="800">Klipowo</text>
-  <text x="84" y="400" fill="#C9C3D2" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="600">${escape(subtitle)}</text>
-  <text x="84" y="540" fill="#F6F3EC" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700">klipowo.pl</text>
-  <rect x="860" y="110" width="230" height="420" rx="36" fill="none" stroke="#F6F3EC" stroke-opacity="0.35" stroke-width="4"/>
-  <rect x="910" y="360" width="130" height="36" rx="8" fill="#DFF64A"/>
-  <rect x="940" y="414" width="80" height="18" rx="6" fill="#F6F3EC" fill-opacity="0.35"/>
+  <rect width="1200" height="630" fill="#F6F6F8"/>
+  <rect width="1200" height="14" fill="#FF4F01"/>
+  <rect x="0" y="0" width="280" height="14" fill="#E11D2E"/>
+  <circle cx="96" cy="168" r="10" fill="#FF4F01"/>
+  <text x="120" y="176" fill="#B81500" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" letter-spacing="4">${escape(eyebrow)}</text>
+  <text x="80" y="320" fill="#201515" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="124" font-weight="800">Klipowo</text>
+  <text x="84" y="400" fill="#5C5658" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="600">${escape(subtitle)}</text>
+  <text x="84" y="540" fill="#201515" font-family="Inter, Liberation Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700">klipowo.pl</text>
+  <rect x="860" y="110" width="230" height="420" rx="36" fill="none" stroke="#201515" stroke-opacity="0.35" stroke-width="4"/>
+  <rect x="910" y="360" width="130" height="36" rx="8" fill="#FF4F01"/>
+  <rect x="940" y="414" width="80" height="18" rx="6" fill="#E11D2E"/>
 </svg>`;
 }
 
 const mark = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 36 36">
-  <rect width="36" height="36" rx="10" fill="#DFF64A"/>
-  <path d="M14.2 11.2v13.6L26.4 18 14.2 11.2z" fill="#151807"/>
-  <path d="M10 28.2h16" stroke="#151807" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4F01"/>
+      <stop offset="1" stop-color="#E11D2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="10" fill="url(#g)"/>
+  <path d="M14.2 11.2v13.6L26.4 18 14.2 11.2z" fill="#201515"/>
+  <path d="M10 28.2h16" stroke="#201515" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>
 </svg>`;
 
 async function png(svg, file, width, height) {

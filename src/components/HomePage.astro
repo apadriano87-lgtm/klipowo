@@ -1,12 +1,10 @@
 ---
 import { absolute, SITE_NAME } from '../config';
-import type { Lang } from '../data/site';
+import { examples, pages, type Lang } from '../data/site';
 import { homeCopy } from '../i18n/home';
-import { pages } from '../data/site';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
-import PhoneDemo from './PhoneDemo.astro';
+import PhoneClip from './PhoneClip.astro';
 import Promo from './Promo.astro';
 
 interface Props {
@@ -15,6 +13,8 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = homeCopy(lang);
+const clips = examples[lang];
+const heroClip = clips[0];
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -22,10 +22,7 @@ const faqLd = {
   mainEntity: t.faq.map((item) => ({
     '@type': 'Question',
     name: item.q,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.a,
-    },
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
   })),
 };
 
@@ -49,35 +46,42 @@ const websiteLd = {
   jsonLd={[websiteLd, faqLd]}
 >
   <section class="hero">
-    <div class="wrap hero-copy">
-      <p class="kicker">{t.eyebrow}</p>
-      <h1>{t.h1Before}<em>{t.h1Mark}</em>{t.h1After}</h1>
-      <p class="lead">{t.lead}</p>
-      <p class="fine">{t.fine}</p>
-      <div class="cta-row">
-        <CtaLink lang={lang} id="hero" label={t.cta} />
-        <a class="btn ghost" href={`#${t.stepsId}`}>{t.cta2}</a>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">{t.eyebrow}</p>
+        <h1>{t.h1Before}<em>{t.h1Mark}</em>{t.h1After}</h1>
+        <p class="lead">{t.lead}</p>
+        <p class="fine">{t.fine}</p>
+        <div class="cta-row">
+          <CtaLink lang={lang} id="hero" label={t.cta} meta />
+          <a class="btn ghost" href={`#${t.stepsId}`}>{t.cta2}</a>
+        </div>
+        <ul class="notes">
+          {t.notes.map((note) => <li>{note}</li>)}
+        </ul>
       </div>
-      <ul class="notes">
-        {t.notes.map((note) => <li>{note}</li>)}
-      </ul>
+      <PhoneClip src={heroClip.src} poster={heroClip.poster} title={heroClip.title} />
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap preview-grid">
+  <section class="section band" id={t.stepsId}>
+    <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.previewKicker}</p>
-        <h2>{t.previewTitle}</h2>
-        <p class="lead">{t.previewText}</p>
-        <p class="preview-note">{t.previewNote}</p>
+        <p class="kicker">{t.stepsKicker}</p>
+        <h2>{t.stepsTitle}</h2>
+        <p class="lead">{t.stepsIntro}</p>
       </div>
-      <PhoneDemo
-        beforeLabel={t.beforeLabel}
-        afterLabel={t.afterLabel}
-        beforeLine={t.beforeLine}
-        words={t.words}
-      />
+      <div class="steps">
+        {
+          t.steps.map((step, index) => (
+            <article>
+              <p class="num" aria-hidden="true">{index + 1}</p>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </article>
+          ))
+        }
+      </div>
     </div>
   </section>
 
@@ -100,24 +104,36 @@ const websiteLd = {
     </div>
   </section>
 
-  <section class="section" id={t.stepsId}>
+  <section class="section band-peach">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.stepsKicker}</p>
-        <h2>{t.stepsTitle}</h2>
-        <p class="lead">{t.stepsIntro}</p>
+        <p class="kicker">{t.previewKicker}</p>
+        <h2>{t.previewTitle}</h2>
+        <p class="lead">{t.previewText}</p>
       </div>
-      <div class="steps">
+      <div class="example-row">
+        {clips.map((clip) => <PhoneClip src={clip.src} poster={clip.poster} title={clip.title} />)}
+      </div>
+      <p class="preview-note">{t.previewNote}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{t.usesKicker}</p>
+        <h2>{t.usesTitle}</h2>
+      </div>
+      <ul class="uses">
         {
-          t.steps.map((step, index) => (
-            <article>
-              <p class="num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</p>
-              <h3>{step.title}</h3>
-              <p>{step.text}</p>
-            </article>
+          t.uses.map((item) => (
+            <li>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </li>
           ))
         }
-      </div>
+      </ul>
     </div>
   </section>
 
@@ -145,7 +161,6 @@ const websiteLd = {
     </div>
   </section>
 
-
   <section class="section" id={t.faqId}>
     <div class="wrap">
       <div class="section-head">
@@ -171,9 +186,7 @@ const websiteLd = {
         <h2>{t.finalTitle}</h2>
         <p class="lead">{t.finalText}</p>
       </div>
-      <CtaLink lang={lang} id="final" label={t.cta} />
-      <div style="height: 0.8rem"></div>
-      <Disclosure lang={lang} />
+      <CtaLink lang={lang} id="final" label={t.cta} meta={false} />
     </div>
   </section>
 </Base>

@@ -2,7 +2,6 @@
 import { pages, type Lang } from '../data/site';
 import { ui } from '../i18n/ui';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
 import Logo from './Logo.astro';
 
 interface Props {
@@ -39,7 +38,7 @@ const items = [
         <a href={pathEn} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
       </nav>
       <div class="desk-cta">
-        <CtaLink lang={lang} id="header-desk" size="sm" meta={false} />
+        <CtaLink lang={lang} id="header-desk" size="sm" meta={current !== 'home'} />
       </div>
       <details class="nav-details">
         <summary>
@@ -60,15 +59,9 @@ const items = [
               ))
             }
           </nav>
-          <CtaLink lang={lang} id="header-menu" meta={false} />
-          <Disclosure lang={lang} />
+          <CtaLink lang={lang} id="header-menu" meta={current !== 'home'} />
         </div>
       </details>
-    </div>
-  </div>
-  <div class="disclose-bar">
-    <div class="wrap">
-      <Disclosure lang={lang} />
     </div>
   </div>
 </header>

@@ -5,7 +5,6 @@ import { aboutCopy } from '../i18n/about';
 import { ui } from '../i18n/ui';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
 
 interface Props {
   lang: Lang;
@@ -47,8 +46,7 @@ const compare = getPost('compare');
         <p>
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </p>
-        <CtaLink lang={lang} id="about" />
-        <Disclosure lang={lang} />
+        <CtaLink lang={lang} id="about" meta={false} />
       </section>
     </div>
     <nav class="link-row" aria-label={labels.related}>

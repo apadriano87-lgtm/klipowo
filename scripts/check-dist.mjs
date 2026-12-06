@@ -123,6 +123,18 @@ if (PROMO_CODE && (!home.includes(PROMO_CODE) || !homeEn.includes(PROMO_CODE))) 
 if (!home.includes('Rób viralowe shorty') || !homeEn.includes('Make viral shorts')) {
   fail('hero copy is missing');
 }
+if (!home.includes('Link partnerski #reklama') || !homeEn.includes('Affiliate link #ad')) {
+  fail('home is missing the short affiliate note');
+}
+if (!home.includes('/examples/klip-01-PL-napisy-ai-w-2-minuty.mp4')) {
+  fail('Polish home is missing example clips');
+}
+if (!homeEn.includes('/examples/clip-04-EN-ai-captions-in-2-minutes.mp4')) {
+  fail('English home is missing example clips');
+}
+if (home.includes('disclose-bar') || homeEn.includes('disclose-bar')) {
+  fail('disclosure banner is still on the home page');
+}
 if (!home.includes('Pobierz za darmo 50 hooków') || !home.includes('/50-hookow.pdf')) {
   fail('Polish home is missing the lead-magnet download');
 }

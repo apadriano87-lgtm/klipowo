@@ -1,5 +1,5 @@
 ---
-import { AFFILIATE_HOST, AFFILIATE_URL } from '../config';
+import { AFFILIATE_URL } from '../config';
 import type { Lang } from '../data/site';
 import { ui } from '../i18n/ui';
 
@@ -11,7 +11,7 @@ interface Props {
   meta?: boolean;
 }
 
-const { lang, id, label, size = 'md', meta = true } = Astro.props;
+const { lang, id, label, size = 'md', meta = false } = Astro.props;
 const t = ui[lang];
 const text = label ?? t.cta;
 const partnerId = `${id}-partner`;
@@ -39,11 +39,7 @@ const partnerId = `${id}-partner`;
   </a>
   {
     meta && (
-      <p class="partner-line" id={partnerId}>
-        <span>{t.partnerTag}</span>
-        <span class="dot" aria-hidden="true">·</span>
-        <span translate="no">{AFFILIATE_HOST}</span>
-      </p>
+      <p class="partner-line" id={partnerId}>{t.adLine}</p>
     )
   }
 </div>

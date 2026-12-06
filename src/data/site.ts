@@ -114,3 +114,46 @@ export function getPost(key: string) {
 export function otherPosts(key: string) {
   return posts.filter((item) => item.key !== key);
 }
+
+export interface ExampleClip {
+  src: string;
+  poster: string;
+  title: string;
+}
+
+export const examples: Record<Lang, readonly ExampleClip[]> = {
+  pl: [
+    {
+      src: '/examples/klip-01-PL-napisy-ai-w-2-minuty.mp4',
+      poster: '/examples/klip-01-PL-napisy-ai-w-2-minuty-cover.png',
+      title: 'Napisy AI w 2 minuty',
+    },
+    {
+      src: '/examples/klip-02-PL-3-hooki-do-skopiowania.mp4',
+      poster: '/examples/klip-02-PL-3-hooki-do-skopiowania-cover.png',
+      title: '3 hooki do skopiowania',
+    },
+    {
+      src: '/examples/klip-03-PL-ten-sam-klip-a-czy-b.mp4',
+      poster: '/examples/klip-03-PL-ten-sam-klip-a-czy-b-cover.png',
+      title: 'Ten sam klip: A czy B',
+    },
+  ],
+  en: [
+    {
+      src: '/examples/clip-04-EN-ai-captions-in-2-minutes.mp4',
+      poster: '/examples/clip-04-EN-ai-captions-in-2-minutes-cover.png',
+      title: 'AI captions in 2 minutes',
+    },
+    {
+      src: '/examples/clip-05-EN-3-hooks-to-steal.mp4',
+      poster: '/examples/clip-05-EN-3-hooks-to-steal-cover.png',
+      title: '3 hooks to steal',
+    },
+    {
+      src: '/examples/clip-06-EN-same-clip-a-or-b.mp4',
+      poster: '/examples/clip-06-EN-same-clip-a-or-b-cover.png',
+      title: 'Same clip: A or B',
+    },
+  ],
+};

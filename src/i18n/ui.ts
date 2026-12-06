@@ -15,6 +15,7 @@ export const ui = {
     legal: 'Prawne',
     cta: 'Wypróbuj Submagic',
     partnerTag: 'Link partnerski',
+    adLine: 'Link partnerski #reklama',
     disclosure:
       'Linki partnerskie: jeśli kupisz, dostaniemy prowizję bez dodatkowych kosztów dla Ciebie.',
     details: 'Szczegóły',
@@ -54,6 +55,7 @@ export const ui = {
     legal: 'Legal',
     cta: 'Try Submagic',
     partnerTag: 'Affiliate link',
+    adLine: 'Affiliate link #ad',
     disclosure:
       'Affiliate links: if you buy, we earn a commission at no extra cost to you.',
     details: 'Details',

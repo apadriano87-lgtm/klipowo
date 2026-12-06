@@ -5,7 +5,6 @@ import { ui } from '../i18n/ui';
 import { formatDate, seoTitle } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
 
 interface Props {
   lang: Lang;
@@ -105,8 +104,7 @@ const breadcrumbLd = {
     <aside class="end-cta">
       <h2>{t.endCtaTitle}</h2>
       <p class="fine">{t.endCtaText}</p>
-      <CtaLink lang={lang} id={`end-${post.key}`} />
-      <Disclosure lang={lang} />
+      <CtaLink lang={lang} id={`end-${post.key}`} meta={false} />
     </aside>
   </div>
 </Base>

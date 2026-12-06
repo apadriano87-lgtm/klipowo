@@ -103,6 +103,26 @@ const home = {
         a: 'Nie mamy kont, formularzy ani własnej analityki. Hosting może zapisywać techniczne logi serwera. Po kliknięciu w Submagic obowiązuje już ich polityka prywatności. Szczegóły są na stronie prawnej.',
       },
     ],
+    usesKicker: 'Dla kogo',
+    usesTitle: 'Cztery sytuacje, w których ten warsztat się przydaje',
+    uses: [
+      {
+        title: 'Mówisz do kamery',
+        text: 'Jedna osoba, jedno zdanie, pionowy kadr. Napisy idą za głosem, a Ty poprawiasz imiona i liczby przed publikacją.',
+      },
+      {
+        title: 'Masz dłuższe nagranie',
+        text: 'Podcast, rozmowa, webinar. Najpierw wycinasz fragment, który da się opowiedzieć w kilkadziesiąt sekund, potem dokładają się napisy.',
+      },
+      {
+        title: 'Liczą się pierwsze sekundy',
+        text: 'Hook ma być na ekranie, nie tylko w dźwięku. Obok jest PDF z 50 takimi początkami, do przerobienia własnym tematem.',
+      },
+      {
+        title: 'Składasz szerzej niż talking head',
+        text: 'Wiele ujęć, efekty, tempo pod bit: do tego często lepszy jest CapCut. Porównanie na blogu mówi wprost, gdzie które narzędzie zostawić.',
+      },
+    ],
     magnetId: 'hooki',
     magnetKicker: 'Darmowy PDF',
     magnetTitle: 'Pobierz za darmo 50 hooków',
@@ -214,6 +234,26 @@ const home = {
       {
         q: 'Does this site collect my data?',
         a: 'We have no accounts, no forms and no analytics of our own. The host may keep technical server logs. After you click through to Submagic, their privacy policy applies. The legal page has the detail.',
+      },
+    ],
+    usesKicker: 'Who it’s for',
+    usesTitle: 'Four situations where this craft earns its keep',
+    uses: [
+      {
+        title: 'You talk to the camera',
+        text: 'One person, one idea, a vertical frame. Captions follow the voice, and you still fix names and numbers before you post.',
+      },
+      {
+        title: 'You already have a longer recording',
+        text: 'A podcast, a conversation, a webinar. Cut the piece that can be said in under a minute, then add the captions.',
+      },
+      {
+        title: 'The opening seconds matter',
+        text: 'The hook has to be on screen, not only in the audio. The PDF next to this has 50 openings to rewrite in your own topic.',
+      },
+      {
+        title: 'The edit is more than a talking head',
+        text: 'Lots of shots, effects, timing to a beat: CapCut is often the better tool there. The blog comparison says which job belongs where.',
       },
     ],
     magnetId: 'hooks',

@@ -4,8 +4,8 @@
   "description": "Poradnik o shortach z napisami AI.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#09090b",
-  "theme_color": "#09090b",
+  "background_color": "#F6F6F8",
+  "theme_color": "#FF4F01",
   "lang": "pl",
   "icons": [
     {

@@ -5,7 +5,6 @@ import { legalCopy } from '../i18n/legal';
 import { formatDate } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
-import Disclosure from './Disclosure.astro';
 
 interface Props {
   lang: Lang;
@@ -74,12 +73,7 @@ const publishedAddress = PUBLISHER_ADDRESS.trim();
                 ))}
               </p>
             )}
-            {'cta' in section && section.cta && (
-              <>
-                <CtaLink lang={lang} id={`legal-${section.id}`} />
-                <Disclosure lang={lang} />
-              </>
-            )}
+            {'cta' in section && section.cta && <CtaLink lang={lang} id={`legal-${section.id}`} meta={false} />}
           </section>
         ))
       }
