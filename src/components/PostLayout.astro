@@ -6,16 +6,28 @@ import { formatDate, seoTitle } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
 
+interface RelatedLink {
+  title: string;
+  path: string;
+  date: string;
+}
+
 interface Props {
   lang: Lang;
   post: Post;
+  disclosure?: string;
+  relatedLinks?: RelatedLink[];
 }
 
-const { lang, post } = Astro.props;
+const { lang, post, disclosure, relatedLinks } = Astro.props;
 const copy = post[lang];
 const t = ui[lang];
 const title = seoTitle(copy.seoTitle ?? copy.title);
-const related = otherPosts(post.key);
+const related = relatedLinks ?? otherPosts(post.key).map((item) => ({
+  title: item[lang].title,
+  path: item[lang].path,
+  date: item.date,
+}));
 const homeName = lang === 'pl' ? 'Start' : 'Home';
 
 const articleLd = {
@@ -72,10 +84,15 @@ const breadcrumbLd = {
     <header class="page-hero">
       <p class="kicker">{copy.kicker}</p>
       <h1>{copy.title}</h1>
+      {disclosure && <p class="post-disclosure">{disclosure}</p>}
       <p class="meta-line">
         <time datetime={post.date}>{formatDate(post.date, lang)}</time>
-        {' · '}
-        {post.minutes} {t.read}
+        {post.minutes > 0 && (
+          <>
+            {' · '}
+            {post.minutes} {t.read}
+          </>
+        )}
         {' · '}
         <span translate="no">{SITE_NAME}</span>
       </p>
@@ -90,8 +107,8 @@ const breadcrumbLd = {
         {
           related.map((item) => (
             <li>
-              <a href={item[lang].path}>
-                <span>{item[lang].title}</span>
+              <a href={item.path}>
+                <span>{item.title}</span>
                 <small>
                   <time datetime={item.date}>{formatDate(item.date, lang)}</time>
                 </small>

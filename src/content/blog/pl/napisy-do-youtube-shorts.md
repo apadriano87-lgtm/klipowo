@@ -58,7 +58,7 @@ Jak to zrobić po polsku:
 3. Wybierz styl (kolor, czcionka, podświetlanie słów) i wyeksportuj film w pionie 9:16.
 4. Wgraj ten plik jako Short.
 
-Do wyboru jest kilka narzędzi. Opis darmowych opcji znajdziesz w tekście [darmowa alternatywa dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy). Jednym z płatnych narzędzi jest Submagic: według strony producenta obsługuje 118 języków, w tym polski, i tworzy animowane napisy słowo po słowie. Ma wersję darmową ze znakiem wodnym oraz plany płatne (ceny zebrałem w tekście [Submagic cena](/blog/submagic-cena)). Jeśli chcesz zobaczyć efekt na swoim filmie, [wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-youtube-shorts).
+Do wyboru jest kilka narzędzi. Opis darmowych opcji znajdziesz w tekście [darmowa alternatywa dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy/). Jednym z płatnych narzędzi jest Submagic: według strony producenta obsługuje 118 języków, w tym polski, i tworzy animowane napisy słowo po słowie. Ma wersję darmową ze znakiem wodnym oraz plany płatne (ceny zebrałem w tekście [Submagic cena](/blog/submagic-cena/)). Jeśli chcesz zobaczyć efekt na swoim filmie, [wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-youtube-shorts).
 
 ## Co wybrać? Prosta tabela
 

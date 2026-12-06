@@ -61,7 +61,7 @@ Według centrum pomocy Submagic jest plan darmowy bez karty, 15 kredytów, czyli
 
 ## Brak zwrotów: co to oznacza w praktyce
 
-Centrum pomocy mówi jasno, że Submagic nie oferuje zwrotów za usługę. Cennik pokazuje domyślnie rozliczenie roczne, więc łatwo kliknąć roczny plan, mając na myśli miesięczny. Ponieważ opinie użytkowników pokazują, że wokół zwrotów i odnowień jest najwięcej problemów (szczegóły w [opiniach o Submagic](/blog/submagic-opinie)), rozsądna kolejność to:
+Centrum pomocy mówi jasno, że Submagic nie oferuje zwrotów za usługę. Cennik pokazuje domyślnie rozliczenie roczne, więc łatwo kliknąć roczny plan, mając na myśli miesięczny. Ponieważ opinie użytkowników pokazują, że wokół zwrotów i odnowień jest najwięcej problemów (szczegóły w [opiniach o Submagic](/blog/submagic-opinie/)), rozsądna kolejność to:
 
 1. plan darmowy na test,
 2. plan miesięczny na 1-2 miesiące,
@@ -71,7 +71,7 @@ Anulowanie, według pomocy, odbywa się w ustawieniach konta i działa na koniec
 
 ## Porównanie z CapCut
 
-CapCut Pro według strony cennika kosztuje 19,99 USD miesięcznie lub 179,99 USD rocznie (ceny orientacyjne), ale to pełny edytor wideo, nie narzędzie wyspecjalizowane w napisach. Zależnie od potrzeb to inne produkty. Szersze porównanie: [Submagic czy CapCut](/blog/submagic-czy-capcut) i [darmowe alternatywy do napisów](/blog/darmowa-alternatywa-capcut-napisy).
+CapCut Pro według strony cennika kosztuje 19,99 USD miesięcznie lub 179,99 USD rocznie (ceny orientacyjne), ale to pełny edytor wideo, nie narzędzie wyspecjalizowane w napisach. Zależnie od potrzeb to inne produkty. Szersze porównanie: [Submagic czy CapCut](/blog/submagic-czy-capcut/) i [darmowe alternatywy do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
 
 ## Który plan wybrać
 

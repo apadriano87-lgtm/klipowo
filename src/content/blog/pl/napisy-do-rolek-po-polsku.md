@@ -51,8 +51,8 @@ Co daje:
 Co możesz wybrać:
 
 - **CapCut** (telefon, przeglądarka, komputer). Polski interfejs jest, ale CapCut nie publikuje oficjalnej listy języków napisów, a część funkcji napisów może wymagać planu Pro, więc zrób próbny eksport. Plan Pro kosztuje według strony CapCut USD 19,99 miesięcznie lub 179,99 rocznie (ceny orientacyjne, zależą od regionu).
-- **Submagic.** Strona producenta podaje obsługę 118 języków, polski jest na liście. Animowane napisy słowo po słowie, emoji, szablony stylów i poprawianie słów w edytorze. Wersja darmowa daje kilka filmów próbnych ze znakiem wodnym, płatne plany zdejmują znak wodny. Szczegóły: [cennik Submagic](/blog/submagic-cena). Uczciwa ocena z minusami: [opinie o Submagic](/blog/submagic-opinie).
-- **Aplikacje mobilne z napisami AI**, np. VN czy Captions Bro (według opisów producentów eksport bez znaku wodnego), opisane w tekście o [darmowych alternatywach CapCuta](/blog/darmowa-alternatywa-capcut-napisy).
+- **Submagic.** Strona producenta podaje obsługę 118 języków, polski jest na liście. Animowane napisy słowo po słowie, emoji, szablony stylów i poprawianie słów w edytorze. Wersja darmowa daje kilka filmów próbnych ze znakiem wodnym, płatne plany zdejmują znak wodny. Szczegóły: [cennik Submagic](/blog/submagic-cena/). Uczciwa ocena z minusami: [opinie o Submagic](/blog/submagic-opinie/).
+- **Aplikacje mobilne z napisami AI**, np. VN czy Captions Bro (według opisów producentów eksport bez znaku wodnego), opisane w tekście o [darmowych alternatywach CapCuta](/blog/darmowa-alternatywa-capcut-napisy/).
 
 Jeśli chcesz zobaczyć, jak wyglądają napisy po polsku na Twoim własnym nagraniu, [spróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-rolek-po-polsku). To tylko test, bo darmowe eksporty mają znak wodny.
 

@@ -51,8 +51,8 @@ What you gain:
 Options to consider:
 
 - **CapCut** works on phone, web and desktop. It doesn't publish an official list of caption languages, and some caption features may need the Pro plan (USD 19.99 per month or USD 179.99 per year, indicative, as shown on CapCut's pricing page on 6 Dec 2026), so test an export first.
-- **Submagic.** Its site lists 118 languages and animated word-by-word captions with templates. The free plan adds a watermark; paid plans start at USD 19 per month (USD 12 per month billed yearly). Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans) and an honest look with the downsides in the [Submagic review](/en/blog/submagic-review-2026).
-- **Mobile editors** like VN or Captions Bro, which according to their own descriptions export without a watermark. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions).
+- **Submagic.** Its site lists 118 languages and animated word-by-word captions with templates. The free plan adds a watermark; paid plans start at USD 19 per month (USD 12 per month billed yearly). Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/) and an honest look with the downsides in the [Submagic review](/en/blog/submagic-review-2026/).
+- **Mobile editors** like VN or Captions Bro, which according to their own descriptions export without a watermark. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 
 If you want to try it on your own clip, [start with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-captions-to-instagram-reels). Free exports are watermarked, so it's a quality check rather than a finished post.
 

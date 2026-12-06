@@ -2,6 +2,9 @@
 import { absolute, SITE_NAME } from '../config';
 import { examples, pages, type Lang } from '../data/site';
 import { homeCopy } from '../i18n/home';
+import { ui } from '../i18n/ui';
+import { listArticles } from '../lib/articles';
+import { formatDate } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
 import PhoneClip from './PhoneClip.astro';
@@ -13,8 +16,10 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = homeCopy(lang);
+const labels = ui[lang];
 const clips = examples[lang];
 const heroClip = clips[0];
+const latest = (await listArticles(lang)).slice(0, 3);
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -174,6 +179,30 @@ const websiteLd = {
               <summary>{item.q}</summary>
               <p>{item.a}</p>
             </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{labels.blog}</p>
+        <h2>{labels.latest}</h2>
+      </div>
+      <div class="post-list">
+        {
+          latest.map((article) => (
+            <article class="post-card">
+              <p class="meta-line">
+                <time datetime={article.date}>{formatDate(article.date, lang)}</time>
+              </p>
+              <h2>
+                <a href={article.path}>{article.title}</a>
+              </h2>
+              <p class="fine">{article.description}</p>
+            </article>
           ))
         }
       </div>

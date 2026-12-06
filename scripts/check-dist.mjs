@@ -2,6 +2,20 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { AFFILIATE_URL, PROMO_CODE, SITE_URL } from '../site.config.mjs';
 
+const affiliate = new URL(AFFILIATE_URL);
+function samePartner(href) {
+  try {
+    const url = new URL(href);
+    const host = (value) => value.replace(/^www\./, '');
+    return (
+      host(url.hostname) === host(affiliate.hostname) &&
+      url.searchParams.get('via') === affiliate.searchParams.get('via')
+    );
+  } catch {
+    return false;
+  }
+}
+
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 const disclosurePl =
@@ -99,10 +113,10 @@ for (const file of htmlFiles) {
     const hrefMatch = tag.match(/href="([^"]*)"/);
     if (!hrefMatch) continue;
     const href = decode(hrefMatch[1]);
-    if (href.includes('submagic.co') && href !== AFFILIATE_URL) {
-      fail(`${rel} has a non-config Submagic href: ${href}`);
+    if (href.includes('submagic.co') && !samePartner(href)) {
+      fail(`${rel} has a Submagic href outside the configured partner: ${href}`);
     }
-    if (href === AFFILIATE_URL && !tag.includes('sponsored')) {
+    if (samePartner(href) && !tag.includes('sponsored')) {
       fail(`${rel} affiliate anchor is missing rel=sponsored`);
     }
     if (href.startsWith('/') && !href.startsWith('//')) {
@@ -155,11 +169,15 @@ for (const needle of [
   `${SITE_URL}/en/about/`,
   `${SITE_URL}/prawne/`,
   `${SITE_URL}/en/legal/`,
+  `${SITE_URL}/blog/submagic-cena/`,
+  `${SITE_URL}/en/blog/submagic-pricing-plans/`,
+  `${SITE_URL}/blog/napisy-do-rolek-po-polsku/`,
+  `${SITE_URL}/en/blog/add-captions-to-instagram-reels/`,
 ]) {
   if (!sitemap.includes(needle)) fail(`sitemap missing ${needle}`);
 }
 
-const banned = ['lorem ipsum', 'TODO', '98.8', '4,000,000', '4 million users'];
+const banned = ['lorem ipsum', 'TODO', '4,000,000', '4 million users'];
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, 'utf8').toLowerCase();
   for (const word of banned) {

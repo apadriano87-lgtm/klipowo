@@ -52,7 +52,7 @@ They solve different problems. CapCut is a general editor you can use on phone, 
 
 Third-party comparisons I read describe Submagic as better when captions are the main deliverable and CapCut as better when you need a full editor at no cost. That matches the table, but I haven't run my own timing test, and accuracy numbers on both sides come from vendors or small tests, so run your own sample.
 
-Details on cost and credits: [Submagic pricing plans](/en/blog/submagic-pricing-plans). Pros and cons from real users: [Submagic review](/en/blog/submagic-review-2026).
+Details on cost and credits: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). Pros and cons from real users: [Submagic review](/en/blog/submagic-review-2026/).
 
 ## When paying for a specialist makes sense
 

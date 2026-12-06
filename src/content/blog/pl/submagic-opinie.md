@@ -45,7 +45,7 @@ Opinie o narzędziach SaaS mają dwa zniekształcenia. Po pierwsze, ludzie czę�
 
 ## Co z ceną
 
-Według cennika (6.12.2026) płatności roczne to 144, 276 i 492 USD (Starter, Pro, Business), a miesięczne 19, 39 i 69 USD za członka zespołu. Pełne zestawienie z limitami i kredytami: [Submagic cena](/blog/submagic-cena). Plan darmowy istnieje, ale ze znakiem wodnym, a strony pomocy nie są spójne co do tego, czy 15 kredytów jest jednorazowe, czy miesięczne.
+Według cennika (6.12.2026) płatności roczne to 144, 276 i 492 USD (Starter, Pro, Business), a miesięczne 19, 39 i 69 USD za członka zespołu. Pełne zestawienie z limitami i kredytami: [Submagic cena](/blog/submagic-cena/). Plan darmowy istnieje, ale ze znakiem wodnym, a strony pomocy nie są spójne co do tego, czy 15 kredytów jest jednorazowe, czy miesięczne.
 
 ## Dla kogo Submagic ma sens
 
@@ -58,7 +58,7 @@ Najlepiej pasuje, gdy:
 
 ## Komu raczej nie
 
-- jeśli robisz jeden film w miesiącu: darmowe aplikacje wystarczą (zobacz [darmowe alternatywy dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy)),
+- jeśli robisz jeden film w miesiącu: darmowe aplikacje wystarczą (zobacz [darmowe alternatywy dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy/)),
 - jeśli potrzebujesz przede wszystkim klipowania długich podcastów: porównaj narzędzia wyspecjalizowane w klipach,
 - jeśli nie lubisz abonamentów bez zwrotów: zacznij od planu darmowego i miesięcznego, nie rocznego.
 
@@ -71,7 +71,7 @@ Najlepiej pasuje, gdy:
 
 [Wypróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-opinie). Eksport z planu darmowego ma znak wodny, więc to test przed decyzją.
 
-Jeśli porównujesz, zajrzyj do tekstu [Submagic czy CapCut](/blog/submagic-czy-capcut). A na start tworzenia krótkich filmów mamy darmowy zestaw: [50 hooków (PDF)](/50-hookow.pdf) i [stronę główną Klipowo](/).
+Jeśli porównujesz, zajrzyj do tekstu [Submagic czy CapCut](/blog/submagic-czy-capcut/). A na start tworzenia krótkich filmów mamy darmowy zestaw: [50 hooków (PDF)](/50-hookow.pdf) i [stronę główną Klipowo](/).
 
 ## FAQ
 

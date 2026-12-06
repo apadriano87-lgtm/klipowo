@@ -1,9 +1,10 @@
 import type { APIRoute } from 'astro';
 import { absolute, CONTENT_UPDATED } from '../config';
+import { seoRoutes } from '../data/seo-pairs';
 import { allRoutes } from '../data/site';
 
 export const GET: APIRoute = () => {
-  const urls = allRoutes(CONTENT_UPDATED)
+  const urls = [...allRoutes(CONTENT_UPDATED), ...seoRoutes()]
     .flatMap((route) => {
       const pairs = [
         [route.pl, route.pl, route.en],

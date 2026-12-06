@@ -1,0 +1,50 @@
+---
+import { getCollection, render } from 'astro:content';
+import PostLayout from '../../components/PostLayout.astro';
+import { pathsForSlug } from '../../data/seo-pairs';
+import type { Post } from '../../data/site';
+import { listArticles } from '../../lib/articles';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => data.lang === 'pl');
+  return posts.map((post) => ({ params: { slug: post.data.slug } }));
+}
+
+const { slug } = Astro.params;
+const all = await getCollection('blog');
+const entry = all.find((item) => item.data.lang === 'pl' && item.data.slug === slug);
+if (!entry) throw new Error(`Missing Polish post: ${slug}`);
+const paths = pathsForSlug(entry.data.slug);
+const pairSlug = paths.en.replace(/^\/en\/blog\//, '').replace(/\/$/, '');
+const pair = all.find((item) => item.data.lang === 'en' && item.data.slug === pairSlug);
+const { Content } = await render(entry);
+const date = entry.data.date.toISOString().slice(0, 10);
+const articles = await listArticles('pl');
+
+const post: Post = {
+  key: entry.data.slug,
+  date,
+  minutes: 0,
+  pl: {
+    path: paths.pl,
+    title: entry.data.title,
+    description: entry.data.description,
+    kicker: entry.data.keyword,
+  },
+  en: {
+    path: paths.en,
+    title: pair?.data.title ?? entry.data.title,
+    description: pair?.data.description ?? entry.data.description,
+    kicker: pair?.data.keyword ?? entry.data.keyword,
+  },
+};
+---
+
+<PostLayout
+  lang="pl"
+  post={post}
+  disclosure={entry.data.disclosure}
+  relatedLinks={articles.filter((item) => item.path !== paths.pl).slice(0, 3)}
+>
+  <Content />
+</PostLayout>

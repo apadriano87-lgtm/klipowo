@@ -68,8 +68,8 @@ Burned-in (open) captions are part of the video image. They don't depend on view
 
 Options:
 
-1. **A video editor with AI captions** such as CapCut, VN or Instagram's Edits app. See our comparison in [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions).
-2. **A tool built mainly for captions.** Submagic is one. According to its own site, it supports 118 languages and adds animated word-by-word captions, with a free plan (watermarked exports) and paid plans. Our balanced view is in the [Submagic review](/en/blog/submagic-review-2026) and the numbers are in [Submagic pricing plans](/en/blog/submagic-pricing-plans).
+1. **A video editor with AI captions** such as CapCut, VN or Instagram's Edits app. See our comparison in [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
+2. **A tool built mainly for captions.** Submagic is one. According to its own site, it supports 118 languages and adds animated word-by-word captions, with a free plan (watermarked exports) and paid plans. Our balanced view is in the [Submagic review](/en/blog/submagic-review-2026/) and the numbers are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
 
 If you want to see how it handles your voice, [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-tiktok-auto-captions-not-working) with one 30-second clip. Free exports carry a watermark, so treat it as a test, not a finished post.
 

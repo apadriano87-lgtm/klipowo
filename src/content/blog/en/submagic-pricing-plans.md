@@ -61,7 +61,7 @@ Per the help center there's a free plan with no credit card, 15 credits (about 5
 
 ## The no-refund rule
 
-The help center says Submagic doesn't offer refunds for its software. Because the pricing page defaults to yearly, it's easy to click the annual plan when you meant monthly. Users' complaints about renewals and refunds are the most common theme in reviews (see the [Submagic review](/en/blog/submagic-review-2026)). A sensible order:
+The help center says Submagic doesn't offer refunds for its software. Because the pricing page defaults to yearly, it's easy to click the annual plan when you meant monthly. Users' complaints about renewals and refunds are the most common theme in reviews (see the [Submagic review](/en/blog/submagic-review-2026/)). A sensible order:
 
 1. free plan to test,
 2. monthly plan for one or two months,
@@ -71,7 +71,7 @@ Per the help center, cancellation is done in account settings and takes effect a
 
 ## Compared with CapCut
 
-CapCut Pro costs USD 19.99 per month or USD 179.99 per year per its pricing page (indicative), but it's a full video editor rather than a caption specialist. They solve different problems. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions) for a comparison, including free options.
+CapCut Pro costs USD 19.99 per month or USD 179.99 per year per its pricing page (indicative), but it's a full video editor rather than a caption specialist. They solve different problems. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/) for a comparison, including free options.
 
 ## Which plan fits
 

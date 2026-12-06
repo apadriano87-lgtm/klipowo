@@ -40,7 +40,7 @@ Pamiętaj, że to deklaracje, a nie moje testy. Różnice robią się widoczne d
 
 ## Kiedy warto zapłacić za narzędzie specjalizowane
 
-Narzędzia takie jak Submagic robią jedną rzecz: stylowe napisy słowo po słowie, plus dodatki (podświetlanie słów, emoji, B-roll, usuwanie ciszy). Według strony producenta obsługa obejmuje 118 języków, w tym polski. Plan darmowy daje kilka filmów próbnych ze znakiem wodnym, a płatne plany, według cennika z 6.12.2026, kosztują przy rozliczeniu rocznym 12, 23 i 41 USD miesięcznie (Starter, Pro, Business), a miesięcznie 19, 39 i 69 USD. Wszystkie szczegóły, w tym ograniczenia, zebrałem w [tekście o cenach Submagic](/blog/submagic-cena), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie).
+Narzędzia takie jak Submagic robią jedną rzecz: stylowe napisy słowo po słowie, plus dodatki (podświetlanie słów, emoji, B-roll, usuwanie ciszy). Według strony producenta obsługa obejmuje 118 języków, w tym polski. Plan darmowy daje kilka filmów próbnych ze znakiem wodnym, a płatne plany, według cennika z 6.12.2026, kosztują przy rozliczeniu rocznym 12, 23 i 41 USD miesięcznie (Starter, Pro, Business), a miesięcznie 19, 39 i 69 USD. Wszystkie szczegóły, w tym ograniczenia, zebrałem w [tekście o cenach Submagic](/blog/submagic-cena/), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie/).
 
 Zapłacenie ma sens, gdy:
 
@@ -52,7 +52,7 @@ Nie ma sensu, gdy robisz jeden film w miesiącu albo wystarczają Ci proste napi
 
 ## Pełne porównanie dwóch podejść
 
-Jeśli zastanawiasz się konkretnie, CapCut czy Submagic, mamy osobny tekst: [Submagic czy CapCut](/blog/submagic-czy-capcut). Krótko: CapCut jest pełnym edytorem, Submagic skupia się na napisach i gotowych stylach.
+Jeśli zastanawiasz się konkretnie, CapCut czy Submagic, mamy osobny tekst: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Krótko: CapCut jest pełnym edytorem, Submagic skupia się na napisach i gotowych stylach.
 
 ## Zanim wybierzesz narzędzie: ustaw dobre wejście
 

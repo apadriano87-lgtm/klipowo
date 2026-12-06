@@ -40,7 +40,7 @@ This is the part missing from promotional material:
 
 ## What it costs
 
-Per member, per the pricing page and the Submagic help center (6 Dec 2026): Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans). A free plan exists with watermarked exports, though the help center pages disagree on whether the 15 credits are monthly or one-time.
+Per member, per the pricing page and the Submagic help center (6 Dec 2026): Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). A free plan exists with watermarked exports, though the help center pages disagree on whether the 15 credits are monthly or one-time.
 
 ## Who Submagic suits
 
@@ -53,7 +53,7 @@ Probably a good fit if you:
 
 ## Who should skip it
 
-- If you make one video a month, free apps are enough. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions).
+- If you make one video a month, free apps are enough. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 - If your main need is clipping long podcasts, compare tools built for clipping.
 - If you hate subscriptions without refunds, start on the free plan and then monthly, never annual first.
 
@@ -70,7 +70,7 @@ The homepage carries a long list of five-star quotes from Trustpilot, G2 and Goo
 
 You can [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-review-2026). Free exports are watermarked, so it's a test before you decide.
 
-If you're still comparing, read our [captions for TikTok guide](/en/blog/tiktok-auto-captions-not-working) and the [CapCut comparison](/en/blog/capcut-alternative-for-captions). To start making short videos, grab our free [50 hooks (PDF)](/en/50-hooks.pdf) and visit the [Klipowo homepage](/en/).
+If you're still comparing, read our [captions for TikTok guide](/en/blog/tiktok-auto-captions-not-working/) and the [CapCut comparison](/en/blog/capcut-alternative-for-captions/). To start making short videos, grab our free [50 hooks (PDF)](/en/50-hooks.pdf) and visit the [Klipowo homepage](/en/).
 
 ## FAQ
 

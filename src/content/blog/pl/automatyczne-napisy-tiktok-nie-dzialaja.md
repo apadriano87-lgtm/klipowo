@@ -68,8 +68,8 @@ Napisy wtopione (burned-in) są częścią obrazu. Nie zależą od ustawień wid
 
 Co możesz zrobić:
 
-1. **Aplikacja do montażu z napisami AI.** Na przykład CapCut, VN albo Edits od Instagrama. Szczegóły i różnice opisałem w tekście [darmowe alternatywy dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy).
-2. **Narzędzie nastawione wyłącznie na napisy.** Jednym z nich jest Submagic. Według strony producenta obsługuje ponad 100 języków, w tym polski, i dodaje animowane napisy słowo po słowie. Są też wersja darmowa (ze znakiem wodnym) i płatne plany. Szczegóły i uczciwe minusy opisałem w [opiniach o Submagic](/blog/submagic-opinie), a ceny w [zestawieniu cennika](/blog/submagic-cena).
+1. **Aplikacja do montażu z napisami AI.** Na przykład CapCut, VN albo Edits od Instagrama. Szczegóły i różnice opisałem w tekście [darmowe alternatywy dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy/).
+2. **Narzędzie nastawione wyłącznie na napisy.** Jednym z nich jest Submagic. Według strony producenta obsługuje ponad 100 języków, w tym polski, i dodaje animowane napisy słowo po słowie. Są też wersja darmowa (ze znakiem wodnym) i płatne plany. Szczegóły i uczciwe minusy opisałem w [opiniach o Submagic](/blog/submagic-opinie/), a ceny w [zestawieniu cennika](/blog/submagic-cena/).
 
 Jeśli chcesz sprawdzić to bez ryzyka, wgraj jeden, 30-sekundowy film na darmowym planie i oceń, ile poprawek trzeba zrobić: [wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-automatyczne-napisy-tiktok-nie-dzialaja). Darmowy eksport ma znak wodny, więc to test, a nie gotowa publikacja.
 
