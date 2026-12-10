@@ -3,7 +3,11 @@ import { getCollection, render } from 'astro:content';
 import PostLayout from '../../components/PostLayout.astro';
 import { pathsForSlug } from '../../data/seo-pairs';
 import type { Post } from '../../data/site';
-import { listArticles } from '../../lib/articles';
+import { listArticles, relatedTo } from '../../lib/articles';
+import { coverWebp } from '../../lib/covers';
+import { faqFromMarkdown } from '../../lib/faq';
+import { headingsFromMarkdown } from '../../lib/headings';
+import { readingMinutes } from '../../lib/reading';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => data.lang === 'pl');
@@ -18,24 +22,33 @@ const paths = pathsForSlug(entry.data.slug);
 const pairSlug = paths.en.replace(/^\/en\/blog\//, '').replace(/\/$/, '');
 const pair = all.find((item) => item.data.lang === 'en' && item.data.slug === pairSlug);
 const { Content } = await render(entry);
+const body = entry.body ?? '';
 const date = entry.data.date.toISOString().slice(0, 10);
+const updated = entry.data.updated ? entry.data.updated.toISOString().slice(0, 10) : undefined;
 const articles = await listArticles('pl');
 
 const post: Post = {
   key: entry.data.slug,
   date,
-  minutes: 0,
+  minutes: readingMinutes(body, 'pl'),
+  category: entry.data.category,
+  motif: entry.data.motif,
+  clip: entry.data.clip ? { pl: entry.data.clip } : undefined,
   pl: {
     path: paths.pl,
     title: entry.data.title,
     description: entry.data.description,
     kicker: entry.data.keyword,
+    cover: coverWebp('pl', entry.data.slug),
+    coverAlt: entry.data.coverAlt,
   },
   en: {
     path: paths.en,
     title: pair?.data.title ?? entry.data.title,
     description: pair?.data.description ?? entry.data.description,
     kicker: pair?.data.keyword ?? entry.data.keyword,
+    cover: coverWebp('en', pairSlug),
+    coverAlt: pair?.data.coverAlt ?? entry.data.coverAlt,
   },
 };
 ---
@@ -44,7 +57,11 @@ const post: Post = {
   lang="pl"
   post={post}
   disclosure={entry.data.disclosure}
-  relatedLinks={articles.filter((item) => item.path !== paths.pl).slice(0, 3)}
+  headings={headingsFromMarkdown(body)}
+  faqs={faqFromMarkdown(body)}
+  howto={entry.data.howto}
+  updated={updated}
+  relatedLinks={relatedTo(articles, paths.pl, entry.data.category)}
 >
   <Content />
 </PostLayout>

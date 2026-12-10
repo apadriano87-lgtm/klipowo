@@ -5,6 +5,10 @@ description: "How to add captions in CapCut without Pro: official auto-caption s
 lang: en
 keyword: how to add captions in capcut without pro
 date: 2026-12-06
+category: tutorial
+motif: apps
+cover: "Captions in CapCut"
+coverAlt: "Cover: three tool cards without logos, title “Captions in CapCut”."
 disclosure: "#ad · affiliate links"
 ---
 

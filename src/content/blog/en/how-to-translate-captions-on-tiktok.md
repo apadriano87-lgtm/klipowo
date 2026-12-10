@@ -5,6 +5,10 @@ description: "How to translate captions on TikTok: the in-app viewer translation
 lang: en
 keyword: how to translate captions on tiktok
 date: 2026-12-06
+category: tutorial
+motif: voice
+cover: "Translate captions"
+coverAlt: "Cover: two voice waveforms and the title “Translate captions”."
 disclosure: "#ad · affiliate links"
 ---
 

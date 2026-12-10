@@ -5,6 +5,10 @@ description: "How to add captions to Facebook Reels: the in-app Captions tool, a
 lang: en
 keyword: how to add captions to facebook reels
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Facebook Reels"
+coverAlt: "Cover: a phone with captions and the title “Facebook Reels”. A Klipowo illustration, not a screenshot."
 disclosure: "#ad · affiliate links"
 ---
 

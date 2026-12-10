@@ -1,12 +1,14 @@
 ---
 import PostLayout from '../../components/PostLayout.astro';
 import { getPost } from '../../data/site';
+import { listArticles, relatedTo } from '../../lib/articles';
 
 const post = getPost('hooks');
+const relatedLinks = relatedTo(await listArticles('pl'), post.pl.path, post.category);
 const captions = getPost('captions');
 ---
 
-<PostLayout lang="pl" post={post}>
+<PostLayout lang="pl" post={post} relatedLinks={relatedLinks}>
   <p>
     Pierwsze trzy sekundy to nie czołówka. To jedyne zdanie, które ktoś widzi, zanim palec poleci dalej.
     Poniżej jest pięć układów, które da się powiedzieć na głos i jednocześnie pokazać jako pierwszy napis.

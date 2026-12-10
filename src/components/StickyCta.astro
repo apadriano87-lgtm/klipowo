@@ -1,0 +1,21 @@
+---
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import CtaLink from './CtaLink.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  id: string;
+}
+const { lang, id } = Astro.props;
+const t = ui[lang];
+---
+
+<aside class="sticky-cta" data-sticky-cta>
+  <p>{t.sticky}</p>
+  <CtaLink lang={lang} id={id} size="sm" meta={false} />
+  <button class="sticky-close" type="button" data-sticky-close aria-label={t.close}>
+    <Icon name="close" />
+  </button>
+</aside>

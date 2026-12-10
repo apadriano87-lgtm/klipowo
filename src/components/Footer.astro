@@ -25,6 +25,9 @@ const year = 2026;
     <nav class="footer-nav" aria-label={t.navFooter}>
       <a href={pages.home[lang]}>{t.home}</a>
       <a href={pages.blog[lang]}>{t.blog}</a>
+      <a href={pages.clips[lang]}>{t.clips}</a>
+      <a href={pages.hooks[lang]}>{t.hooks}</a>
+      <a href={pages.checklist[lang]}>{lang === 'pl' ? 'Checklista' : 'Checklist'}</a>
       <a href={pages.about[lang]}>{t.about}</a>
       <a href={pages.legal[lang]}>{t.legal}</a>
       <a href={lang === 'pl' ? pathEn : pathPl} hreflang={lang === 'pl' ? 'en' : 'pl'}>

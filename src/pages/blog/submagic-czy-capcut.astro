@@ -1,12 +1,14 @@
 ---
 import PostLayout from '../../components/PostLayout.astro';
 import { getPost } from '../../data/site';
+import { listArticles, relatedTo } from '../../lib/articles';
 
 const post = getPost('compare');
+const relatedLinks = relatedTo(await listArticles('pl'), post.pl.path, post.category);
 const captions = getPost('captions');
 ---
 
-<PostLayout lang="pl" post={post}>
+<PostLayout lang="pl" post={post} relatedLinks={relatedLinks}>
   <div class="callout">
     <p>
       Dostajemy prowizję, jeśli kupisz Submagic z tej strony. Dlatego na początku, nie tylko w stopce: temat jest wybrany stronniczo.

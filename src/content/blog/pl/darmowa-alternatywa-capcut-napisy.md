@@ -5,6 +5,10 @@ description: "Szukasz darmowej alternatywy dla CapCuta do automatycznych napisó
 lang: pl
 keyword: darmowa alternatywa capcut napisy
 date: 2026-12-06
+category: comparison
+motif: apps
+cover: "Inne niż CapCut"
+coverAlt: "Okładka: trzy karty narzędzi bez logotypów, tytuł „Inne niż CapCut”."
 disclosure: "#reklama · linki partnerskie"
 ---
 

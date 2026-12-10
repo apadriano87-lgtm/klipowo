@@ -1,10 +1,11 @@
 ---
+import { categoryIds, categoryMeta } from '../data/categories';
 import { pages, type Lang } from '../data/site';
 import { blogCopy } from '../i18n/blog';
 import { ui } from '../i18n/ui';
 import { listArticles } from '../lib/articles';
-import { formatDate } from '../lib/format';
 import Base from '../layouts/Base.astro';
+import PostCard from './PostCard.astro';
 
 interface Props {
   lang: Lang;
@@ -30,20 +31,24 @@ const articles = await listArticles(lang);
       <h1>{t.h1}</h1>
       <p class="lead">{t.lead}</p>
     </header>
-    <div class="post-list">
+    <ul class="tool-row">
+      <li><a href={pages.hooks[lang]}>{t.toolHooks}</a></li>
+      <li><a href={pages.checklist[lang]}>{t.toolCheck}</a></li>
+      <li><a href={pages.templates[lang]}>{t.toolTemplates}</a></li>
+      <li><a href={lang === 'pl' ? '/50-hookow.pdf' : '/en/50-hooks.pdf'}>{t.toolPdf}</a></li>
+    </ul>
+    <div class="filters" data-filter-bar role="group" aria-label={t.filters}>
+      <button type="button" data-filter="all" data-hash="" aria-pressed="true">{labels.allPosts}</button>
       {
-        articles.map((article) => (
-          <article class="post-card">
-            <p class="meta-line">
-              <time datetime={article.date}>{formatDate(article.date, lang)}</time>
-            </p>
-            <h2>
-              <a href={article.path}>{article.title}</a>
-            </h2>
-            <p class="fine">{article.description}</p>
-          </article>
+        categoryIds.map((id) => (
+          <button type="button" data-filter={id} data-hash={categoryMeta[lang][id].hash} aria-pressed="false">
+            {categoryMeta[lang][id].label}
+          </button>
         ))
       }
+    </div>
+    <div class="post-list">
+      {articles.map((article, index) => <PostCard lang={lang} article={article} eager={index < 2} />)}
     </div>
   </div>
 </Base>

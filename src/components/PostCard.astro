@@ -1,0 +1,39 @@
+---
+import type { ArticleCard } from '../lib/articles';
+import { categoryMeta } from '../data/categories';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import { formatDate } from '../lib/format';
+
+interface Props {
+  lang: Lang;
+  article: ArticleCard;
+  eager?: boolean;
+}
+const { lang, article, eager = false } = Astro.props;
+const label = categoryMeta[lang][article.category].label;
+const t = ui[lang];
+---
+
+<article class="post-card" data-category={article.category}>
+  <a href={article.path}>
+    <img
+      class="post-cover"
+      src={article.cover}
+      alt={article.coverAlt}
+      width="1200"
+      height="630"
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />
+    <div class="post-card-body">
+      <p class="meta-line">
+        <span class="chip">{label}</span>
+        <time datetime={article.date}>{formatDate(article.date, lang)}</time>
+        <span>· {article.minutes} {t.read}</span>
+      </p>
+      <h2>{article.title}</h2>
+      <p class="fine">{article.description}</p>
+    </div>
+  </a>
+</article>

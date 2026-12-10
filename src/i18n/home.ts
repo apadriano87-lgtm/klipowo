@@ -100,7 +100,7 @@ const home = {
       },
       {
         q: 'Czy ta strona zbiera moje dane?',
-        a: 'Nie mamy kont, formularzy ani własnej analityki. Hosting może zapisywać techniczne logi serwera. Po kliknięciu w Submagic obowiązuje już ich polityka prywatności. Szczegóły są na stronie prawnej.',
+        a: 'Nie mamy kont ani własnej analityki. Przy liście hooków jest pole e-mail, ale w tej wersji strony nie wysyła adresu: PDF pobierasz od razu. Hosting może zapisywać techniczne logi serwera. Po kliknięciu w Submagic obowiązuje już ich polityka prywatności. Szczegóły są na stronie prawnej.',
       },
     ],
     usesKicker: 'Dla kogo',
@@ -127,7 +127,7 @@ const home = {
     magnetKicker: 'Darmowy PDF',
     magnetTitle: 'Pobierz za darmo 50 hooków',
     magnetText:
-      '50 gotowych początków na pierwsze 3 sekundy shorta. Pobierz PDF od razu, bez podawania maila.',
+      '50 gotowych początków na pierwsze 3 sekundy shorta. Pobierz PDF od razu. Pole e-mail nic nie wyśle, dopóki nie podłączymy Brevo.',
     magnetCta: 'Pobierz PDF',
     magnetHref: '/50-hookow.pdf',
     stepsId: 'kroki',
@@ -233,7 +233,7 @@ const home = {
       },
       {
         q: 'Does this site collect my data?',
-        a: 'We have no accounts, no forms and no analytics of our own. The host may keep technical server logs. After you click through to Submagic, their privacy policy applies. The legal page has the detail.',
+        a: 'We have no accounts and no analytics of our own. The hooks list has an email field, but this version of the site does not send the address: the PDF downloads directly. The host may keep technical server logs. After you click through to Submagic, their privacy policy applies. The legal page has the detail.',
       },
     ],
     usesKicker: 'Who it’s for',
@@ -260,7 +260,7 @@ const home = {
     magnetKicker: 'Free PDF',
     magnetTitle: 'Free: 50 hooks',
     magnetText:
-      '50 ready openings for the first 3 seconds of a short. Download the PDF now — no email, no signup.',
+      '50 ready openings for the first 3 seconds of a short. Download the PDF now. The email field sends nothing until we connect Brevo.',
     magnetCta: 'Download PDF',
     magnetHref: '/en/50-hooks.pdf',
     stepsId: 'steps',

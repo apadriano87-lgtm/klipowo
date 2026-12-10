@@ -1,0 +1,80 @@
+---
+import { pages, type Lang } from '../data/site';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const pl = lang === 'pl';
+const items = pl
+  ? [
+      ['Nagranie', 'Mówi jedna osoba, mikrofon jest blisko, muzyki pod głosem nie ma.'],
+      ['Język', 'W edytorze ustawiony jest język, w którym naprawdę mówisz, nie „wykryj”.'],
+      ['Pierwsze zdanie', 'Da się je przeczytać bez dźwięku i nie zaczyna się od „cześć”.'],
+      ['Imiona i liczby', 'Marka, nazwisko i kwota zgadzają się z tym, co słychać.'],
+      ['Długość linijki', 'Na raz widać kilka słów, nie akapit.'],
+      ['Miejsce tekstu', 'Napis jest w środkowym pasie, nie na ustach i nie pod przyciskami.'],
+      ['Cisza', 'Puste „yyy” na początku jest wycięte albo świadomie zostawione.'],
+      ['Podgląd', 'Obejrzałeś eksport na telefonie, z wyłączonym dźwiękiem.'],
+      ['Kadr', 'Plik jest pionowy, 9:16, zanim wrzucisz go na TikToka, Reels i Shorts.'],
+      ['Opis', 'Pierwsza linijka opisu powtarza obietnicę z hooka, nie streszcza całego filmu.'],
+    ]
+  : [
+      ['Recording', 'One person is speaking, the mic is close, and there is no music under the voice.'],
+      ['Language', 'The editor is set to the language you actually spoke, not “detect”.'],
+      ['First sentence', 'It can be read with the sound off, and it does not start with “hey”.'],
+      ['Names and numbers', 'The brand, the name and the figure match what you hear.'],
+      ['Line length', 'A few words are on screen at once, not a paragraph.'],
+      ['Placement', 'Type sits in the middle band, not on the mouth and not under the buttons.'],
+      ['Silence', 'The empty “um” at the start is cut, or you kept it on purpose.'],
+      ['Preview', 'You watched the export on a phone with the sound off.'],
+      ['Frame', 'The file is vertical, 9:16, before it goes to TikTok, Reels and Shorts.'],
+      ['Caption', 'The first line of the description repeats the hook, it does not summarise the whole video.'],
+    ];
+const title = pl ? 'Checklista przed publikacją shorta — Klipowo' : 'Checklist before you post a short — Klipowo';
+const description = pl
+  ? 'Dziesięć rzeczy do odhaczenia przed wrzuceniem TikToka, Reels albo Shorts: dźwięk, napisy, hook i podgląd na telefonie.'
+  : 'Ten things to tick before you post a TikTok, Reel or Short: audio, captions, the hook and a preview on a phone.';
+---
+
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  pathPl={pages.checklist.pl}
+  pathEn={pages.checklist.en}
+  current="none"
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{pl ? 'Do wydruku' : 'Printable'}</p>
+      <h1>{pl ? 'Checklista przed publikacją' : 'Checklist before you post'}</h1>
+      <p class="lead">
+        {
+          pl
+            ? 'Odhaczasz to na własnym pliku. Żadna pozycja nie obiecuje wyświetleń. Jak wolisz dłuższą wersję, jest tekst na blogu.'
+            : 'You tick this on your own file. None of the lines promise views. A longer version lives on the blog.'
+        }
+      </p>
+      <p class="fine">
+        <a href={pl ? '/blog/checklista-przed-publikacja-tiktoka/' : '/en/blog/checklist-before-posting-a-tiktok/'}>
+          {pl ? 'Wersja z wyjaśnieniem' : 'The version with the reasoning'}
+        </a>
+      </p>
+    </header>
+    <ol class="check-list">
+      {
+        items.map(([name, text]) => (
+          <li>
+            <span class="chip" aria-hidden="true">{pl ? 'tak' : 'ok'}</span>
+            <div>
+              <h2>{name}</h2>
+              <p>{text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</Base>

@@ -5,6 +5,10 @@ description: "How to make YouTube Shorts from a long video: Studio's Clips and S
 lang: en
 keyword: how to make shorts from a long video
 date: 2026-12-06
+category: tutorial
+motif: clips
+cover: "Long video to Shorts"
+coverAlt: "Cover: one long bar cut into short blocks, title “Long video to Shorts”."
 disclosure: "#ad · affiliate links"
 ---
 

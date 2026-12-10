@@ -1,0 +1,29 @@
+---
+import { absolute } from '../config';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  path: string;
+  title: string;
+}
+const { lang, path, title } = Astro.props;
+const t = ui[lang];
+const url = absolute(path);
+const encoded = encodeURIComponent(url);
+const text = encodeURIComponent(title);
+---
+
+<div class="share">
+  <p class="share-label"><Icon name="share" /> {t.share}</p>
+  <div class="share-row">
+    <a class="share-btn" href={`https://twitter.com/intent/tweet?url=${encoded}&text=${text}`} rel="noopener noreferrer" target="_blank">X<span class="sr-only"> ({t.newTab})</span></a>
+    <a class="share-btn" href={`https://www.facebook.com/sharer/sharer.php?u=${encoded}`} rel="noopener noreferrer" target="_blank">Facebook<span class="sr-only"> ({t.newTab})</span></a>
+    <a class="share-btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} rel="noopener noreferrer" target="_blank">LinkedIn<span class="sr-only"> ({t.newTab})</span></a>
+    <button class="share-btn" type="button" data-copy={url} data-label={t.copyLink} data-copied={t.copiedLink} data-failed={t.copyFail}>
+      <Icon name="link" /> {t.copyLink}
+    </button>
+  </div>
+</div>

@@ -5,6 +5,10 @@ description: "Jak dodać napisy do filmu na telefonie: automatyczne w CapCut i E
 lang: pl
 keyword: jak dodać napisy do filmu na telefonie
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Napisy na telefonie"
+coverAlt: "Okładka: telefon z napisami i tytuł „Napisy na telefonie”. Ilustracja w palecie Klipowo, nie zrzut ekranu."
 disclosure: "#reklama · linki partnerskie"
 ---
 

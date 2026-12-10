@@ -1,10 +1,19 @@
 ---
 import { absolute, SITE_NAME } from '../config';
-import { otherPosts, pages, type Lang, type Post } from '../data/site';
+import { categoryMeta, type Category } from '../data/categories';
+import { clipById, videoObject } from '../data/clips';
+import { pages, type Lang, type Post } from '../data/site';
+import type { FaqItem } from '../lib/faq';
+import type { Heading } from '../lib/headings';
+import { ogFromCover } from '../lib/covers';
 import { ui } from '../i18n/ui';
 import { formatDate, seoTitle } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
+import Icon from './Icon.astro';
+import PhoneClip from './PhoneClip.astro';
+import ShareBar from './ShareBar.astro';
+import StickyCta from './StickyCta.astro';
 
 interface RelatedLink {
   title: string;
@@ -12,41 +21,48 @@ interface RelatedLink {
   date: string;
 }
 
+interface Step {
+  name: string;
+  text: string;
+}
+
 interface Props {
   lang: Lang;
   post: Post;
   disclosure?: string;
   relatedLinks?: RelatedLink[];
+  headings?: Heading[];
+  faqs?: FaqItem[];
+  howto?: Step[];
+  updated?: string;
 }
 
-const { lang, post, disclosure, relatedLinks } = Astro.props;
+const { lang, post, disclosure, relatedLinks = [], headings = [], faqs = [], howto = [], updated } = Astro.props;
 const copy = post[lang];
 const t = ui[lang];
 const title = seoTitle(copy.seoTitle ?? copy.title);
-const related = relatedLinks ?? otherPosts(post.key).map((item) => ({
-  title: item[lang].title,
-  path: item[lang].path,
-  date: item.date,
-}));
 const homeName = lang === 'pl' ? 'Start' : 'Home';
+const category: Category = post.category;
+const cat = categoryMeta[lang][category];
+const clip = clipById(post.clip?.[lang] ?? '');
+const modified = updated || post.date;
 
 const articleLd = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'BlogPosting',
   headline: copy.title,
   description: copy.description,
+  image: [absolute(ogFromCover(copy.cover))],
   datePublished: post.date,
-  dateModified: post.date,
+  dateModified: modified,
   inLanguage: lang === 'pl' ? 'pl-PL' : 'en-US',
-  author: {
-    '@type': 'Organization',
-    name: SITE_NAME,
-    url: absolute(pages.home[lang]),
-  },
+  articleSection: cat.label,
+  author: { '@type': 'Organization', name: SITE_NAME, url: absolute('/') },
   publisher: {
     '@type': 'Organization',
     name: SITE_NAME,
     url: absolute('/'),
+    logo: { '@type': 'ImageObject', url: absolute('/icon-512.png') },
   },
   mainEntityOfPage: absolute(copy.path),
 };
@@ -57,9 +73,47 @@ const breadcrumbLd = {
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: homeName, item: absolute(pages.home[lang]) },
     { '@type': 'ListItem', position: 2, name: t.blog, item: absolute(pages.blog[lang]) },
-    { '@type': 'ListItem', position: 3, name: copy.title, item: absolute(copy.path) },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: cat.label,
+      item: `${absolute(pages.blog[lang])}#${cat.hash}`,
+    },
+    { '@type': 'ListItem', position: 4, name: copy.title, item: absolute(copy.path) },
   ],
 };
+
+const faqLd = faqs.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    }
+  : null;
+
+const howtoLd =
+  howto.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'HowTo',
+        name: copy.title,
+        description: copy.description,
+        inLanguage: lang === 'pl' ? 'pl-PL' : 'en-US',
+        step: howto.map((step, index) => ({
+          '@type': 'HowToStep',
+          position: index + 1,
+          name: step.name,
+          text: step.text,
+        })),
+      }
+    : null;
+
+const videoLd = clip ? videoObject(clip, copy.path) : null;
+const jsonLd = [articleLd, breadcrumbLd, faqLd, howtoLd, videoLd].filter(Boolean);
 ---
 
 <Base
@@ -71,25 +125,36 @@ const breadcrumbLd = {
   current="blog"
   type="article"
   published={post.date}
-  jsonLd={[articleLd, breadcrumbLd]}
+  modified={modified}
+  ogImage={ogFromCover(copy.cover)}
+  ogAlt={copy.coverAlt}
+  jsonLd={jsonLd}
 >
-  <div class="wrap">
+  <div class="wrap post-wrap">
     <nav class="crumbs" aria-label={t.breadcrumb}>
       <ol>
         <li><a href={pages.home[lang]}>{homeName}</a></li>
         <li><a href={pages.blog[lang]}>{t.blog}</a></li>
+        <li><a href={`${pages.blog[lang]}#${cat.hash}`}>{cat.label}</a></li>
         <li aria-current="page">{copy.title}</li>
       </ol>
     </nav>
-    <header class="page-hero">
-      <p class="kicker">{copy.kicker}</p>
+    <header class="article-hero">
+      <p class="kicker">{cat.label}</p>
       <h1>{copy.title}</h1>
       {disclosure && <p class="post-disclosure">{disclosure}</p>}
       <p class="meta-line">
         <time datetime={post.date}>{formatDate(post.date, lang)}</time>
+        {updated && updated !== post.date && (
+          <>
+            {' · '}
+            {t.updated} <time datetime={updated}>{formatDate(updated, lang)}</time>
+          </>
+        )}
         {post.minutes > 0 && (
           <>
             {' · '}
+            <Icon name="clock" />
             {post.minutes} {t.read}
           </>
         )}
@@ -97,31 +162,69 @@ const breadcrumbLd = {
         <span translate="no">{SITE_NAME}</span>
       </p>
       <p class="lead">{copy.description}</p>
+      <img class="article-cover" src={copy.cover} alt={copy.coverAlt} width="1200" height="630" />
     </header>
-    <article class="prose">
-      <slot />
-    </article>
-    <aside class="related">
-      <h2>{t.related}</h2>
-      <ul>
+    <div class="reading">
+      {
+        headings.length > 2 && (
+          <nav class="toc" aria-label={t.toc}>
+            <p class="toc-label">{t.toc}</p>
+            <ol>
+              {headings
+                .filter((item) => item.depth === 2)
+                .map((item) => (
+                  <li>
+                    <a href={`#${item.id}`}>{item.text}</a>
+                  </li>
+                ))}
+            </ol>
+          </nav>
+        )
+      }
+      <div class="reading-main">
         {
-          related.map((item) => (
-            <li>
-              <a href={item.path}>
-                <span>{item.title}</span>
-                <small>
-                  <time datetime={item.date}>{formatDate(item.date, lang)}</time>
-                </small>
-              </a>
-            </li>
-          ))
+          clip && (
+            <div class="article-clip">
+              <PhoneClip src={clip.src} poster={clip.poster} title={clip.title} />
+              <p class="article-clip-note">
+                {clip.description}{' '}
+                <a href={clip.lang === 'pl' ? pages.clips.pl : pages.clips.en}>{t.clips}</a>
+                {' · '}
+                <a href="https://www.tiktok.com/@klipowo.pl" rel="noopener noreferrer" target="_blank">{t.onTikTok}</a>
+              </p>
+            </div>
+          )
         }
-      </ul>
-    </aside>
-    <aside class="end-cta">
-      <h2>{t.endCtaTitle}</h2>
-      <p class="fine">{t.endCtaText}</p>
-      <CtaLink lang={lang} id={`end-${post.key}`} meta={false} />
-    </aside>
+        <article class="prose">
+          <slot />
+        </article>
+        <ShareBar lang={lang} path={copy.path} title={copy.title} />
+        {
+          relatedLinks.length > 0 && (
+            <aside class="related">
+              <h2>{t.related}</h2>
+              <ul>
+                {relatedLinks.map((item) => (
+                  <li>
+                    <a href={item.path}>
+                      <span>{item.title}</span>
+                      <small>
+                        <time datetime={item.date}>{formatDate(item.date, lang)}</time>
+                      </small>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          )
+        }
+        <aside class="end-cta">
+          <h2>{t.endCtaTitle}</h2>
+          <p class="fine">{t.endCtaText}</p>
+          <CtaLink lang={lang} id={`end-${post.key}`} meta />
+        </aside>
+      </div>
+    </div>
   </div>
+  <StickyCta lang={lang} id={`sticky-${post.key}`} />
 </Base>

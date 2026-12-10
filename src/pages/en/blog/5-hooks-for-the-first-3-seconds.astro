@@ -1,12 +1,14 @@
 ---
 import PostLayout from '../../../components/PostLayout.astro';
 import { getPost } from '../../../data/site';
+import { listArticles, relatedTo } from '../../../lib/articles';
 
 const post = getPost('hooks');
+const relatedLinks = relatedTo(await listArticles('en'), post.en.path, post.category);
 const captions = getPost('captions');
 ---
 
-<PostLayout lang="en" post={post}>
+<PostLayout lang="en" post={post} relatedLinks={relatedLinks}>
   <p>
     The first three seconds are not a title sequence. They are the only sentence someone sees before a thumb moves on.
     Below are five shapes you can say out loud and put on screen as the first caption.

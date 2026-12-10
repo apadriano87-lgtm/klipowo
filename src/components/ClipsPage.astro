@@ -1,0 +1,71 @@
+---
+import { absolute } from '../config';
+import { clipsFor, TIKTOK_PROFILE, videoObject } from '../data/clips';
+import { pages, type Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+import PhoneClip from './PhoneClip.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const clips = clipsFor(lang);
+const copy =
+  lang === 'pl'
+    ? {
+        title: 'Klipy o napisach i hookach — Klipowo',
+        description:
+          'Krótkie przykłady Klipowo: napisy AI, hooki i dwa style napisu na tym samym kadrze. Głos syntetyczny, pliki na naszym serwerze.',
+        h1: 'Klipy',
+        lead: 'Te same pionowe przykłady, które publikujemy na TikToku @klipowo.pl. Głos jest syntetyczny, a kadr jest ilustracją, nie nagraniem panelu narzędzia.',
+      }
+    : {
+        title: 'Clips on captions and hooks — Klipowo',
+        description:
+          'Short Klipowo examples: AI captions, hooks and two caption styles on the same frame. Synthetic voice, files hosted here.',
+        h1: 'Clips',
+        lead: 'The same vertical examples we publish on TikTok @klipowo.pl. The voice is synthetic, and the frame is an illustration, not a recording of the editor.',
+      };
+const path = pages.clips[lang];
+---
+
+<Base
+  lang={lang}
+  title={copy.title}
+  description={copy.description}
+  pathPl={pages.clips.pl}
+  pathEn={pages.clips.en}
+  current="clips"
+  jsonLd={clips.map((clip) => videoObject(clip, path))}
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{t.clips}</p>
+      <h1>{copy.h1}</h1>
+      <p class="lead">{copy.lead}</p>
+      <p class="fine">
+        <a href={TIKTOK_PROFILE} rel="noopener noreferrer">{t.onTikTok}</a>
+        {' · '}
+        <a href={pages.blog[lang]}>{t.blog}</a>
+      </p>
+    </header>
+    <div class="clip-grid">
+      {
+        clips.map((clip) => (
+          <div class="clip-card">
+            <PhoneClip src={clip.src} poster={clip.poster} title={clip.title} />
+            <p>
+              <strong>{clip.title}</strong>
+              <br />
+              {clip.description}
+              <br />
+              <a href={clip.article}>{lang === 'pl' ? 'Tekst do tego klipu' : 'The article for this clip'}</a>
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</Base>

@@ -1,13 +1,15 @@
 ---
 import PostLayout from '../../../components/PostLayout.astro';
 import { getPost } from '../../../data/site';
+import { listArticles, relatedTo } from '../../../lib/articles';
 
 const post = getPost('captions');
+const relatedLinks = relatedTo(await listArticles('en'), post.en.path, post.category);
 const hooks = getPost('hooks');
 const compare = getPost('compare');
 ---
 
-<PostLayout lang="en" post={post}>
+<PostLayout lang="en" post={post} relatedLinks={relatedLinks}>
   <nav class="toc" aria-label="In this piece">
     <ol>
       <li><a href="#record">What to fix before you hit record</a></li>

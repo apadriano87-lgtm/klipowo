@@ -5,6 +5,10 @@ description: "Jak dodać napisy w CapCut na telefonie, komputerze i w przegląda
 lang: pl
 keyword: jak dodać napisy w capcut
 date: 2026-12-06
+category: tutorial
+motif: apps
+cover: "Napisy w CapCut"
+coverAlt: "Okładka: trzy karty narzędzi bez logotypów, tytuł „Napisy w CapCut”."
 disclosure: "#reklama · linki partnerskie"
 ---
 

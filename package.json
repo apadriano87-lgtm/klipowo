@@ -7,9 +7,9 @@
     "node": ">=18.20.0"
   },
   "scripts": {
-    "assets": "node scripts/assets.mjs",
-    "dev": "node scripts/assets.mjs && astro dev",
-    "build": "node scripts/assets.mjs && astro build",
+    "assets": "node scripts/assets.mjs && node scripts/graphics.mjs",
+    "dev": "npm run assets && astro dev",
+    "build": "npm run assets && astro build",
     "preview": "astro preview",
     "check": "node scripts/check-dist.mjs"
   },

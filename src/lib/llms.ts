@@ -38,7 +38,15 @@ Core pages of the site, in Polish and English.
 - [O nas (PL)](${absolute(pages.about.pl)}): Kim jest Klipowo i czym nie jest.
 - [About (EN)](${absolute(pages.about.en)}): What Klipowo is and is not.
 - [Prawne (PL)](${absolute(pages.legal.pl)}): Polityka prywatności, oznaczenie reklamy i dane wydawcy.
-- [Legal (EN)](${absolute(pages.legal.en)}): Privacy, ad disclosure and publisher details.`;
+- [Legal (EN)](${absolute(pages.legal.en)}): Privacy, ad disclosure and publisher details.
+- [Klipy (PL)](${absolute(pages.clips.pl)}): Pionowe przykłady z TikToka @klipowo.pl, pliki na tym serwerze.
+- [Clips (EN)](${absolute(pages.clips.en)}): Vertical examples from TikTok @klipowo.pl, files hosted here.
+- [Hooki (PL)](${absolute(pages.hooks.pl)}): Dwanaście kształtów pierwszego zdania do skopiowania.
+- [Hook ideas (EN)](${absolute(pages.hooks.en)}): Twelve opening-line shapes to copy.
+- [Checklista (PL)](${absolute(pages.checklist.pl)}): Dziesięć punktów przed publikacją shorta.
+- [Checklist (EN)](${absolute(pages.checklist.en)}): Ten checks before posting a short.
+- [Szablony napisów (PL)](${absolute(pages.templates.pl)}): Krótkie wzory linijki i hooka.
+- [Caption templates (EN)](${absolute(pages.templates.en)}): Short line and hook patterns.`;
 
   const blogPl = `## Blog (Polish)
 
@@ -56,8 +64,12 @@ ${enArticles.map((item) => bullet(item.title, item.path, articleNote(item))).joi
 
 Free PDFs. No email gate.
 
-- [50 hooków na pierwsze sekundy shorta (PDF, PL)](${absolute('/50-hookow.pdf')}): Darmowa lista 50 hooków do TikToka, Shorts i Reels.
-- [50 hooks for the first seconds of a short (PDF, EN)](${absolute('/en/50-hooks.pdf')}): Free list of 50 hooks for TikTok, Shorts and Reels.`;
+- [50 hooków na pierwsze sekundy shorta (PDF, PL)](${absolute('/50-hookow.pdf')}): Darmowa lista 50 hooków do TikToka, Shorts i Reels. Pole e-mail obok PDF nie wysyła adresu, dopóki w konfiguracji nie ma adresu Brevo.
+- [50 hooks for the first seconds of a short (PDF, EN)](${absolute('/en/50-hooks.pdf')}): Free list of 50 hooks for TikTok, Shorts and Reels. The email field next to the PDF does not send an address until a Brevo endpoint is configured.
+- [Checklista przed publikacją (PL)](${absolute(pages.checklist.pl)}): Lista do odhaczenia, do druku.
+- [Checklist before you post (EN)](${absolute(pages.checklist.en)}): A printable tick list.
+- [Szablony napisów (PL)](${absolute(pages.templates.pl)}): Wzory linijek do skopiowania.
+- [Caption templates (EN)](${absolute(pages.templates.en)}): Line patterns to copy.`;
 
   const more =
     kind === 'full'

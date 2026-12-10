@@ -5,6 +5,10 @@ description: "Submagic review from Trustpilot, Product Hunt and Reddit: what wor
 lang: en
 keyword: submagic review 2026
 date: 2026-12-06
+category: guide
+motif: split
+cover: "A plain review"
+coverAlt: "Cover: two panels, A and B, title “A plain review”. No brand logos."
 disclosure: "#ad · affiliate links"
 ---
 

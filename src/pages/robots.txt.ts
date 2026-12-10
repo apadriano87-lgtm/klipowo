@@ -24,6 +24,7 @@ export const GET: APIRoute = () => {
   const body = `${blocks}
 
 Sitemap: ${absolute('/sitemap.xml')}
+Sitemap: ${absolute('/sitemap-video.xml')}
 `;
 
   return new Response(body, {

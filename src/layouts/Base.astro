@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
-import { absolute, jsonScript, SITE_NAME } from '../config';
-import type { Lang } from '../data/site';
+import { absolute, CONTACT_EMAIL, jsonScript, SITE_NAME } from '../config';
+import { pages, type Lang } from '../data/site';
 import { ui } from '../i18n/ui';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -12,10 +12,13 @@ interface Props {
   description: string;
   pathPl: string;
   pathEn: string;
-  current: 'home' | 'blog' | 'about' | 'legal' | 'none';
+  current: 'home' | 'blog' | 'about' | 'legal' | 'clips' | 'hooks' | 'none';
   noindex?: boolean;
   type?: 'website' | 'article';
   published?: string;
+  modified?: string;
+  ogImage?: string;
+  ogAlt?: string;
   jsonLd?: unknown[];
 }
 
@@ -29,6 +32,9 @@ const {
   noindex = false,
   type = 'website',
   published,
+  modified,
+  ogImage,
+  ogAlt,
   jsonLd = [],
 } = Astro.props;
 
@@ -37,9 +43,30 @@ const path = lang === 'pl' ? pathPl : pathEn;
 const canonical = absolute(path);
 const plUrl = absolute(pathPl);
 const enUrl = absolute(pathEn);
-const ogImage = absolute(lang === 'pl' ? '/og-pl.png' : '/og-en.png');
+const image = absolute(ogImage ?? (lang === 'pl' ? '/og-pl.png' : '/og-en.png'));
+const imageAlt = ogAlt ?? t.ogAlt;
 const locale = lang === 'pl' ? 'pl_PL' : 'en_US';
 const altLocale = lang === 'pl' ? 'en_US' : 'pl_PL';
+
+const organizationLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': absolute('/#organization'),
+  name: SITE_NAME,
+  url: absolute('/'),
+  email: CONTACT_EMAIL,
+  logo: { '@type': 'ImageObject', url: absolute('/icon-512.png') },
+};
+
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': absolute('/#website'),
+  name: SITE_NAME,
+  url: absolute(pages.home[lang]),
+  inLanguage: lang === 'pl' ? 'pl-PL' : 'en-US',
+  publisher: { '@id': absolute('/#organization') },
+};
 
 const webPage = {
   '@context': 'https://schema.org',
@@ -55,7 +82,7 @@ const webPage = {
   },
 };
 
-const blocks = noindex ? [] : [webPage, ...jsonLd];
+const blocks = noindex ? [] : [organizationLd, websiteLd, webPage, ...jsonLd];
 ---
 
 <!doctype html>
@@ -87,16 +114,17 @@ const blocks = noindex ? [] : [webPage, ...jsonLd];
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:locale" content={locale} />
     <meta property="og:locale:alternate" content={altLocale} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={t.ogAlt} />
+    <meta property="og:image:alt" content={imageAlt} />
     {published && <meta property="article:published_time" content={published} />}
-    {published && <meta property="article:modified_time" content={published} />}
+    {(modified || published) && <meta property="article:modified_time" content={modified || published} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -138,6 +166,62 @@ const blocks = noindex ? [] : [webPage, ...jsonLd];
             node.textContent = label;
           }, 1800);
         });
+      });
+      document.querySelectorAll('[data-sticky-cta]').forEach((bar) => {
+        const key = 'klipowo-sticky-off';
+        try {
+          if (sessionStorage.getItem(key) === '1') {
+            bar.remove();
+            return;
+          }
+        } catch {
+          /* private mode */
+        }
+        bar.querySelector('[data-sticky-close]')?.addEventListener('click', () => {
+          try {
+            sessionStorage.setItem(key, '1');
+          } catch {
+            /* ignore */
+          }
+          bar.remove();
+        });
+      });
+      document.querySelectorAll('form.lead-form').forEach((form) => {
+        if (!(form instanceof HTMLFormElement)) return;
+        form.addEventListener('submit', (event) => {
+          if (form.dataset.brevo === 'on') return;
+          event.preventDefault();
+          const note = form.querySelector('[data-form-note]');
+          if (note) note.textContent = form.dataset.pending || '';
+        });
+      });
+      document.querySelectorAll('[data-filter-bar]').forEach((bar) => {
+        const cards = document.querySelectorAll('[data-category]');
+        const apply = (value) => {
+          bar.querySelectorAll('[data-filter]').forEach((button) => {
+            if (button instanceof HTMLButtonElement) {
+              button.setAttribute('aria-pressed', button.dataset.filter === value ? 'true' : 'false');
+            }
+          });
+          cards.forEach((card) => {
+            if (!(card instanceof HTMLElement)) return;
+            const show = value === 'all' || card.dataset.category === value;
+            card.hidden = !show;
+          });
+        };
+        bar.addEventListener('click', (event) => {
+          const target = event.target;
+          if (!(target instanceof HTMLButtonElement) || !target.dataset.filter) return;
+          const value = target.dataset.filter;
+          apply(value);
+          const hash = target.dataset.hash;
+          if (hash) history.replaceState(null, '', `#${hash}`);
+        });
+        const initial = location.hash.replace('#', '');
+        const match = [...bar.querySelectorAll('[data-filter]')].find(
+          (button) => button instanceof HTMLButtonElement && button.dataset.hash === initial,
+        );
+        if (match instanceof HTMLButtonElement && match.dataset.filter) apply(match.dataset.filter);
       });
     </script>
   </body>

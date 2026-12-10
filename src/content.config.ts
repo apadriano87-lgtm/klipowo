@@ -11,6 +11,15 @@ const blog = defineCollection({
     keyword: z.string(),
     date: z.coerce.date(),
     disclosure: z.string(),
+    category: z.enum(['tutorial', 'comparison', 'guide', 'trend']),
+    motif: z.string(),
+    cover: z.string(),
+    coverAlt: z.string(),
+    updated: z.coerce.date().optional(),
+    clip: z.string().optional(),
+    howto: z
+      .array(z.object({ name: z.string(), text: z.string() }))
+      .default([]),
   }),
 });
 

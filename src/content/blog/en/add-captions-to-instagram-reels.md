@@ -5,6 +5,10 @@ description: "How to add captions to Instagram Reels: the Captions sticker, the 
 lang: en
 keyword: how to add captions to instagram reels
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Captions for Reels"
+coverAlt: "Cover: a phone with captions and the title “Captions for Reels”. A Klipowo illustration, not a screenshot."
 disclosure: "#ad · affiliate links"
 ---
 
