@@ -5,6 +5,10 @@ description: "Jak zrobić napisy do filmu AI: od transkrypcji mowy, przez popraw
 lang: pl
 keyword: jak zrobić napisy do filmu ai
 date: 2026-12-06
+category: tutorial
+motif: caption
+cover: "Napisy wtopione"
+coverAlt: "Okładka: napisy słowo po słowie i tytuł „Napisy wtopione”. Ilustracja, nie zrzut edytora."
 disclosure: "#reklama · linki partnerskie"
 ---
 

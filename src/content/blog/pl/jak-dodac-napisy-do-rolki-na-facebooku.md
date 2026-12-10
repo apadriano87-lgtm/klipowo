@@ -5,6 +5,10 @@ description: "Jak dodać napisy do rolki na Facebooku: narzędzie Napisy w edyto
 lang: pl
 keyword: jak dodać napisy do rolki na facebooku
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Rolka na Facebooku"
+coverAlt: "Okładka: telefon z napisami i tytuł „Rolka na Facebooku”. Ilustracja w palecie Klipowo, nie zrzut ekranu."
 disclosure: "#reklama · linki partnerskie"
 ---
 

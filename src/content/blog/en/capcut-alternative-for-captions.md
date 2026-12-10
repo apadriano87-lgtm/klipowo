@@ -5,6 +5,10 @@ description: "Looking for a CapCut alternative for auto captions? Compare Edits,
 lang: en
 keyword: capcut alternative for captions
 date: 2026-12-06
+category: comparison
+motif: apps
+cover: "Beyond CapCut"
+coverAlt: "Cover: three tool cards without logos, title “Beyond CapCut”."
 disclosure: "#ad · affiliate links"
 ---
 

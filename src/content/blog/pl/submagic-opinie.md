@@ -5,6 +5,10 @@ description: "Submagic opinie z Trustpilot, Product Hunt i Reddita: co działa, 
 lang: pl
 keyword: submagic opinie
 date: 2026-12-06
+category: guide
+motif: split
+cover: "Opinie bez lukru"
+coverAlt: "Okładka: dwa panele A i B, tytuł „Opinie bez lukru”. Bez logotypów marek."
 disclosure: "#reklama · linki partnerskie"
 ---
 

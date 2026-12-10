@@ -1,13 +1,14 @@
 ---
-import { absolute, CONTACT_EMAIL, SITE_NAME } from '../config';
-import { examples, pages, type Lang } from '../data/site';
+import { clipsFor, videoObject } from '../data/clips';
+import { pages, type Lang } from '../data/site';
 import { homeCopy } from '../i18n/home';
 import { ui } from '../i18n/ui';
 import { listArticles } from '../lib/articles';
-import { formatDate } from '../lib/format';
 import Base from '../layouts/Base.astro';
 import CtaLink from './CtaLink.astro';
+import LeadForm from './LeadForm.astro';
 import PhoneClip from './PhoneClip.astro';
+import PostCard from './PostCard.astro';
 import Promo from './Promo.astro';
 
 interface Props {
@@ -17,7 +18,7 @@ interface Props {
 const { lang } = Astro.props;
 const t = homeCopy(lang);
 const labels = ui[lang];
-const clips = examples[lang];
+const clips = clipsFor(lang);
 const heroClip = clips[0];
 const latest = (await listArticles(lang)).slice(0, 3);
 
@@ -31,29 +32,7 @@ const faqLd = {
   })),
 };
 
-const organizationLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  '@id': absolute('/#organization'),
-  name: SITE_NAME,
-  url: absolute('/'),
-  email: CONTACT_EMAIL,
-  logo: {
-    '@type': 'ImageObject',
-    url: absolute('/icon-512.png'),
-  },
-};
-
-const websiteLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  '@id': absolute(lang === 'pl' ? '/#website' : '/en/#website'),
-  name: SITE_NAME,
-  url: absolute(pages.home[lang]),
-  inLanguage: ['pl-PL', 'en-US'],
-  description: t.metaDescription,
-  publisher: { '@id': absolute('/#organization') },
-};
+const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
 ---
 
 <Base
@@ -63,7 +42,7 @@ const websiteLd = {
   pathPl={pages.home.pl}
   pathEn={pages.home.en}
   current="home"
-  jsonLd={[organizationLd, websiteLd, faqLd]}
+  jsonLd={[faqLd, ...videoLd]}
 >
   <section class="hero">
     <div class="wrap hero-grid">
@@ -135,6 +114,7 @@ const websiteLd = {
         {clips.map((clip) => <PhoneClip src={clip.src} poster={clip.poster} title={clip.title} />)}
       </div>
       <p class="preview-note">{t.previewNote}</p>
+      <p class="fine"><a href={pages.clips[lang]}>{labels.clips}</a> · <a href="https://www.tiktok.com/@klipowo.pl" rel="noopener noreferrer">{labels.onTikTok}</a></p>
     </div>
   </section>
 
@@ -177,6 +157,7 @@ const websiteLd = {
               stroke-linejoin="round"></path>
           </svg>
         </a>
+        <LeadForm lang={lang} />
       </div>
     </div>
   </section>
@@ -207,19 +188,7 @@ const websiteLd = {
         <h2>{labels.latest}</h2>
       </div>
       <div class="post-list">
-        {
-          latest.map((article) => (
-            <article class="post-card">
-              <p class="meta-line">
-                <time datetime={article.date}>{formatDate(article.date, lang)}</time>
-              </p>
-              <h2>
-                <a href={article.path}>{article.title}</a>
-              </h2>
-              <p class="fine">{article.description}</p>
-            </article>
-          ))
-        }
+        {latest.map((article, index) => <PostCard lang={lang} article={article} eager={index === 0} />)}
       </div>
     </div>
   </section>

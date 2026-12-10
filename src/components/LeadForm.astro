@@ -1,0 +1,29 @@
+---
+import { BREVO_ENDPOINT } from '../config';
+import type { Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const endpoint = BREVO_ENDPOINT.trim();
+---
+
+<form
+  class="lead-form"
+  method="post"
+  action={endpoint || undefined}
+  data-brevo={endpoint ? 'on' : 'off'}
+  data-pending={t.formPending}
+>
+  <label>
+    <span>{t.formEmail}</span>
+    <input type="email" name="EMAIL" required autocomplete="email" inputmode="email" />
+  </label>
+  <input type="hidden" name="locale" value={lang} />
+  <button class="btn" type="submit"><Icon name="mail" /> {t.formSubmit}</button>
+  <p class="form-note" data-form-note>{endpoint ? t.formLive : t.formNote}</p>
+</form>

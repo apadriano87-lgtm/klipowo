@@ -1,0 +1,74 @@
+# Keyword map
+
+Updated December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
+
+| Keyword | Language | Intent | Target |
+| --- | --- | --- | --- |
+| napisy AI TikTok | pl | tutorial | /blog/napisy-ai-na-tiktoku/ |
+| how to add animated AI captions to a TikTok | en | tutorial | /en/blog/ai-captions-for-tiktok/ |
+| hook na pierwsze 3 sekundy | pl | guide | /blog/5-hakow-na-pierwsze-3-sekundy/ |
+| hooks for the first 3 seconds | en | guide | /en/blog/5-hooks-for-the-first-3-seconds/ |
+| Submagic czy CapCut | pl | comparison | /blog/submagic-czy-capcut/ |
+| Submagic vs CapCut | en | comparison | /en/blog/submagic-vs-capcut/ |
+| automatyczne napisy TikTok nie działają | pl | troubleshooting | /blog/automatyczne-napisy-tiktok-nie-dzialaja/ |
+| TikTok auto captions not working | en | troubleshooting | /en/blog/tiktok-auto-captions-not-working/ |
+| darmowa alternatywa CapCut napisy | pl | comparison | /blog/darmowa-alternatywa-capcut-napisy/ |
+| CapCut alternative for captions | en | comparison | /en/blog/capcut-alternative-for-captions/ |
+| napisy do rolek po polsku | pl | tutorial | /blog/napisy-do-rolek-po-polsku/ |
+| add captions to Instagram Reels | en | tutorial | /en/blog/add-captions-to-instagram-reels/ |
+| napisy do YouTube Shorts | pl | tutorial | /blog/napisy-do-youtube-shorts/ |
+| add subtitles to YouTube Shorts | en | tutorial | /en/blog/add-subtitles-to-youtube-shorts/ |
+| Submagic cena | pl | commercial | /blog/submagic-cena/ |
+| Submagic pricing | en | commercial | /en/blog/submagic-pricing-plans/ |
+| Submagic opinie | pl | commercial | /blog/submagic-opinie/ |
+| Submagic review 2026 | en | commercial | /en/blog/submagic-review-2026/ |
+| jak dodać napisy do filmu na telefonie | pl | tutorial | /blog/jak-dodac-napisy-do-filmu-na-telefonie/ |
+| how to add captions to a video on iPhone | en | tutorial | /en/blog/how-to-add-captions-to-a-video-on-iphone/ |
+| jak dodać napisy do rolki na Facebooku | pl | tutorial | /blog/jak-dodac-napisy-do-rolki-na-facebooku/ |
+| how to add captions to Facebook Reels | en | tutorial | /en/blog/how-to-add-captions-to-facebook-reels/ |
+| jak dodać napisy w CapCut | pl | tutorial | /blog/jak-dodac-napisy-w-capcut/ |
+| how to add captions in CapCut without Pro | en | tutorial | /en/blog/how-to-add-captions-in-capcut-without-pro/ |
+| jak przetłumaczyć napisy z angielskiego na polski | pl | tutorial | /blog/jak-przetlumaczyc-napisy-z-angielskiego-na-polski/ |
+| how to translate captions on TikTok | en | tutorial | /en/blog/how-to-translate-captions-on-tiktok/ |
+| jak przerobić film na Shorts | pl | tutorial | /blog/jak-przerobic-film-na-shorts/ |
+| how to make shorts from a long video | en | tutorial | /en/blog/how-to-make-shorts-from-a-long-video/ |
+| jak zrobić napisy do filmu AI | pl | tutorial | /blog/jak-zrobic-napisy-do-filmu-ai/ |
+| how to burn captions into a video | en | tutorial | /en/blog/how-to-burn-captions-into-video/ |
+| jak dodać emoji do napisów | pl | tutorial | /blog/jak-dodac-emoji-do-napisow/ |
+| how to add emojis to captions | en | tutorial | /en/blog/how-to-add-emojis-to-captions/ |
+| jak dodać b-roll do shorta | pl | tutorial | /blog/jak-dodac-b-roll-do-shorta/ |
+| how to add b-roll to a short | en | tutorial | /en/blog/how-to-add-b-roll-to-a-short/ |
+| jak dodać zoom do shorta | pl | tutorial | /blog/jak-dodac-zoom-do-shorta/ |
+| how to add zoom to a short | en | tutorial | /en/blog/how-to-add-zoom-to-a-short/ |
+| jak zrobić czytelne napisy | pl | tutorial | /blog/jak-zrobic-czytelne-napisy/ |
+| how to make captions readable | en | tutorial | /en/blog/how-to-make-captions-readable/ |
+| jak napisać hook do TikToka | pl | tutorial | /blog/jak-napisac-hook-do-tiktoka/ |
+| how to write a TikTok hook | en | tutorial | /en/blog/how-to-write-a-tiktok-hook/ |
+| jak wyciąć ciszę z filmu | pl | tutorial | /blog/jak-wyciac-cisze-z-filmu/ |
+| how to remove silence from a video | en | tutorial | /en/blog/how-to-remove-silence-from-a-video/ |
+| jak poprawić automatyczne napisy | pl | tutorial | /blog/jak-poprawic-automatyczne-napisy/ |
+| how to fix auto captions | en | tutorial | /en/blog/how-to-fix-auto-captions/ |
+| jak pociąć podcast na shorty | pl | tutorial | /blog/jak-pociac-podcast-na-shorty/ |
+| how to turn a podcast into shorts | en | tutorial | /en/blog/how-to-turn-a-podcast-into-shorts/ |
+| najlepsze aplikacje do napisów AI | pl | comparison | /blog/najlepsze-aplikacje-do-napisow-ai/ |
+| best AI caption apps | en | comparison | /en/blog/best-ai-caption-apps/ |
+| Canva czy Submagic do napisów | pl | comparison | /blog/canva-czy-submagic-do-napisow/ |
+| Canva vs Submagic for captions | en | comparison | /en/blog/canva-vs-submagic-for-captions/ |
+| checklista przed publikacją TikToka | pl | checklist | /blog/checklista-przed-publikacja-tiktoka/ |
+| checklist before posting a TikTok | en | checklist | /en/blog/checklist-before-posting-a-tiktok/ |
+| bezpieczna strefa napisów TikTok | pl | guide | /blog/bezpieczna-strefa-napisow/ |
+| TikTok safe zone for captions | en | guide | /en/blog/caption-safe-zone-for-shorts/ |
+| edytory wideo AI 2026 | pl | trend | /blog/edytory-wideo-ai-2026/ |
+| AI video editors 2026 | en | trend | /en/blog/ai-video-editors-2026/ |
+| awatar AI do shortów | pl | trend | /blog/awatar-ai-do-shortow/ |
+| AI avatar for shorts | en | trend | /en/blog/ai-avatar-for-shorts/ |
+| kanał bez twarzy napisy AI | pl | trend | /blog/kanal-bez-twarzy-z-napisami/ |
+| faceless channel AI captions | en | trend | /en/blog/faceless-channel-with-captions/ |
+| dubbing AI do shortów | pl | trend | /blog/dubbing-ai-do-shortow/ |
+| AI dubbing for shorts | en | trend | /en/blog/ai-dubbing-for-shorts/ |
+| pomysły na hooki | pl | tool | /hooki/ |
+| hook ideas | en | tool | /en/hook-ideas/ |
+| 50 hooków | pl | lead magnet | /50-hookow.pdf |
+| 50 hooks | en | lead magnet | /en/50-hooks.pdf |
+
+Anchor text in new articles uses these phrases in the link, not a stuffed list of synonyms. One target per query.

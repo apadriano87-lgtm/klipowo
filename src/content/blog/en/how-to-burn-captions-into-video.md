@@ -5,6 +5,10 @@ description: "How to burn captions into a video so they're permanent: what burne
 lang: en
 keyword: how to burn captions into video
 date: 2026-12-06
+category: tutorial
+motif: caption
+cover: "Burned-in captions"
+coverAlt: "Cover: word-by-word captions and the title “Burned-in captions”. An illustration, not an editor screenshot."
 disclosure: "#ad · affiliate links"
 ---
 

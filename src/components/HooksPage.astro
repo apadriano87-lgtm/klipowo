@@ -1,0 +1,74 @@
+---
+import { hookIdeas, hookKinds } from '../data/hook-ideas';
+import { pages, type Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const ideas = hookIdeas(lang);
+const kinds = hookKinds(lang);
+const copy =
+  lang === 'pl'
+    ? {
+        title: 'Pomysły na hooki do shorta — Klipowo',
+        description:
+          'Dwanaście układów pierwszego zdania do TikToka, Shorts i Reels. Kopiujesz linijkę i wkładasz własny temat. Bez obietnicy zasięgów.',
+        h1: 'Pomysły na hooki',
+        lead: 'To nie generator, który udaje, że zna Twój temat. To dwanaście kształtów pierwszego zdania. Skopiuj linijkę, wymień rzecz na swoją i sprawdź, czy da się ją przeczytać bez dźwięku.',
+      }
+    : {
+        title: 'Hook ideas for a short — Klipowo',
+        description:
+          'Twelve shapes for the first sentence of a TikTok, Short or Reel. Copy a line and put your own topic in it. No promise of reach.',
+        h1: 'Hook ideas',
+        lead: 'This is not a generator pretending to know your topic. These are twelve shapes for the opening sentence. Copy a line, swap in your subject, and check that it still reads with the sound off.',
+      };
+---
+
+<Base
+  lang={lang}
+  title={copy.title}
+  description={copy.description}
+  pathPl={pages.hooks.pl}
+  pathEn={pages.hooks.en}
+  current="hooks"
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{t.hooks}</p>
+      <h1>{copy.h1}</h1>
+      <p class="lead">{copy.lead}</p>
+      <p class="fine">
+        <a href={lang === 'pl' ? '/50-hookow.pdf' : '/en/50-hooks.pdf'}>{lang === 'pl' ? 'PDF: 50 hooków' : 'PDF: 50 hooks'}</a>
+        {' · '}
+        <a href={lang === 'pl' ? '/blog/jak-napisac-hook-do-tiktoka/' : '/en/blog/how-to-write-a-tiktok-hook/'}>
+          {lang === 'pl' ? 'Jak napisać hook' : 'How to write a hook'}
+        </a>
+      </p>
+    </header>
+    <div class="filters" data-filter-bar role="group" aria-label={t.hooks}>
+      <button type="button" data-filter="all" aria-pressed="true">{t.allPosts}</button>
+      {kinds.map((kind) => (
+        <button type="button" data-filter={kind} aria-pressed="false">{kind}</button>
+      ))}
+    </div>
+    <div class="hook-grid">
+      {
+        ideas.map((idea) => (
+          <article class="hook-card" data-category={idea.kind}>
+            <p class="chip">{idea.kind}</p>
+            <h2>{idea.pattern}</h2>
+            <p>{idea.line}</p>
+            <button class="btn btn-sm" type="button" data-copy={idea.line} data-label={t.copyLink} data-copied={t.copiedLink} data-failed={t.copyFail}>
+              {t.copyLink}
+            </button>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</Base>

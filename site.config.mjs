@@ -26,4 +26,12 @@ export const PUBLISHER_NAME = 'Adrian Płaziński';
 export const PUBLISHER_ADDRESS = 'Grudziądz, Polska';
 
 /** Shown on the legal page and used as sitemap lastmod. YYYY-MM-DD. */
-export const CONTENT_UPDATED = '2026-12-05';
+export const CONTENT_UPDATED = '2026-12-10';
+
+/**
+ * Brevo form endpoint for the 50-hooks email field.
+ * Leave empty until the form exists in Brevo: the page then explains that
+ * the address is not sent, and the PDF stays a direct download.
+ * When set, the form POSTs to this URL. The email input is named EMAIL.
+ */
+export const BREVO_ENDPOINT = '';

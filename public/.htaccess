@@ -16,6 +16,8 @@ ErrorDocument 404 /404.html
   ExpiresByType application/javascript "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
   ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 7 days"
   ExpiresByType application/xml "access plus 1 hour"
 </IfModule>
 
@@ -23,7 +25,7 @@ ErrorDocument 404 /404.html
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set X-Frame-Options "SAMEORIGIN"
-  <FilesMatch "\.(css|js|svg|png|woff2)$">
+  <FilesMatch "\.(css|js|svg|png|webp|woff2|mp4)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
 </IfModule>

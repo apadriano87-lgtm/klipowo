@@ -5,6 +5,10 @@ description: "Napisy do YouTube Shorts na 3 sposoby: automatyczne w Studio, teks
 lang: pl
 keyword: jak dodać napisy do shorts na youtube
 date: 2026-12-06
+category: tutorial
+motif: caption
+cover: "Napisy do Shorts"
+coverAlt: "Okładka: napisy słowo po słowie i tytuł „Napisy do Shorts”. Ilustracja, nie zrzut edytora."
 disclosure: "#reklama · linki partnerskie"
 ---
 

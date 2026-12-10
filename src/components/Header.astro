@@ -8,7 +8,7 @@ interface Props {
   lang: Lang;
   pathPl: string;
   pathEn: string;
-  current: 'home' | 'blog' | 'about' | 'legal' | 'none';
+  current: 'home' | 'blog' | 'about' | 'legal' | 'clips' | 'hooks' | 'none';
 }
 
 const { lang, pathPl, pathEn, current } = Astro.props;
@@ -16,6 +16,8 @@ const t = ui[lang];
 const items = [
   { id: 'home', href: pages.home[lang], label: t.home },
   { id: 'blog', href: pages.blog[lang], label: t.blog },
+  { id: 'clips', href: pages.clips[lang], label: t.clips },
+  { id: 'hooks', href: pages.hooks[lang], label: t.hooks },
   { id: 'about', href: pages.about[lang], label: t.about },
 ];
 ---

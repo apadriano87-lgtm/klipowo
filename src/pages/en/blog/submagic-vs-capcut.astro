@@ -1,12 +1,14 @@
 ---
 import PostLayout from '../../../components/PostLayout.astro';
 import { getPost } from '../../../data/site';
+import { listArticles, relatedTo } from '../../../lib/articles';
 
 const post = getPost('compare');
+const relatedLinks = relatedTo(await listArticles('en'), post.en.path, post.category);
 const captions = getPost('captions');
 ---
 
-<PostLayout lang="en" post={post}>
+<PostLayout lang="en" post={post} relatedLinks={relatedLinks}>
   <div class="callout">
     <p>
       We earn a commission if you buy Submagic from this site. So here, not only in the footer: the topic is biased.

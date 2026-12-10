@@ -5,6 +5,10 @@ description: "Submagic pricing: Starter, Pro and Business monthly vs yearly pric
 lang: en
 keyword: submagic pricing plans
 date: 2026-12-06
+category: guide
+motif: bars
+cover: "Plan prices"
+coverAlt: "Cover: three plan bars without prices and the title “Plan prices”."
 disclosure: "#ad · affiliate links"
 ---
 

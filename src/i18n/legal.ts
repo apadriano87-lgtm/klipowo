@@ -30,7 +30,8 @@ const legal = {
         id: 'scope',
         h2: 'Czego ta strona nie robi',
         paragraphs: [
-          'Nie ma tu rejestracji, newslettera, komentarzy, formularzy ani płatności. Nie osadzamy analityki, pikseli reklamowych ani filmów z zewnątrz. Nie ustawiamy własnych ciasteczek.',
+          'Nie ma tu rejestracji, komentarzy ani płatności. Nie osadzamy analityki, pikseli reklamowych ani odtwarzaczy TikToka, YouTube albo Instagrama. Krótkie przykłady leżą jako pliki na tym serwerze. Nie ustawiamy własnych ciasteczek.',
+          'Przy darmowej liście hooków jest pole e-mail. W tej wersji strony nie ma podłączonego adresu Brevo, więc przeglądarka nie wysyła wpisanego adresu, a PDF pobiera się bezpośrednio. Gdy w site.config.mjs pojawi się adres formularza Brevo, pole zacznie wysyłać e-mail do Brevo i ten opis trzeba zaktualizować przed publikacją tej zmiany.',
           'Nie zakładamy Ci konta w Submagic. Kliknięcie wynosi Cię na ich serwis. Od tego momentu obowiązują ich zasady, nie nasze.',
         ],
       },
@@ -74,7 +75,7 @@ const legal = {
         id: 'changes',
         h2: 'Zmiany',
         paragraphs: [
-          'Datę aktualizacji trzymamy na górze tej strony. Jeśli kiedyś dodamy formularz, analitykę albo konto, opiszemy to tutaj, zanim zaczniemy cokolwiek zbierać. Na dziś strona ma zostać statyczna.',
+          'Datę aktualizacji trzymamy na górze tej strony. Pole e-mail przy hookach jest opisane wyżej i na dziś nic nie zbiera. Analityki i kont nie dodajemy bez zmiany tego tekstu.',
         ],
       },
     ] satisfies LegalSection[],
@@ -95,7 +96,8 @@ const legal = {
         id: 'scope',
         h2: 'What this site does not do',
         paragraphs: [
-          'There is no signup, newsletter, comment box, form or payment here. We don’t embed analytics, ad pixels or outside videos. We don’t set our own cookies.',
+          'There is no account signup, comment box or payment here. We don’t embed analytics, ad pixels, or TikTok, YouTube or Instagram players. Short examples are files on this server. We don’t set our own cookies.',
+          'The free hooks list has an email field. This version of the site has no Brevo address connected, so the browser does not send what you type and the PDF downloads directly. If site.config.mjs later contains a Brevo form address, the field will post the email to Brevo and this notice has to be updated before that change is published.',
           'We don’t open a Submagic account for you. A click takes you to their site. From that moment their rules apply, not ours.',
         ],
       },
@@ -139,7 +141,7 @@ const legal = {
         id: 'changes',
         h2: 'Changes',
         paragraphs: [
-          'The date at the top of this page is the last update. If we ever add a form, analytics or an account, we will describe it here before we start collecting anything. The plan for now is to stay static.',
+          'The date at the top of this page is the last update. The email field next to the hooks list is described above and collects nothing today. We don’t add analytics or accounts without changing this text.',
         ],
       },
     ] satisfies LegalSection[],

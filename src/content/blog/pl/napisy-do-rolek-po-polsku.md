@@ -5,6 +5,10 @@ description: "Jak dodać automatyczne napisy do Rolek na Instagramie po polsku: 
 lang: pl
 keyword: automatyczne napisy do rolek po polsku
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Napisy do Rolek"
+coverAlt: "Okładka: telefon z napisami i tytuł „Napisy do Rolek”. Ilustracja w palecie Klipowo, nie zrzut ekranu."
 disclosure: "#reklama · linki partnerskie"
 ---
 

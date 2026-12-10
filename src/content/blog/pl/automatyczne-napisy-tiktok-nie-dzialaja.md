@@ -5,6 +5,10 @@ description: "Brak automatycznych napisów na TikToku? Sprawdź język filmu, ja
 lang: pl
 keyword: automatyczne napisy tiktok nie działają
 date: 2026-12-06
+category: guide
+motif: fix
+cover: "Gdy napisy milczą"
+coverAlt: "Okładka: napis do poprawienia i tytuł „Gdy napisy milczą”. Ilustracja, nie zrzut panelu."
 disclosure: "#reklama · linki partnerskie"
 ---
 

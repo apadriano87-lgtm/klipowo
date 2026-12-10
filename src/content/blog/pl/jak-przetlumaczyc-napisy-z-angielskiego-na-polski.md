@@ -5,6 +5,10 @@ description: "Jak przetłumaczyć napisy z angielskiego na polski: ze ścieżki 
 lang: pl
 keyword: jak przetłumaczyć napisy do filmu z angielskiego na polski
 date: 2026-12-06
+category: tutorial
+motif: voice
+cover: "Napisy PL z EN"
+coverAlt: "Okładka: dwie fale głosu i tytuł „Napisy PL z EN”."
 disclosure: "#reklama · linki partnerskie"
 ---
 

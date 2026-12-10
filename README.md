@@ -115,6 +115,27 @@ npm run build
 
 Ceny w porównaniu Submagic i CapCut są odczytem z publicznych stron Submagic z 5 grudnia 2026. Jak się zmienią, popraw ten tekst. Nie dokładaj opinii, liczb wyświetleń ani obietnic zarobku.
 
+## Add an article
+
+One markdown file per language, plus one line in the pair list. The build draws the cover and the Open Graph image from the front matter. You do not draw a new template by hand.
+
+1. Create `src/content/blog/pl/twoj-slug.md` and `src/content/blog/en/your-slug.md`.
+2. Use the same front matter shape as the December 2026 posts: `title`, `slug`, `description`, `lang`, `keyword`, `date`, `disclosure`, `category` (`tutorial`, `comparison`, `guide` or `trend`), `motif`, `cover` (a short line for the image), `coverAlt` (a sentence that describes the picture). Optional: `updated`, `clip` (an id from `src/data/clips.ts`), `howto` (steps for HowTo schema; the same steps should appear in the body).
+3. Add the pair to `src/data/seo-pairs.ts` with a `lastmod` of `YYYY-MM-DD`. That is what wires hreflang and the sitemap.
+4. Check `docs/keywords.md` and do not open a second URL for a query that already has a target.
+5. In the body, use `##` and `###`. A closing `## FAQ` with `###` questions is copied into FAQPage schema. Put sources in a paragraph before the FAQ, not inside it.
+6. Link Submagic only as `https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-SLUG` (the `via` value must stay the one in `site.config.mjs`). Mark the piece with the existing disclosure line.
+7. For a diagram, reuse a file in `public/graphics/` (`name-pl.webp` / `name-en.webp`) or add a figure in `scripts/graphics.mjs`. Motifs for covers: `phone`, `emoji`, `broll`, `zoom`, `readable`, `hook`, `silence`, `clips`, `apps`, `safe`, `checklist`, `trend`, `avatar`, `voice`, `faceless`, `split`, `caption`, `fix`, `bars`.
+8. Run `npm run build`, then `npm run check`. Aim for about 900–1500 words in the body.
+
+Trend pieces should say `Aktualizacja: grudzień 2026` or `Updated: December 2026` and set `updated`.
+
+### Po polsku, krócej
+
+Nowy tekst to dwa pliki markdown (PL i EN) i jedna linia w `src/data/seo-pairs.ts`. Okładkę i obraz Open Graph buduje `npm run build` z pól `cover`, `motif` i `category`. Nie otwieraj drugiego adresu na hasło, które już jest w `docs/keywords.md`.
+
 ## Lead magnet
 
-Darmowy PDF bez zapisu: [`/50-hookow.pdf`](https://klipowo.pl/50-hookow.pdf) (PL) i [`/en/50-hooks.pdf`](https://klipowo.pl/en/50-hooks.pdf) (EN).
+Darmowy PDF bez działającego zapisu mailowego: [`/50-hookow.pdf`](https://klipowo.pl/50-hookow.pdf) (PL) i [`/en/50-hooks.pdf`](https://klipowo.pl/en/50-hooks.pdf) (EN). Pole e-mail jest w kodzie. Wysyła adres dopiero, gdy w `site.config.mjs` ustawisz `BREVO_ENDPOINT` na adres formularza Brevo (pole nazywa się `EMAIL`). Dopóki pole jest puste, przeglądarka nie wysyła adresu i pokazuje komunikat. Po podłączeniu Brevo zaktualizuj stronę prawną, zanim opublikujesz tę zmianę.
+
+Klipy z TikToka `@klipowo.pl` są w `src/data/clips.ts`. Nowy klip: plik mp4 i okładka w `public/examples/`, nowy wiersz w tej tabeli, i ewentualnie `clip:` w artykule.

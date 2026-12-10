@@ -1,13 +1,15 @@
 ---
 import PostLayout from '../../components/PostLayout.astro';
 import { getPost } from '../../data/site';
+import { listArticles, relatedTo } from '../../lib/articles';
 
 const post = getPost('captions');
+const relatedLinks = relatedTo(await listArticles('pl'), post.pl.path, post.category);
 const hooks = getPost('hooks');
 const compare = getPost('compare');
 ---
 
-<PostLayout lang="pl" post={post}>
+<PostLayout lang="pl" post={post} relatedLinks={relatedLinks}>
   <nav class="toc" aria-label="W tym tekście">
     <ol>
       <li><a href="#nagranie">Co przygotować w nagraniu</a></li>

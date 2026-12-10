@@ -5,6 +5,10 @@ description: "How to add captions to a video on iPhone: CapCut and Edits for aut
 lang: en
 keyword: how to add captions to a video on iphone
 date: 2026-12-06
+category: tutorial
+motif: phone
+cover: "Captions on iPhone"
+coverAlt: "Cover: a phone with captions and the title “Captions on iPhone”. A Klipowo illustration, not a screenshot."
 disclosure: "#ad · affiliate links"
 ---
 

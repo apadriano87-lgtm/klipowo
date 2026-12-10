@@ -5,6 +5,10 @@ description: "Jak przerobić długi film na YouTube Shorts: narzędzie Klipy i S
 lang: pl
 keyword: jak przerobić film na shorts
 date: 2026-12-06
+category: tutorial
+motif: clips
+cover: "Film na Shorts"
+coverAlt: "Okładka: długi pasek pocięty na krótkie klocki, tytuł „Film na Shorts”."
 disclosure: "#reklama · linki partnerskie"
 ---
 

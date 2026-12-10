@@ -5,6 +5,10 @@ description: "Ile kosztuje Submagic? Starter, Pro i Business: ceny miesięczne i
 lang: pl
 keyword: submagic cena
 date: 2026-12-06
+category: guide
+motif: bars
+cover: "Cena planów"
+coverAlt: "Okładka: trzy słupki planów bez cen i tytuł „Cena planów”."
 disclosure: "#reklama · linki partnerskie"
 ---
 

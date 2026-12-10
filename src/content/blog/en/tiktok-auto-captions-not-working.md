@@ -5,6 +5,10 @@ description: "TikTok auto captions missing or 'unavailable'? Check video languag
 lang: en
 keyword: tiktok auto captions not working
 date: 2026-12-06
+category: guide
+motif: fix
+cover: "When captions fail"
+coverAlt: "Cover: a caption line to correct and the title “When captions fail”. Not a product screenshot."
 disclosure: "#ad · affiliate links"
 ---
 

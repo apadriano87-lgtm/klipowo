@@ -5,6 +5,10 @@ description: "Add subtitles to YouTube Shorts three ways: automatic captions in 
 lang: en
 keyword: how to add subtitles to youtube shorts
 date: 2026-12-06
+category: tutorial
+motif: caption
+cover: "Subtitles for Shorts"
+coverAlt: "Cover: word-by-word captions and the title “Subtitles for Shorts”. An illustration, not an editor screenshot."
 disclosure: "#ad · affiliate links"
 ---
 

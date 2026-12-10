@@ -1,17 +1,33 @@
-/** Matching PL/EN SEO articles. Slugs stay as written in each draft. */
+/** Matching PL/EN articles. Slugs stay as written in each draft. */
 const pairs = [
-  ['automatyczne-napisy-tiktok-nie-dzialaja', 'tiktok-auto-captions-not-working'],
-  ['darmowa-alternatywa-capcut-napisy', 'capcut-alternative-for-captions'],
-  ['napisy-do-rolek-po-polsku', 'add-captions-to-instagram-reels'],
-  ['napisy-do-youtube-shorts', 'add-subtitles-to-youtube-shorts'],
-  ['submagic-cena', 'submagic-pricing-plans'],
-  ['submagic-opinie', 'submagic-review-2026'],
-  ['jak-dodac-napisy-do-filmu-na-telefonie', 'how-to-add-captions-to-a-video-on-iphone'],
-  ['jak-dodac-napisy-do-rolki-na-facebooku', 'how-to-add-captions-to-facebook-reels'],
-  ['jak-dodac-napisy-w-capcut', 'how-to-add-captions-in-capcut-without-pro'],
-  ['jak-przetlumaczyc-napisy-z-angielskiego-na-polski', 'how-to-translate-captions-on-tiktok'],
-  ['jak-przerobic-film-na-shorts', 'how-to-make-shorts-from-a-long-video'],
-  ['jak-zrobic-napisy-do-filmu-ai', 'how-to-burn-captions-into-video'],
+  ['automatyczne-napisy-tiktok-nie-dzialaja', 'tiktok-auto-captions-not-working', '2026-12-06'],
+  ['darmowa-alternatywa-capcut-napisy', 'capcut-alternative-for-captions', '2026-12-06'],
+  ['napisy-do-rolek-po-polsku', 'add-captions-to-instagram-reels', '2026-12-06'],
+  ['napisy-do-youtube-shorts', 'add-subtitles-to-youtube-shorts', '2026-12-06'],
+  ['submagic-cena', 'submagic-pricing-plans', '2026-12-06'],
+  ['submagic-opinie', 'submagic-review-2026', '2026-12-06'],
+  ['jak-dodac-napisy-do-filmu-na-telefonie', 'how-to-add-captions-to-a-video-on-iphone', '2026-12-06'],
+  ['jak-dodac-napisy-do-rolki-na-facebooku', 'how-to-add-captions-to-facebook-reels', '2026-12-06'],
+  ['jak-dodac-napisy-w-capcut', 'how-to-add-captions-in-capcut-without-pro', '2026-12-06'],
+  ['jak-przetlumaczyc-napisy-z-angielskiego-na-polski', 'how-to-translate-captions-on-tiktok', '2026-12-06'],
+  ['jak-przerobic-film-na-shorts', 'how-to-make-shorts-from-a-long-video', '2026-12-06'],
+  ['jak-zrobic-napisy-do-filmu-ai', 'how-to-burn-captions-into-video', '2026-12-06'],
+  ['jak-dodac-emoji-do-napisow', 'how-to-add-emojis-to-captions', '2026-12-10'],
+  ['jak-dodac-b-roll-do-shorta', 'how-to-add-b-roll-to-a-short', '2026-12-10'],
+  ['jak-dodac-zoom-do-shorta', 'how-to-add-zoom-to-a-short', '2026-12-10'],
+  ['jak-zrobic-czytelne-napisy', 'how-to-make-captions-readable', '2026-12-10'],
+  ['jak-napisac-hook-do-tiktoka', 'how-to-write-a-tiktok-hook', '2026-12-10'],
+  ['jak-wyciac-cisze-z-filmu', 'how-to-remove-silence-from-a-video', '2026-12-10'],
+  ['jak-poprawic-automatyczne-napisy', 'how-to-fix-auto-captions', '2026-12-10'],
+  ['jak-pociac-podcast-na-shorty', 'how-to-turn-a-podcast-into-shorts', '2026-12-10'],
+  ['najlepsze-aplikacje-do-napisow-ai', 'best-ai-caption-apps', '2026-12-10'],
+  ['canva-czy-submagic-do-napisow', 'canva-vs-submagic-for-captions', '2026-12-10'],
+  ['checklista-przed-publikacja-tiktoka', 'checklist-before-posting-a-tiktok', '2026-12-10'],
+  ['bezpieczna-strefa-napisow', 'caption-safe-zone-for-shorts', '2026-12-10'],
+  ['edytory-wideo-ai-2026', 'ai-video-editors-2026', '2026-12-10'],
+  ['awatar-ai-do-shortow', 'ai-avatar-for-shorts', '2026-12-10'],
+  ['kanal-bez-twarzy-z-napisami', 'faceless-channel-with-captions', '2026-12-10'],
+  ['dubbing-ai-do-shortow', 'ai-dubbing-for-shorts', '2026-12-10'],
 ] as const;
 
 export function pathsForSlug(slug: string) {
@@ -24,9 +40,9 @@ export function pathsForSlug(slug: string) {
 }
 
 export function seoRoutes() {
-  return pairs.map(([pl, en]) => ({
+  return pairs.map(([pl, en, lastmod]) => ({
     pl: `/blog/${pl}/`,
     en: `/en/blog/${en}/`,
-    lastmod: '2026-12-06',
+    lastmod,
   }));
 }

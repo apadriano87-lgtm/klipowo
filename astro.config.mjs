@@ -1,8 +1,16 @@
 import { defineConfig } from 'astro/config';
 import { SITE_URL } from './site.config.mjs';
+import { slugifyHeading } from './src/lib/slug.ts';
+
+function textOf(node) {
+  if (!node) return '';
+  if (node.type === 'text') return node.value || '';
+  if (!Array.isArray(node.children)) return '';
+  return node.children.map(textOf).join('');
+}
 
 function rehypeArticleHtml() {
-  const walk = (node) => {
+  const walk = (node, counts) => {
     if (!node || typeof node !== 'object' || !Array.isArray(node.children)) return;
     for (let i = 0; i < node.children.length; i += 1) {
       const child = node.children[i];
@@ -15,6 +23,26 @@ function rehypeArticleHtml() {
         };
         continue;
       }
+      if (child?.type === 'element' && (child.tagName === 'h2' || child.tagName === 'h3')) {
+        child.properties = child.properties || {};
+        if (!child.properties.id) {
+          let id = slugifyHeading(textOf(child));
+          const seen = counts.get(id) || 0;
+          counts.set(id, seen + 1);
+          if (seen) id = `${id}-${seen + 1}`;
+          child.properties.id = id;
+        }
+      }
+      if (child?.type === 'element' && child.tagName === 'img') {
+        child.properties = child.properties || {};
+        if (!child.properties.loading) child.properties.loading = 'lazy';
+        if (!child.properties.decoding) child.properties.decoding = 'async';
+        const src = String(child.properties.src || '');
+        if (src.includes('/graphics/') && !child.properties.width) {
+          child.properties.width = 1400;
+          child.properties.height = 900;
+        }
+      }
       if (child?.type === 'element' && child.tagName === 'a') {
         const href = String(child.properties?.href ?? '');
         if (href.includes('submagic.co')) {
@@ -22,10 +50,10 @@ function rehypeArticleHtml() {
           child.properties.target = '_blank';
         }
       }
-      walk(child);
+      walk(child, counts);
     }
   };
-  return (tree) => walk(tree);
+  return (tree) => walk(tree, new Map());
 }
 
 export default defineConfig({

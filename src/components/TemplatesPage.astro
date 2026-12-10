@@ -1,0 +1,118 @@
+---
+import { pages, type Lang } from '../data/site';
+import { ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const pl = lang === 'pl';
+const blocks = pl
+  ? [
+      {
+        title: 'Linijka do czytania',
+        text: 'Dwa do czterech krótkich słów. Jedno z nich jest rzeczownikiem, o który chodzi. Reszta może zniknąć.',
+        sample: 'Zostaw to słowo.',
+      },
+      {
+        title: 'Hook na obrazie',
+        text: 'Pierwsza linijka jest tym, co powiedziałeś w pierwszej sekundzie. Nie podpisem „nowy film”.',
+        sample: 'Nie zaczynaj od czołówki.',
+      },
+      {
+        title: 'Liczba, którą sprawdzisz',
+        text: 'Jeśli pada kwota albo data, napis powtarza dokładnie te cyfry. Automat często je przekręca.',
+        sample: 'To jest 19, nie 90.',
+      },
+      {
+        title: 'Jedno emoji',
+        text: 'Znak stoi przy jednym słowie. Drugi znak w tej samej linijce już przeszkadza.',
+        sample: 'Jedno słowo. Jeden znak.',
+      },
+      {
+        title: 'Kontrast',
+        text: 'Jasne tło, ciemny tekst albo odwrotnie. Cienka czcionka na twarzy znika w słońcu.',
+        sample: 'Duży kontrast, mało ozdób.',
+      },
+      {
+        title: 'Koniec myśli',
+        text: 'Ostatnia linijka shorta domyka zdanie. Nie urywa go w połowie czasownika.',
+        sample: 'I na tym koniec.',
+      },
+    ]
+  : [
+      {
+        title: 'A line you can read',
+        text: 'Two to four short words. One of them is the noun that matters. The rest can go.',
+        sample: 'Keep this word.',
+      },
+      {
+        title: 'A hook on screen',
+        text: 'The first line is what you said in the first second. Not a label that says “new video”.',
+        sample: 'Don’t open with a title card.',
+      },
+      {
+        title: 'A number you can check',
+        text: 'If you say a price or a date, the caption repeats those digits. Automatic text often swaps them.',
+        sample: 'It is 19, not 90.',
+      },
+      {
+        title: 'One emoji',
+        text: 'The mark sits on one word. A second mark in the same line is already in the way.',
+        sample: 'One word. One mark.',
+      },
+      {
+        title: 'Contrast',
+        text: 'Light ground, dark type, or the reverse. Thin type on a face disappears in sunlight.',
+        sample: 'High contrast, little decoration.',
+      },
+      {
+        title: 'A finished thought',
+        text: 'The last line of the short closes the sentence. It does not stop halfway through the verb.',
+        sample: 'And that is the end.',
+      },
+    ];
+---
+
+<Base
+  lang={lang}
+  title={pl ? 'Szablony napisów i hooków — Klipowo' : 'Caption and hook templates — Klipowo'}
+  description={
+    pl
+      ? 'Sześć krótkich wzorów linijki do shorta: hook, liczba, kontrast, jedno emoji. Do skopiowania i przerobienia własnym tematem.'
+      : 'Six short line patterns for a short: a hook, a number, contrast, one emoji. Copy them and rewrite them in your own topic.'
+  }
+  pathPl={pages.templates.pl}
+  pathEn={pages.templates.en}
+  current="none"
+>
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">{pl ? 'Wzory' : 'Patterns'}</p>
+      <h1>{pl ? 'Szablony napisów i hooków' : 'Caption and hook templates'}</h1>
+      <p class="lead">
+        {
+          pl
+            ? 'To puste kształty, nie gotowe scenariusze. Kopiujesz próbkę, wkładasz swój temat i czytasz ją na głos przy wyłączonym dźwięku.'
+            : 'These are empty shapes, not finished scripts. Copy the sample, put your topic in, and read it aloud with the sound off.'
+        }
+      </p>
+    </header>
+    <div class="template-grid">
+      {
+        blocks.map((block) => (
+          <article class="template-card">
+            <h2>{block.title}</h2>
+            <p>{block.text}</p>
+            <p><strong>{block.sample}</strong></p>
+            <button class="btn btn-sm" type="button" data-copy={block.sample} data-label={t.copyLink} data-copied={t.copiedLink} data-failed={t.copyFail}>
+              {t.copyLink}
+            </button>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</Base>
