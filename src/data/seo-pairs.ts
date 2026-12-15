@@ -28,6 +28,7 @@ const pairs = [
   ['awatar-ai-do-shortow', 'ai-avatar-for-shorts', '2026-12-10'],
   ['kanal-bez-twarzy-z-napisami', 'faceless-channel-with-captions', '2026-12-10'],
   ['dubbing-ai-do-shortow', 'ai-dubbing-for-shorts', '2026-12-10'],
+  ['submagic-czy-opus-clip', 'opus-clip-vs-submagic', '2026-12-15'],
 ] as const;
 
 export function pathsForSlug(slug: string) {

@@ -59,7 +59,7 @@ A practical sequence:
 4. Generate captions, proofread, and keep them clear of the bottom UI.
 5. Export a 9:16 MP4 and upload it as a Short. The same file can go elsewhere.
 
-CapCut can do the cut and the captions. Tools built to find clips in long recordings, sometimes called clippers, will suggest moments for you. Submagic's Magic Clips feature, according to its site on 6 Dec 2026, looks for strong segments, adds a hook and captions, and lets you adjust the result in the editor. User opinions on clipping quality are mixed; some people prefer tools that only do clipping. See the [Submagic review](/en/blog/submagic-review-2026) and [Submagic pricing plans](/en/blog/submagic-pricing-plans) for limits and downsides.
+CapCut can do the cut and the captions. Tools built to find clips in long recordings, sometimes called clippers, will suggest moments for you. Submagic's Magic Clips feature, according to its site on 6 Dec 2026, looks for strong segments, adds a hook and captions, and lets you adjust the result in the editor. User opinions on clipping quality are mixed; some people prefer tools that only do clipping. A priced comparison with Opus Clip, read on 15 December 2026, is in [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/). See the [Submagic review](/en/blog/submagic-review-2026) and [Submagic pricing plans](/en/blog/submagic-pricing-plans) for limits and downsides.
 
 [Upload one longer video to Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-make-shorts-from-a-long-video) if you want to see what it cuts. Free exports are watermarked, and help pages describe the free credits slightly differently, so this is a test.
 

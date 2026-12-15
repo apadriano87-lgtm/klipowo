@@ -66,6 +66,10 @@ Updated December 2026. Intent is the job behind the query, not a search-volume f
 | faceless channel AI captions | en | trend | /en/blog/faceless-channel-with-captions/ |
 | dubbing AI do shortów | pl | trend | /blog/dubbing-ai-do-shortow/ |
 | AI dubbing for shorts | en | trend | /en/blog/ai-dubbing-for-shorts/ |
+| Submagic czy Opus Clip | pl | comparison | /blog/submagic-czy-opus-clip/ |
+| alternatywa dla Opus Clip | pl | comparison | /blog/submagic-czy-opus-clip/ |
+| Opus Clip vs Submagic | en | comparison | /en/blog/opus-clip-vs-submagic/ |
+| Opus Clip alternative | en | comparison | /en/blog/opus-clip-vs-submagic/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |
