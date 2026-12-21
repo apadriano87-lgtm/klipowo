@@ -79,7 +79,7 @@ The Shorts interface puts buttons on one side and channel info at the bottom. Yo
 
 ## Captions aren't the whole video
 
-The first seconds of a Short decide whether people stay. If you need opening ideas, download our free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) and see the full process on the [Klipowo homepage](/en/).
+The first seconds of a Short decide whether people stay. If you need opening ideas, download our free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) and see the full process on the [Klipowo homepage](/en/). If the same vertical file also goes to Reels and TikTok, and you are comparing paid apps: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 ## FAQ
 

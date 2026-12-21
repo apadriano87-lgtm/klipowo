@@ -60,6 +60,8 @@ Options to consider:
 
 If you want to try it on your own clip, [start with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-captions-to-instagram-reels). Free exports are watermarked, so it's a quality check rather than a finished post.
 
+When you already know the caption has to sit in the frame, and you are comparing what to pay for, a separate piece lines up the apps for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). This page stays the how-to.
+
 ## How to keep captions readable on Reels
 
 - **Keep lines short.** One or two rows, a few words each.

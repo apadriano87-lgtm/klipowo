@@ -74,7 +74,7 @@ The homepage carries a long list of five-star quotes from Trustpilot, G2 and Goo
 
 You can [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-review-2026). Free exports are watermarked, so it's a test before you decide.
 
-If you're still comparing, read our [captions for TikTok guide](/en/blog/tiktok-auto-captions-not-working/) and the [CapCut comparison](/en/blog/capcut-alternative-for-captions/). To start making short videos, grab our free [50 hooks (PDF)](/en/50-hooks.pdf) and visit the [Klipowo homepage](/en/).
+If you're still comparing, read our [captions for TikTok guide](/en/blog/tiktok-auto-captions-not-working/), the [CapCut comparison](/en/blog/capcut-alternative-for-captions/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), and [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). To start making short videos, grab our free [50 hooks (PDF)](/en/50-hooks.pdf) and visit the [Klipowo homepage](/en/).
 
 ## FAQ
 

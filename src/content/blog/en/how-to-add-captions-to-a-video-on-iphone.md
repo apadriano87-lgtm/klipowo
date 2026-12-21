@@ -62,7 +62,7 @@ Other iPhone apps such as VN or Captions Bro also advertise auto captions and wa
 - Keep lines to one or two short rows, away from the bottom edge and the right-hand buttons.
 - Preview the export on the phone with the sound off.
 
-Don't rely only on TikTok's or Instagram's in-app captions if the file will be reused. When TikTok's auto captions fail, the causes are in [TikTok auto captions not working](/en/blog/tiktok-auto-captions-not-working).
+Don't rely only on TikTok's or Instagram's in-app captions if the file will be reused. When TikTok's auto captions fail, the causes are in [TikTok auto captions not working](/en/blog/tiktok-auto-captions-not-working). If you are comparing which paid app to buy for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 The opening seconds still matter more than the typeface. Our free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) and the [Klipowo homepage](/en/) cover that part of the job.
 

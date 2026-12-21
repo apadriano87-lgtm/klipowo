@@ -56,7 +56,7 @@ Nie ma sensu, gdy robisz jeden film w miesiącu albo wystarczają Ci proste napi
 
 ## Pełne porównanie dwóch podejść
 
-Jeśli zastanawiasz się konkretnie, CapCut czy Submagic, mamy osobny tekst: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Krótko: CapCut jest pełnym edytorem, Submagic skupia się na napisach i gotowych stylach.
+Jeśli zastanawiasz się konkretnie, CapCut czy Submagic, mamy osobny tekst: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Krótko: CapCut jest pełnym edytorem, Submagic skupia się na napisach i gotowych stylach. Gdy w grę wchodzi Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Gdy wybierasz aplikację pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
 ## Zanim wybierzesz narzędzie: ustaw dobre wejście
 

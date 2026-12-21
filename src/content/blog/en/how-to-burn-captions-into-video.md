@@ -49,7 +49,7 @@ Submagic works this way in the browser. According to its site on 6 Dec 2026, it 
 
 [Burn captions on one test clip with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-burn-captions-into-video). Because of the watermark, don't treat a free export as the file you post.
 
-CapCut, Canva, VN and similar editors also burn captions when you export after adding auto captions or text layers. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions) and, for phone-specific steps, [how to add captions to a video on iPhone](/en/blog/how-to-add-captions-to-a-video-on-iphone).
+CapCut, Canva, VN and similar editors also burn captions when you export after adding auto captions or text layers. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions) and, for phone-specific steps, [how to add captions to a video on iPhone](/en/blog/how-to-add-captions-to-a-video-on-iphone). If you are choosing which paid app to buy for Reels and TikTok, use [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). A head-to-head of two caption tools: [Submagic vs Captions](/en/blog/submagic-vs-captions/).
 
 ## Method 2: you already have an SRT
 

@@ -64,7 +64,7 @@ Submagic’s Magic Clips FAQ says 8 credits per long video, any length up to 3 h
 
 The 15 November credit article says “8 per clip” in the table and “each run processes a full long video” underneath. Five times 8 is 40, inside Starter’s 45. Fifteen times 8 is Pro’s 120. Thirty-seven times 8 is 296, inside Business’s 300. That fits 8 credits per run, not per generated short. I use that reading, then watch the balance after one real episode. On it, one episode up to 3 hours is $3.80 of monthly Starter ($19 / 5) or $2.40 of the yearly price ($12 / 5). A 10-minute file costs the same run. Opus Clip is cheap on short sources and expensive on long ones. Submagic, on this reading, is the reverse.
 
-A short you already cut is a caption upload: Submagic’s help says 3 credits, captions themselves free. Opus Clip Free says “no editing”. For captions alone, see [best AI caption apps](/en/blog/best-ai-caption-apps/). A full editor is [Submagic vs CapCut](/en/blog/submagic-vs-capcut/).
+A short you already cut is a caption upload: Submagic’s help says 3 credits, captions themselves free. Opus Clip Free says “no editing”. For captions alone, see [best AI caption apps](/en/blog/best-ai-caption-apps/). A full editor is [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). Another captions tool: [Submagic vs Captions](/en/blog/submagic-vs-captions/).
 
 ## Polish, and translation
 

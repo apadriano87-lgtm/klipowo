@@ -75,7 +75,7 @@ Najlepiej pasuje, gdy:
 
 [Wypróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-opinie). Eksport z planu darmowego ma znak wodny, więc to test przed decyzją.
 
-Jeśli porównujesz, zajrzyj do tekstu [Submagic czy CapCut](/blog/submagic-czy-capcut/). A na start tworzenia krótkich filmów mamy darmowy zestaw: [50 hooków (PDF)](/50-hookow.pdf) i [stronę główną Klipowo](/).
+Jeśli porównujesz, zajrzyj do tekstu [Submagic czy CapCut](/blog/submagic-czy-capcut/) albo [Submagic czy Captions](/blog/submagic-czy-captions/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). A na start tworzenia krótkich filmów mamy darmowy zestaw: [50 hooków (PDF)](/50-hookow.pdf) i [stronę główną Klipowo](/).
 
 ## FAQ
 
