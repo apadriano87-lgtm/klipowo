@@ -63,9 +63,9 @@ Czy imię i liczba są dobre albo łatwe do poprawienia. Czy linijka mieści si�
 
 Jak któraś z trzech rzeczy pada, narzędzie odpada na tym zadaniu, nawet jeśli w czyimś zestawieniu jest pierwsze. Jak wszystkie trzy stoją, zostajesz, dopóki zadanie się nie zmieni.
 
-Nie porównuję tu VEED, Captions ani innych nazw, których cennika nie odczytywałem w tym miesiącu. Jak z nich korzystasz, zrób ten sam test dwudziestu sekund. Miejsce w czyjejś liście „best of 2026” nie jest testem.
+Cenniki Captions, VEED i Descript odczytałem 21 grudnia 2026 w dwóch osobnych tekstach: [Submagic czy Captions](/blog/submagic-czy-captions/) oraz [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Ten artykuł zostaje mapą trzech zadań. Jak z nich korzystasz, zrób ten sam test dwudziestu sekund. Miejsce w czyjejś liście „best of 2026” nie jest testem.
 
-<p class="sources">Źródła, grudzień 2026: strony Submagic o napisach, Magic Clips i cenniku (odczyt cen 6 grudnia 2026 na Klipowo), pomoc CapCut cytowana w naszych tekstach z tego miesiąca, strona Canva o auto caption. Bez gwiazdek i bez liczby użytkowników.</p>
+<p class="sources">Źródła, grudzień 2026: strony Submagic o napisach, Magic Clips i cenniku (odczyt cen 6 grudnia 2026 na Klipowo), pomoc CapCut cytowana w naszych tekstach z tego miesiąca, strona Canva o auto caption. Cenniki Captions, VEED i Descript są w osobnych tekstach z 21 grudnia 2026. Bez gwiazdek i bez liczby użytkowników.</p>
 
 ## FAQ
 
@@ -82,5 +82,5 @@ Do karty i prostego napisu często tak. Do napisu, który idzie za głosem słow
 Wystarczy, żeby przeczytać tekst. Nie zawsze wystarczy, żeby wyeksportować bez znaku wodnego. To widać na próbnym pliku, nie w tabeli.
 
 ### Dlaczego nie ma tu dziesięciu nazw?
-Bo nie odczytywałem dziesięciu cenników w tym miesiącu. Wpisanie nazwy bez źródła byłoby listą, nie porównaniem.
+Bo ten tekst rozdziela trzy zadania. Captions, VEED i Descript mają cennik odczytany 21 grudnia 2026 w osobnych porównaniach. Wpisanie nazwy bez źródła byłoby listą, nie porównaniem.
 ---

@@ -75,7 +75,7 @@ Jeśli chcesz zobaczyć efekt na swoim nagraniu, [wypróbuj Submagic na darmowym
 
 ## Czego unikać
 
-Nie polegaj wyłącznie na napisach TikToka, Instagrama albo YouTube, jeśli ten sam plik ma żyć na kilku platformach. O tym, kiedy automat TikToka milczy, piszę w [Automatyczne napisy na TikToku nie działają](/blog/automatyczne-napisy-tiktok-nie-dzialaja). Nie publikuj też pierwszego wyniku automatu bez korekty: jeden zły numer w cenie albo przekręcona nazwa firmy psuje zaufanie.
+Nie polegaj wyłącznie na napisach TikToka, Instagrama albo YouTube, jeśli ten sam plik ma żyć na kilku platformach. O tym, kiedy automat TikToka milczy, piszę w [Automatyczne napisy na TikToku nie działają](/blog/automatyczne-napisy-tiktok-nie-dzialaja). Gdy porównujesz, którą aplikację kupić pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Nie publikuj też pierwszego wyniku automatu bez korekty: jeden zły numer w cenie albo przekręcona nazwa firmy psuje zaufanie.
 
 ## Najpierw dobre otwarcie, potem napisy
 

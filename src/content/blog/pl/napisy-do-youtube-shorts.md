@@ -89,7 +89,7 @@ Interfejs Shorts ma przyciski po jednej stronie i opis kanału u dołu. YouTube 
 
 ## Napisy to nie wszystko
 
-Pierwsze sekundy Shorta decydują, czy ktoś zostanie. Jeśli brakuje Ci pomysłów na otwarcie, pobierz [50 hooków do krótkich filmów (PDF)](/50-hookow.pdf). A cały proces od nagrania do napisów opisałem na [stronie głównej Klipowo](/).
+Pierwsze sekundy Shorta decydują, czy ktoś zostanie. Jeśli brakuje Ci pomysłów na otwarcie, pobierz [50 hooków do krótkich filmów (PDF)](/50-hookow.pdf). A cały proces od nagrania do napisów opisałem na [stronie głównej Klipowo](/). Gdy ten sam pion ma iść też na Reels i TikToka, a porównujesz płatne aplikacje: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
 ## FAQ
 

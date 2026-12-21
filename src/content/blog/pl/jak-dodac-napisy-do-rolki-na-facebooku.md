@@ -55,7 +55,7 @@ Do wyboru masz CapCut, Edits od Instagrama albo inne aplikacje opisane w [darmow
 
 [Sprawdź Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-napisy-do-rolki-na-facebooku) na jednej, krótkiej rolce. To tylko test jakości transkrypcji.
 
-Porównanie z Rolkami na Instagramie znajdziesz w poradniku [napisy do rolek po polsku](/blog/napisy-do-rolek-po-polsku): sam mechanizm jest podobny, ale listy języków i dostępność funkcji bywają inne.
+Porównanie z Rolkami na Instagramie znajdziesz w poradniku [napisy do rolek po polsku](/blog/napisy-do-rolek-po-polsku): sam mechanizm jest podobny, ale listy języków i dostępność funkcji bywają inne. Gdy ten sam plik ma iść też na Reels i TikToka, a porównujesz płatne aplikacje: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
 ## Gdzie postawić tekst, żeby Facebook go nie zasłonił
 

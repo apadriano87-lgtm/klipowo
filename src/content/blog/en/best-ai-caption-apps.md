@@ -61,9 +61,9 @@ Whether the name and the number are right, or easy to fix. Whether the line sits
 
 If one of the three fails, the tool fails that job, even if it is first on someone else’s list. If all three hold, you stay until the job changes.
 
-I am not comparing VEED, Captions or other names whose pricing I did not read this month. If you use them, run the same twenty-second test. A place on someone’s “best of 2026” list is not a test.
+I read Captions, VEED and Descript pricing on 21 December 2026 in two separate pieces: [Submagic vs Captions](/en/blog/submagic-vs-captions/) and [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). This article stays the map of three jobs. If you use those tools, run the same twenty-second test. A place on someone’s “best of 2026” list is not a test.
 
-<p class="sources">Sources, December 2026: Submagic’s pages on captions, Magic Clips and pricing (prices read on Klipowo on 6 December 2026), CapCut help cited in our pieces from this month, Canva’s auto-caption page. No stars and no user counts.</p>
+<p class="sources">Sources, December 2026: Submagic’s pages on captions, Magic Clips and pricing (prices read on Klipowo on 6 December 2026), CapCut help cited in our pieces from this month, Canva’s auto-caption page. Captions, VEED and Descript prices sit in separate pieces dated 21 December 2026. No stars and no user counts.</p>
 
 ## FAQ
 
@@ -80,5 +80,5 @@ For a card and a simple line, often yes. For type that follows a voice word by w
 Enough to read the text. Not always enough to export without a watermark. You see that on a test file, not in a table.
 
 ### Why are there not ten names here?
-Because I did not read ten price lists this month. A name without a source would be a list, not a comparison.
+Because this piece separates three jobs. Captions, VEED and Descript prices were read on 21 December 2026 in separate comparisons. A name without a source would be a list, not a comparison.
 ---

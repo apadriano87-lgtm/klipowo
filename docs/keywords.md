@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
+Updated 21 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -70,6 +70,12 @@ Updated December 2026. Intent is the job behind the query, not a search-volume f
 | alternatywa dla Opus Clip | pl | comparison | /blog/submagic-czy-opus-clip/ |
 | Opus Clip vs Submagic | en | comparison | /en/blog/opus-clip-vs-submagic/ |
 | Opus Clip alternative | en | comparison | /en/blog/opus-clip-vs-submagic/ |
+| Submagic czy Captions | pl | comparison | /blog/submagic-czy-captions/ |
+| Submagic vs Captions | en | comparison | /en/blog/submagic-vs-captions/ |
+| najlepsza aplikacja do napisów Instagram TikTok | pl | comparison | /blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/ |
+| aplikacja do napisów Instagram | pl | comparison | /blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/ |
+| best AI captions app for Reels and Shorts | en | comparison | /en/blog/best-ai-captions-app-for-reels-and-shorts/ |
+| best captions app for Instagram Reels | en | comparison | /en/blog/best-ai-captions-app-for-reels-and-shorts/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |

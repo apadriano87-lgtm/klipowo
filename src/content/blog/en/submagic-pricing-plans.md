@@ -75,7 +75,7 @@ Per the help center, cancellation is done in account settings and takes effect a
 
 ## Compared with CapCut
 
-CapCut Pro costs USD 19.99 per month or USD 179.99 per year per its pricing page (indicative), but it's a full video editor rather than a caption specialist. They solve different problems. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/) for a comparison, including free options.
+CapCut Pro costs USD 19.99 per month or USD 179.99 per year per its pricing page (indicative), but it's a full video editor rather than a caption specialist. They solve different problems. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/) for a comparison, including free options. Head-to-head with Captions: [Submagic vs Captions](/en/blog/submagic-vs-captions/). Choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 ## Which plan fits
 

@@ -68,6 +68,8 @@ It's worth it when:
 
 It isn't when you make one video a month or plain captions are enough. You can see for yourself: [start Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-capcut-alternative-for-captions) and upload one clip. Free exports have a watermark, so it's a test, not production. Note the policy: Submagic's help center says it doesn't offer refunds, so only pay after testing.
 
+If Captions is the other name on your list: [Submagic vs Captions](/en/blog/submagic-vs-captions/). If you are choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
+
 ## Set up the input first
 
 The best caption generator can't save noisy audio. Record close to the mic, add music in editing at a low level, and read captions aloud before publishing. If you need an opening line, our free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) helps, and the [Klipowo homepage](/en/) walks through the whole process.

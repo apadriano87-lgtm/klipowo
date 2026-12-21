@@ -57,7 +57,7 @@ CapCut, Instagram's Edits app and other editors are compared in [CapCut alternat
 
 [Try Submagic on the free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-captions-to-facebook-reels) with one short Reel. It's a quality check, not a finished deliverable.
 
-The Instagram version of this problem is covered in [how to add captions to Instagram Reels](/en/blog/add-captions-to-instagram-reels). The mechanics are similar; language support and menus are not identical.
+The Instagram version of this problem is covered in [how to add captions to Instagram Reels](/en/blog/add-captions-to-instagram-reels). The mechanics are similar; language support and menus are not identical. If the same file also goes to Reels and TikTok, and you are comparing paid apps: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 ## Placement and translated subtitles
 

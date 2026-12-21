@@ -64,7 +64,7 @@ FAQ Magic Clips u Submagic mówi o 8 kredytach za długi film, dowolna długoś�
 
 Artykuł o kredytach z 15 listopada mówi w tabeli „8 per clip”, a pod spodem, że przebieg przerabia cały długi film. Pięć razy 8 to 40, w środku 45 kredytów Startera. Piętnaście razy 8 to 120 w Pro. Trzydzieści siedem razy 8 to 296, w środku 300 w Business. To pasuje do 8 kredytów za przebieg, nie za każdy short. Zostawiam ten odczyt, a saldo sprawdzam po jednym prawdziwym odcinku. Przy nim odcinek do 3 godzin to 3,80 USD miesięcznego Startera (19 USD / 5) albo 2,40 USD ceny rocznej (12 USD / 5). Plik 10-minutowy kosztuje ten sam przebieg. Opus Clip jest tani na krótkim źródle i drogi na długim. Submagic, przy tym odczycie, jest odwrotnie.
 
-Short, który już wycięłeś, to wgranie pod napisy: pomoc Submagic mówi o 3 kredytach, a same napisy są wolne od opłaty kredytowej. Darmowy Opus Clip ma napisane „no editing”. Same napisy: [najlepsze aplikacje do napisów AI](/blog/najlepsze-aplikacje-do-napisow-ai/). Pełny edytor: [Submagic czy CapCut](/blog/submagic-czy-capcut/).
+Short, który już wycięłeś, to wgranie pod napisy: pomoc Submagic mówi o 3 kredytach, a same napisy są wolne od opłaty kredytowej. Darmowy Opus Clip ma napisane „no editing”. Same napisy: [najlepsze aplikacje do napisów AI](/blog/najlepsze-aplikacje-do-napisow-ai/). Pełny edytor: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Drugie narzędzie od napisów: [Submagic czy Captions](/blog/submagic-czy-captions/).
 
 ## Polski i tłumaczenie
 
