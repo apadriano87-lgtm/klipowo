@@ -60,7 +60,7 @@ How to do it:
 3. Pick a style (color, font, word highlighting) and export in vertical 9:16.
 4. Upload that file as your Short.
 
-Options exist at several price points. For free choices, see [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/). A paid, caption-focused one is Submagic: its site lists 118 languages and animated word-by-word captions, with a free plan (watermarked exports) and paid plans from USD 19 per month (USD 12 billed yearly). Costs are broken down in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). To see the result on your own clip, [try Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-subtitles-to-youtube-shorts).
+Options exist at several price points. For free choices, see [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/). A paid, caption-focused one is Submagic: its site lists 118 languages and animated word-by-word captions, with a free plan (watermarked exports) and paid plans from USD 19 per month (USD 12 billed yearly). Costs are broken down in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). To see the result on your own clip, [try Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-subtitles-to-youtube-shorts). The link is an affiliate link. When you are comparing what to pay for on Shorts and Reels: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic alternatives](/en/blog/submagic-alternatives/).
 
 ## Which should you choose?
 

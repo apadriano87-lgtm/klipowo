@@ -60,7 +60,7 @@ Co możesz wybrać:
 
 Jeśli chcesz zobaczyć, jak wyglądają napisy po polsku na Twoim własnym nagraniu, [spróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-rolek-po-polsku). To tylko test, bo darmowe eksporty mają znak wodny.
 
-Gdy już wiesz, że napis ma być w kadrze, i porównujesz, za co zapłacić, osobny tekst zestawia aplikacje pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Tu zostaje instrukcja: jak dodać napis.
+Gdy już wiesz, że napis ma być w kadrze, i porównujesz, za co zapłacić, osobny tekst zestawia aplikacje pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Starcie z edytorem w przeglądarce: [VEED czy Submagic](/blog/veed-czy-submagic/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Tu zostaje instrukcja: jak dodać napis.
 
 ## Jak poprawić polskie napisy, żeby nie wstydziły
 

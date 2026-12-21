@@ -77,7 +77,7 @@ Options:
 
 If you want to see how it handles your voice, [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-tiktok-auto-captions-not-working) with one 30-second clip. Free exports carry a watermark, so treat it as a test, not a finished post.
 
-When the platform stays silent and you are comparing paid apps for TikTok and Reels, the buying table is in [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
+When the platform stays silent and you are comparing paid apps for TikTok and Reels, the buying table is in [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). If you already know Submagic and want a different invoice, the replacement map is [Submagic alternatives](/en/blog/submagic-alternatives/). The browser-editor head-to-head: [VEED vs Submagic](/en/blog/veed-vs-submagic/).
 
 ## A simple workflow for one video
 

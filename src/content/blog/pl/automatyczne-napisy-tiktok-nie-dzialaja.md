@@ -77,7 +77,7 @@ Co możesz zrobić:
 
 Jeśli chcesz sprawdzić to bez ryzyka, wgraj jeden, 30-sekundowy film na darmowym planie i oceń, ile poprawek trzeba zrobić: [wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-automatyczne-napisy-tiktok-nie-dzialaja). Darmowy eksport ma znak wodny, więc to test, a nie gotowa publikacja.
 
-Gdy automat platformy milczy i porównujesz płatne aplikacje pod TikToka i Reels, zestawienie jest tutaj: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
+Gdy automat platformy milczy i porównujesz płatne aplikacje pod TikToka i Reels, zestawienie jest tutaj: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Jeśli już znasz Submagic i szukasz innego rachunku, mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Starcie z edytorem w przeglądarce: [VEED czy Submagic](/blog/veed-czy-submagic/).
 
 ## Mały plan pracy na jedną rolkę
 
