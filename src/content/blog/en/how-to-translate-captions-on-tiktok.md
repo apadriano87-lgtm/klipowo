@@ -55,7 +55,9 @@ You can transcribe in one place and translate the SRT in another, or use a tool 
 
 The free plan, per Submagic's help center, needs no credit card and watermarks exports. Pricing and credits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans). Downsides, including the no-refund rule, are in the [Submagic review](/en/blog/submagic-review-2026).
 
-[Try a translated export on Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-translate-captions-on-tiktok) with one short clip, then compare the new captions against the original audio before you post.
+[Try a translated export on Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-translate-captions-on-tiktok) with one short clip, then compare the new captions against the original audio before you post. The link is an affiliate link.
+
+If translation is the reason you would pay, compare a browser editor with a shorts tool: [VEED vs Submagic](/en/blog/veed-vs-submagic/). Other replacements, when Submagic does not fit the job: [Submagic alternatives](/en/blog/submagic-alternatives/).
 
 If TikTok's own auto captions are missing in the source language, fix that first; the usual causes are in [TikTok auto captions not working](/en/blog/tiktok-auto-captions-not-working). The wider how-to for burned-in text is [how to burn captions into video](/en/blog/how-to-burn-captions-into-video).
 

@@ -47,7 +47,7 @@ Ceny z publicznych stron producentów, odczyt 21 grudnia 2026. VEED podaje euro 
 | VEED | Edytor w przeglądarce, napisy na planach płatnych | Creator 22 € / mies. albo 11 € przy roku | Free: 10 min napisów i znak wodny |
 | Descript | Montaż z transkryptu, dłuższe nagrania | Hobbyist 24 USD / mies. albo 16 USD przy roku | 25 języków transkrypcji, w tym polski; napisy dynamiczne są na każdym planie |
 
-Szczegóły Submagic, z kredytami i brakiem zwrotów: [Submagic cena](/blog/submagic-cena/). Starcie z CapCutem: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Starcie z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/).
+Szczegóły Submagic, z kredytami i brakiem zwrotów: [Submagic cena](/blog/submagic-cena/). Starcie z CapCutem: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Starcie z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Starcie z VEED: [VEED czy Submagic](/blog/veed-czy-submagic/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 
 ## Kiedy darmowe napisy platformy wystarczą
 

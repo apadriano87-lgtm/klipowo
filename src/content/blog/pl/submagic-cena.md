@@ -75,7 +75,7 @@ Anulowanie, według pomocy, odbywa się w ustawieniach konta i działa na koniec
 
 ## Porównanie z CapCut
 
-CapCut Pro według strony cennika kosztuje 19,99 USD miesięcznie lub 179,99 USD rocznie (ceny orientacyjne), ale to pełny edytor wideo, nie narzędzie wyspecjalizowane w napisach. Zależnie od potrzeb to inne produkty. Szersze porównanie: [Submagic czy CapCut](/blog/submagic-czy-capcut/) i [darmowe alternatywy do napisów](/blog/darmowa-alternatywa-capcut-napisy/). Gdy zestawiasz Submagic z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
+CapCut Pro według strony cennika kosztuje 19,99 USD miesięcznie lub 179,99 USD rocznie (ceny orientacyjne), ale to pełny edytor wideo, nie narzędzie wyspecjalizowane w napisach. Zależnie od potrzeb to inne produkty. Szersze porównanie: [Submagic czy CapCut](/blog/submagic-czy-capcut/) i [darmowe alternatywy do napisów](/blog/darmowa-alternatywa-capcut-napisy/). Gdy zestawiasz Submagic z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Z edytorem VEED: [VEED czy Submagic](/blog/veed-czy-submagic/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
 ## Który plan wybrać
 

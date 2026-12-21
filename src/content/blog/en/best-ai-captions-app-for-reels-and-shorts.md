@@ -47,7 +47,7 @@ Prices from the vendors’ public pages, read 21 December 2026. VEED lists euros
 | VEED | A browser editor, captions on paid plans | Creator €22 / month, or €11 billed yearly | Free: 10 min of captions and a watermark |
 | Descript | Transcript editing, longer recordings | Hobbyist $24 / month, or $16 billed yearly | Transcription in 25 languages, including Polish; dynamic captions on every plan |
 
-Submagic detail, with credits and the no-refund rule: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The CapCut match-up: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). The Captions match-up: [Submagic vs Captions](/en/blog/submagic-vs-captions/).
+Submagic detail, with credits and the no-refund rule: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The CapCut match-up: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). The Captions match-up: [Submagic vs Captions](/en/blog/submagic-vs-captions/). The VEED match-up: [VEED vs Submagic](/en/blog/veed-vs-submagic/). Replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/).
 
 ## When the platform’s free captions are enough
 

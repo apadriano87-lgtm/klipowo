@@ -59,7 +59,9 @@ Cudzy film zapisany z TikToka, z YouTube albo z czyjejś relacji nie jest źród
 5. Sprawdź, czy napis da się czytać na nowym tle. Jasny tekst na jasnym niebie znika. Wtedy skracasz ujęcie albo zostawiasz twarz.
 6. Obejrzyj całość bez dźwięku. Masz rozumieć zdanie także w sekundach, w których twarzy nie ma.
 
-Żeby zobaczyć automatyczne dokładanie ujęć na własnym nagraniu, [otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-b-roll-do-shorta). Traktuj wynik jako propozycję do skrócenia, nie jako gotowy film. Eksport bez znaku wodnego jest w planie płatnym.
+Żeby zobaczyć automatyczne dokładanie ujęć na własnym nagraniu, [otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-b-roll-do-shorta). Traktuj wynik jako propozycję do skrócenia, nie jako gotowy film. Eksport bez znaku wodnego jest w planie płatnym. Link jest partnerski.
+
+Jeśli b-roll ma iść z pełnego edytora w przeglądarce, a nie z narzędzia od napisów, porównanie jest tutaj: [VEED czy Submagic](/blog/veed-czy-submagic/). Gdy szukasz innego rachunku niż Submagic: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 
 ## Ile ujęć na pół minuty
 

@@ -76,6 +76,10 @@ Updated 21 December 2026. Intent is the job behind the query, not a search-volum
 | aplikacja do napisów Instagram | pl | comparison | /blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/ |
 | best AI captions app for Reels and Shorts | en | comparison | /en/blog/best-ai-captions-app-for-reels-and-shorts/ |
 | best captions app for Instagram Reels | en | comparison | /en/blog/best-ai-captions-app-for-reels-and-shorts/ |
+| alternatywa dla Submagic | pl | comparison | /blog/alternatywa-dla-submagic/ |
+| Submagic alternatives | en | comparison | /en/blog/submagic-alternatives/ |
+| VEED czy Submagic | pl | comparison | /blog/veed-czy-submagic/ |
+| VEED vs Submagic | en | comparison | /en/blog/veed-vs-submagic/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |

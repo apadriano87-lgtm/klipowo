@@ -59,7 +59,9 @@ A video saved from TikTok, YouTube or someone elseâ€™s story is not a source. â€
 5. Check that the caption is still readable on the new background. Light type on a bright sky disappears. Then you shorten the cutaway or you keep the face.
 6. Watch the whole thing on mute. You should understand the line in the seconds where the face is gone.
 
-To see automatic cutaways on your own recording, [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-b-roll-to-a-short). Treat the result as a draft to shorten, not as a finished film. Export without a watermark is on a paid plan.
+To see automatic cutaways on your own recording, [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-b-roll-to-a-short). Treat the result as a draft to shorten, not as a finished film. Export without a watermark is on a paid plan. The link is an affiliate link.
+
+If the cutaways should come from a full browser editor rather than a captions tool, the comparison is [VEED vs Submagic](/en/blog/veed-vs-submagic/). If you want a different invoice from Submagic: [Submagic alternatives](/en/blog/submagic-alternatives/).
 
 ## How many cutaways in half a minute
 

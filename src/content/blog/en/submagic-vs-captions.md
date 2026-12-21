@@ -75,7 +75,7 @@ Open Captions when you want an agent: a brief, several versions, a design next t
 
 Open Submagic when someone talks to a camera, the caption has to follow the voice, and you fix a name and export vertical. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-vs-captions) on a clip you would post. Clean export is paid. If the Captions export is the file you would post, stay with Captions.
 
-Other comparisons, when the question is different: [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/) for cutting a long video, [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/) for a cover. Choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
+Other comparisons, when the question is different: [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/) for cutting a long video, [VEED vs Submagic](/en/blog/veed-vs-submagic/) for a browser editor, [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/) for a cover. Replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/). Choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 ## A test before you pay
 

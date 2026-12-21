@@ -59,7 +59,9 @@ Narzędzia do napisów AI często mają opcję tłumaczenia w tym samym projekci
 
 Praktycznie: wgrywasz angielskie nagranie, dostajesz transkrypcję, tłumaczysz napisy na polski, poprawiasz najdłuższe linie i eksportujesz pionowy plik. Plan darmowy Submagic, według pomocy, daje kilka testowych filmów ze znakiem wodnym, bez karty. Szczegóły cen i kredytów: [Submagic cena](/blog/submagic-cena). Uczciwe minusy, w tym brak zwrotów: [Submagic opinie](/blog/submagic-opinie).
 
-[Wypróbuj tłumaczenie na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-przetlumaczyc-napisy-z-angielskiego-na-polski) na jednym, krótkim klipie. Porównaj polski tekst z angielskim dźwiękiem zanim cokolwiek opublikujesz.
+[Wypróbuj tłumaczenie na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-przetlumaczyc-napisy-z-angielskiego-na-polski) na jednym, krótkim klipie. Porównaj polski tekst z angielskim dźwiękiem zanim cokolwiek opublikujesz. Link jest partnerski.
+
+Jeśli tłumaczenie jest głównym powodem zakupu, porównaj edytor w przeglądarce z narzędziem od shorta: [VEED czy Submagic](/blog/veed-czy-submagic/). Inne zamienniki, gdy Submagic nie pasuje do zadania: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 
 ## Czego automat nie zrobi za Ciebie
 
