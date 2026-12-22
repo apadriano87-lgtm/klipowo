@@ -75,7 +75,7 @@ Captions otwieram, gdy chcesz agenta: brief, kilka wersji, projekt obok filmu, p
 
 Submagic otwieram, gdy ktoś mówi do kamery, napis ma iść za głosem, a Ty poprawiasz imię i eksportujesz pion. [Wypróbuj go](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-czy-captions) na klipie, który wrzucisz. Czysty eksport jest płatny. Jak eksport Captions jest tym plikiem, który wrzucisz, zostaję przy Captions.
 
-Inne porównania, gdy pytanie jest inne: [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/) przy cięciu długiego filmu, [VEED czy Submagic](/blog/veed-czy-submagic/) przy edytorze w przeglądarce, [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/) przy okładce. Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
+Inne porównania, gdy pytanie jest inne: [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/) przy cięciu długiego filmu, [VEED czy Submagic](/blog/veed-czy-submagic/) przy edytorze w przeglądarce, [Submagic czy Descript](/blog/submagic-czy-descript/) przy montażu z transkryptu, [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/) przy okładce. Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
 ## Test, zanim zapłacisz
 

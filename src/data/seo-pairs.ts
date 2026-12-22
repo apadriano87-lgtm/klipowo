@@ -33,6 +33,7 @@ const pairs = [
   ['najlepsza-aplikacja-do-napisow-instagram-tiktok', 'best-ai-captions-app-for-reels-and-shorts', '2026-12-21'],
   ['alternatywa-dla-submagic', 'submagic-alternatives', '2026-12-21'],
   ['veed-czy-submagic', 'veed-vs-submagic', '2026-12-21'],
+  ['submagic-czy-descript', 'submagic-vs-descript', '2026-12-22'],
 ] as const;
 
 export function pathsForSlug(slug: string) {
