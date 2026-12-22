@@ -56,7 +56,7 @@ Nie puszczałem wszystkich narzędzi na jednym pliku. Ten tekst czyta strony pro
 | Opus Clip | Cięcie długiego filmu na klipy | Gdy źródło już jest krótkim mówionym ujęciem |
 | Canva | Okładka, karta, prosty napis na projekcie | Gdy napis ma iść za głosem w rytmie shorta |
 
-Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
+Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
 
 ## Kiedy darmowe napisy platformy wystarczą
 
@@ -76,7 +76,7 @@ VEED 21 grudnia 2026 na pliku planów, rynek domyślny w euro: Free ze znakiem w
 
 Captions 21 grudnia 2026: Free do 200 kredytów na start, eksport po subskrypcji. Max 29,99 USD miesięcznie. Strona sprzedaje agenta od montażu. Szczegóły i limity długości: [Submagic czy Captions](/blog/submagic-czy-captions/).
 
-Descript 21 grudnia 2026: Hobbyist 24 USD miesięcznie albo 16 USD przy roku, 10 godzin mediów. Creator 35 / 24 USD. Transkrypcja w 25 językach, polski jest na liście. Dynamiczne napisy są na każdym planie, także darmowym, z limitem minut mediów. To narzędzie od dłuższego nagrania i montażu z tekstu.
+Descript 21 grudnia 2026: Hobbyist 24 USD miesięcznie albo 16 USD przy roku, 10 godzin mediów. Creator 35 / 24 USD. Transkrypcja w 25 językach, polski jest na liście. Dynamiczne napisy są na każdym planie, także darmowym, z limitem minut mediów. To narzędzie od dłuższego nagrania i montażu z tekstu. Pełne starcie, w tym kiedy Submagic jest alternatywą dla Descript przy krótkich napisach: [Submagic czy Descript](/blog/submagic-czy-descript/).
 
 Żaden z tych trzech rachunków nie jest „tańszym Submagic”. VEED liczy stanowisko i godziny napisów. Captions liczy kredyty od modelu. Descript liczy godziny mediów. Submagic na cenniku z 21 grudnia 2026 liczy kredyty i liczbę filmów z napisami, z limitem 2, 5 albo 30 minut zależnie od planu. Porównuj eksport na swoim pliku, nie samą kwotę z kafelka.
 

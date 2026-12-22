@@ -73,7 +73,7 @@ Open VEED when you work in the browser, assemble more than a caption, need trans
 
 Open Submagic when someone talks to a camera, the caption has to follow the voice, and you fix a name and export vertical. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-veed-vs-submagic) on a clip you would post. Clean export is paid. If the VEED export is the file you would post, stay with VEED.
 
-Other comparisons, when the question is different: [Submagic vs Captions](/en/blog/submagic-vs-captions/) for an editing agent, [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/) for cutting a long video. Choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
+Other comparisons, when the question is different: [Submagic vs Captions](/en/blog/submagic-vs-captions/) for an editing agent, [Submagic vs Descript](/en/blog/submagic-vs-descript/) for a transcript edit, [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/) for cutting a long video. Choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
 ## A test before you pay
 

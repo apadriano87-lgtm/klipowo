@@ -52,7 +52,7 @@ I have not run every tool on one file. This piece reads the vendors’ pages. Yo
 | Opus Clip | Cutting a long video into clips | When the source is already a short talking shot |
 | Canva | A cover, a card, a simple caption on a design | When the caption has to follow the voice at the pace of a short |
 
-Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
+Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 
 ## When the platform’s free captions are enough
 
@@ -70,7 +70,7 @@ VEED’s plans file on 21 December 2026, default market in euros: Free with a wa
 
 Captions on 21 December 2026: Free with up to 200 credits to start, export after a subscription. Max $29.99 a month. The homepage sells an editing agent. Caps and length limits: [Submagic vs Captions](/en/blog/submagic-vs-captions/).
 
-Descript on 21 December 2026: Hobbyist $24 a month or $16 billed yearly, 10 media hours. Creator $35 / $24. Transcription in 25 languages; Polish is on the list. Dynamic captions sit on every plan, including Free, with a media-minute cap. That is a tool for a longer recording and a text edit.
+Descript on 21 December 2026: Hobbyist $24 a month or $16 billed yearly, 10 media hours. Creator $35 / $24. Transcription in 25 languages; Polish is on the list. Dynamic captions sit on every plan, including Free, with a media-minute cap. That is a tool for a longer recording and a text edit. The full head-to-head, including when Submagic is a Descript alternative for short captions: [Submagic vs Descript](/en/blog/submagic-vs-descript/).
 
 None of those three invoices is “cheaper Submagic”. VEED meters a seat and subtitle hours. Captions meters credits by model. Descript meters media hours. Submagic meters credits and a count of captioned videos, with a 2, 5 or 30 minute cap. Compare the export on your file, not the figure on the tile.
 

@@ -47,7 +47,7 @@ Prices from the vendors’ public pages, read 21 December 2026. VEED lists euros
 | VEED | A browser editor, captions on paid plans | Creator €22 / month, or €11 billed yearly | Free: 10 min of captions and a watermark |
 | Descript | Transcript editing, longer recordings | Hobbyist $24 / month, or $16 billed yearly | Transcription in 25 languages, including Polish; dynamic captions on every plan |
 
-Submagic detail, with credits and the no-refund rule: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The CapCut match-up: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). The Captions match-up: [Submagic vs Captions](/en/blog/submagic-vs-captions/). The VEED match-up: [VEED vs Submagic](/en/blog/veed-vs-submagic/). Replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/).
+Submagic detail, with credits and the no-refund rule: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The CapCut match-up: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). The Captions match-up: [Submagic vs Captions](/en/blog/submagic-vs-captions/). The VEED match-up: [VEED vs Submagic](/en/blog/veed-vs-submagic/). The Descript match-up: [Submagic vs Descript](/en/blog/submagic-vs-descript/). Replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/).
 
 ## When the platform’s free captions are enough
 
@@ -65,7 +65,7 @@ Captions on 21 December 2026: Free, up to 200 credits, export after a subscripti
 
 VEED’s plans file on 21 December 2026, default market in euros: Free with a watermark and 10 minutes of captions. Creator €22 a month or €11 billed yearly, no watermark, unlimited auto subtitles. Pro €47 or €23.50 billed yearly, translation into 50+ languages. VEED’s FAQ states a fair-use cap of 50 hours of subtitles a month on paid plans. Your country’s price can differ.
 
-Descript on 21 December 2026: Hobbyist $24 a month or $16 billed yearly, 10 media hours. Creator $35 / $24. Transcription in 25 languages; Polish is on the list. Dynamic captions sit on every plan, including Free. That is a tool for a longer recording and a text edit, not for one sticker on a Reel.
+Descript on 21 December 2026: Hobbyist $24 a month or $16 billed yearly, 10 media hours. Creator $35 / $24. Transcription in 25 languages; Polish is on the list. Dynamic captions sit on every plan, including Free. That is a tool for a longer recording and a text edit, not for one sticker on a Reel. Longer comparison: [Submagic vs Descript](/en/blog/submagic-vs-descript/).
 
 CapCut stays when you assemble many shots. Free paths: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/). Phone steps: [how to add captions to a video on iPhone](/en/blog/how-to-add-captions-to-a-video-on-iphone/).
 

@@ -47,7 +47,7 @@ Ceny z publicznych stron producentów, odczyt 21 grudnia 2026. VEED podaje euro 
 | VEED | Edytor w przeglądarce, napisy na planach płatnych | Creator 22 € / mies. albo 11 € przy roku | Free: 10 min napisów i znak wodny |
 | Descript | Montaż z transkryptu, dłuższe nagrania | Hobbyist 24 USD / mies. albo 16 USD przy roku | 25 języków transkrypcji, w tym polski; napisy dynamiczne są na każdym planie |
 
-Szczegóły Submagic, z kredytami i brakiem zwrotów: [Submagic cena](/blog/submagic-cena/). Starcie z CapCutem: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Starcie z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Starcie z VEED: [VEED czy Submagic](/blog/veed-czy-submagic/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
+Szczegóły Submagic, z kredytami i brakiem zwrotów: [Submagic cena](/blog/submagic-cena/). Starcie z CapCutem: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Starcie z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Starcie z VEED: [VEED czy Submagic](/blog/veed-czy-submagic/). Starcie z Descript: [Submagic czy Descript](/blog/submagic-czy-descript/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 
 ## Kiedy darmowe napisy platformy wystarczą
 
@@ -65,7 +65,7 @@ Captions 21 grudnia 2026: Free do 200 kredytów, eksport po subskrypcji. Max 29,
 
 VEED, plik planów z 21 grudnia 2026, rynek domyślny w euro: Free ze znakiem wodnym i 10 minutami napisów. Creator 22 € miesięcznie albo 11 € przy roku, bez znaku wodnego, nielimitowane auto-napisy. Pro 47 € albo 23,50 € przy roku, tłumaczenie na 50+ języków. FAQ VEED mówi o limicie uczciwego użytku 50 godzin napisów miesięcznie na planach płatnych. Cena w Twoim kraju może być inna.
 
-Descript 21 grudnia 2026: Hobbyist 24 USD miesięcznie albo 16 USD przy roku, 10 godzin mediów. Creator 35 / 24 USD. Transkrypcja w 25 językach, polski jest na liście. Dynamiczne napisy są na każdym planie, także darmowym. To narzędzie od dłuższego nagrania i montażu z tekstu, nie od jednej naklejki na Rolce.
+Descript 21 grudnia 2026: Hobbyist 24 USD miesięcznie albo 16 USD przy roku, 10 godzin mediów. Creator 35 / 24 USD. Transkrypcja w 25 językach, polski jest na liście. Dynamiczne napisy są na każdym planie, także darmowym. To narzędzie od dłuższego nagrania i montażu z tekstu, nie od jednej naklejki na Rolce. Dłuższe porównanie: [Submagic czy Descript](/blog/submagic-czy-descript/).
 
 CapCut zostaje, gdy składasz wiele ujęć. Darmowe obejścia: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/). Telefon: [jak dodać napisy do filmu na telefonie](/blog/jak-dodac-napisy-do-filmu-na-telefonie/).
 
