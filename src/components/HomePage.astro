@@ -63,6 +63,18 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
     </div>
   </section>
 
+  <section class="section band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{labels.blog}</p>
+        <h2>{labels.latest}</h2>
+      </div>
+      <div class="post-list">
+        {latest.map((article, index) => <PostCard lang={lang} article={article} eager={index === 0} />)}
+      </div>
+    </div>
+  </section>
+
   <section class="section band" id={t.stepsId}>
     <div class="wrap">
       <div class="section-head">
@@ -177,18 +189,6 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
             </details>
           ))
         }
-      </div>
-    </div>
-  </section>
-
-  <section class="section band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">{labels.blog}</p>
-        <h2>{labels.latest}</h2>
-      </div>
-      <div class="post-list">
-        {latest.map((article, index) => <PostCard lang={lang} article={article} eager={index === 0} />)}
       </div>
     </div>
   </section>
