@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 25 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
+Updated 25 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -18,8 +18,12 @@ Updated 25 December 2026. Intent is the job behind the query, not a search-volum
 | add captions to Instagram Reels | en | tutorial | /en/blog/add-captions-to-instagram-reels/ |
 | napisy do YouTube Shorts | pl | tutorial | /blog/napisy-do-youtube-shorts/ |
 | add subtitles to YouTube Shorts | en | tutorial | /en/blog/add-subtitles-to-youtube-shorts/ |
+| Submagic | pl | commercial | /blog/submagic/ |
+| Submagic AI | pl | commercial | /blog/submagic/ |
+| Submagic | en | commercial | /en/blog/submagic/ |
 | Submagic cena | pl | commercial | /blog/submagic-cena/ |
 | Submagic pricing | en | commercial | /en/blog/submagic-pricing-plans/ |
+| is Submagic free | en | commercial | /en/blog/submagic-pricing-plans/ |
 | Submagic opinie | pl | commercial | /blog/submagic-opinie/ |
 | Submagic review 2026 | en | commercial | /en/blog/submagic-review-2026/ |
 | jak dodać napisy do filmu na telefonie | pl | tutorial | /blog/jak-dodac-napisy-do-filmu-na-telefonie/ |

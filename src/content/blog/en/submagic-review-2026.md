@@ -5,6 +5,7 @@ description: "Submagic review from Trustpilot, Product Hunt and Reddit: what wor
 lang: en
 keyword: submagic review 2026
 date: 2026-12-06
+updated: 2026-12-25
 category: guide
 motif: split
 cover: "A plain review"
@@ -12,7 +13,7 @@ coverAlt: "Cover: two panels, A and B, title “A plain review”. No brand logo
 disclosure: "#ad · affiliate links"
 ---
 
-Submagic is an AI tool for captions and quick edits of short videos. People searching for reviews usually want to know the downsides before paying, so this piece collects what users publicly write and what the company claims. Full disclosure: I'm an affiliate partner of Submagic, and **I haven't used it for months**. I rely on sources I cite with dates, and I separate facts from marketing.
+Submagic is an AI tool for captions and quick edits of short videos. People searching for reviews usually want to know the downsides before paying, so this piece collects what users publicly write and what the company claims. If you first want what the tool is and a price snapshot, start with the overview: [Submagic](/en/blog/submagic/). Full disclosure: I'm an affiliate partner of Submagic, and **I haven't used it for months**. I rely on sources I cite with dates, and I separate facts from marketing.
 
 ## What Submagic is, briefly
 
@@ -44,7 +45,7 @@ This is the part missing from promotional material:
 
 ## What it costs
 
-Per member, per the pricing page and the Submagic help center (6 Dec 2026): Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). A free plan exists with watermarked exports, though the help center pages disagree on whether the 15 credits are monthly or one-time.
+Per member, per the pricing page re-checked on 25 Dec 2026: Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The help center article on the free plan (updated 15 Nov 2026) describes 15 credits a month and a watermark on exports.
 
 ## Who Submagic suits
 

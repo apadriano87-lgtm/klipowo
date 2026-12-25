@@ -2,7 +2,12 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 const blog = defineCollection({
-  loader: glob({ base: './src/content/blog', pattern: '**/*.md' }),
+  loader: glob({
+    base: './src/content/blog',
+    pattern: '**/*.md',
+    // Path IDs so PL and EN can share a public slug such as "submagic".
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
   schema: z.object({
     title: z.string(),
     slug: z.string(),

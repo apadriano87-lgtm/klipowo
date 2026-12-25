@@ -28,7 +28,7 @@ Alternatywa dla Submagic ma sens dopiero wtedy, gdy wiesz, czego w Submagic brak
 
 Link do Submagic z tej strony jest partnerski. Zostając przy CapCut, VEED, Captions, Descript, Opus Clip albo przy napisach platformy, nic mi nie płacisz. Jeśli któreś z nich daje plik, który wrzucisz, zostajesz przy nim.
 
-Ceny, limity i brak zwrotów Submagic są w tekście [Submagic cena](/blog/submagic-cena/). Bilans plusów i minusów: [Submagic opinie](/blog/submagic-opinie/). Tu nie powtarzam tabeli, żeby nie starzała się w dwóch miejscach. Aktualne kwoty są na żywej stronie cennika Submagic.
+Czym jest narzędzie: [Submagic](/blog/submagic/). Ceny, limity i brak zwrotów: [Submagic cena](/blog/submagic-cena/). Bilans plusów i minusów: [Submagic opinie](/blog/submagic-opinie/). Tu nie powtarzam tabeli, żeby nie starzała się w dwóch miejscach. Aktualne kwoty są na żywej stronie cennika Submagic.
 
 ## Najpierw zadanie, potem nazwa
 
