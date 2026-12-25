@@ -28,7 +28,7 @@ A Submagic alternative only makes sense once you know what Submagic is missing. 
 
 The Submagic link on this page is an affiliate link. Staying with CapCut, VEED, Captions, Descript, Opus Clip or the platform’s own captions pays me nothing. If one of those gives you a file you would post, stay with it.
 
-Submagic’s prices, caps and no-refund rule sit in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The balance of pluses and minuses is in the [Submagic review](/en/blog/submagic-review-2026/). I am not repeating the table here, so it ages in one place. Current rates are on Submagic’s live pricing page.
+What the tool is: [Submagic](/en/blog/submagic/). Prices, caps and the no-refund rule sit in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The balance of pluses and minuses is in the [Submagic review](/en/blog/submagic-review-2026/). I am not repeating the table here, so it ages in one place. Current rates are on Submagic’s live pricing page.
 
 ## The job first, then the name
 

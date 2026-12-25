@@ -5,6 +5,7 @@ description: "Ile kosztuje Submagic? Starter, Pro i Business: ceny miesięczne i
 lang: pl
 keyword: submagic cena
 date: 2026-12-06
+updated: 2026-12-25
 category: guide
 motif: bars
 cover: "Cena planów"
@@ -12,7 +13,7 @@ coverAlt: "Okładka: trzy słupki planów bez cen i tytuł „Cena planów”."
 disclosure: "#reklama · linki partnerskie"
 ---
 
-Cennik Submagic wygląda prosto, dopóki nie zobaczysz, że strona domyślnie pokazuje ceny roczne, a przy planach są kredyty, limity długości filmu i różne poziomy eksportu. Ten tekst porządkuje to w jednym miejscu. Wszystkie liczby pochodzą ze strony submagic.co/pricing, pliku submagic.co/llms.txt i centrum pomocy (strony pomocy z aktualizacją z 15.11.2026), odczytanych **6.12.2026**. Ceny mogą się zmienić, więc przed zakupem sprawdź stronę cennika.
+Cennik Submagic wygląda prosto, dopóki nie zobaczysz, że strona domyślnie pokazuje ceny roczne, a przy planach są kredyty, limity długości filmu i różne poziomy eksportu. Ten tekst porządkuje to w jednym miejscu. Jeśli najpierw chcesz wiedzieć, czym jest narzędzie: [Submagic](/blog/submagic/). Wszystkie liczby pochodzą ze strony submagic.co/pricing, pliku submagic.co/llms.txt i centrum pomocy (strony pomocy z aktualizacją z 15.11.2026). Pierwszy odczyt: **6.12.2026**. Kwoty planów Starter, Pro i Business sprawdziłem ponownie **25.12.2026** i były takie same. Ceny mogą się zmienić, więc przed zakupem sprawdź stronę cennika.
 
 ## Plany i ceny (w dolarach, za członka zespołu)
 
@@ -61,7 +62,7 @@ To są wartości orientacyjne i zakładają pełne wykorzystanie limitu. Jeśli 
 
 ## Plan darmowy
 
-Według centrum pomocy Submagic jest plan darmowy bez karty, 15 kredytów, czyli 5 filmów z napisami, ze znakiem wodnym Submagic. Dwie strony pomocy opisują to nieco inaczej: jedna mówi o 15 kredytach miesięcznie, druga o 15 kredytach jednorazowo. Sprawdź to przy rejestracji. Do przetestowania polskich napisów na jednym filmie wystarczy.
+Według centrum pomocy (artykuł o planie darmowym, aktualizacja 15.11.2026, sprawdzony 25.12.2026) Submagic ma plan darmowy bez karty: 15 kredytów miesięcznie, czyli około 5 filmów z napisami, ze znakiem wodnym Submagic na eksporcie. Niewykorzystane kredyty nie przechodzą na kolejny miesiąc. Do przetestowania polskich napisów na jednym filmie wystarczy.
 
 ## Brak zwrotów: co to oznacza w praktyce
 
@@ -95,7 +96,7 @@ Pierwsze sekundy decydują o wynikach, niezależnie od narzędzia. Darmowe [50 h
 Przy rozliczeniu miesięcznym 19, 39 i 69 USD (Starter, Pro, Business). Przy rocznym 12, 23 i 41 USD miesięcznie, płatne z góry 144, 276 i 492 USD.
 
 ### Czy Submagic ma darmowy plan?
-Tak, według pomocy: bez karty, 15 kredytów, znak wodny na eksportach.
+Tak, według pomocy (15.11.2026): bez karty, 15 kredytów miesięcznie, znak wodny na eksportach.
 
 ### Czy cena jest za osobę?
 Tak, ceny na stronie to ceny za członka zespołu.
@@ -106,4 +107,4 @@ Według centrum pomocy Submagic zwroty nie są oferowane. Anulowanie działa na 
 ### Czy są kody rabatowe?
 Nie podaję żadnych: nie znalazłem oficjalnego kodu, a nie chcę odsyłać do stron z nieweryfikowanymi kuponami.
 
-*Źródła (sprawdzone 6.12.2026): submagic.co/pricing, submagic.co/llms.txt, care.submagic.co (artykuły o cenach, kredytach, wersji darmowej i zwrotach), capcut.com/pl-pl/pricing.*
+*Źródła (pierwszy odczyt 6.12.2026; kwoty planów i artykuł o planie darmowym sprawdzone ponownie 25.12.2026): submagic.co/pricing, submagic.co/llms.txt, care.submagic.co (artykuły o cenach, kredytach, wersji darmowej i zwrotach), capcut.com/pl-pl/pricing.*

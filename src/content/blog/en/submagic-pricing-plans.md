@@ -5,6 +5,7 @@ description: "Submagic pricing: Starter, Pro and Business monthly vs yearly pric
 lang: en
 keyword: submagic pricing plans
 date: 2026-12-06
+updated: 2026-12-25
 category: guide
 motif: bars
 cover: "Plan prices"
@@ -12,7 +13,7 @@ coverAlt: "Cover: three plan bars without prices and the title “Plan prices”
 disclosure: "#ad · affiliate links"
 ---
 
-Submagic's pricing looks simple until you notice the page shows yearly prices by default, with credits, video length limits and export tiers on top. This page puts it in one place. Every figure comes from submagic.co/pricing, submagic.co/llms.txt and the Submagic help center (articles updated 15 Nov 2026), all read on **6 Dec 2026**. Prices can change, so check the pricing page before buying.
+Submagic's pricing looks simple until you notice the page shows yearly prices by default, with credits, video length limits and export tiers on top. This page puts it in one place. If you first want what the tool is: [Submagic](/en/blog/submagic/). Every figure comes from submagic.co/pricing, submagic.co/llms.txt and the Submagic help center (articles updated 15 Nov 2026). First read: **6 Dec 2026**. Starter, Pro and Business prices were checked again on **25 Dec 2026** and were unchanged. Prices can change, so check the pricing page before buying.
 
 ## Plans and prices (USD, per member)
 
@@ -59,9 +60,9 @@ My calculation from those numbers, assuming you use your full limit with caption
 
 These are rough and assume you use the whole allowance. If you post 8 videos a month on Starter, the real cost per video is higher.
 
-## The free plan
+## Is Submagic free?
 
-Per the help center there's a free plan with no credit card, 15 credits (about 5 captioned videos) and a Submagic watermark on exports. Two help articles describe it differently: one says 15 credits a month, another says a one-time grant of 15. Check at sign-up. It's enough to test captions on one clip.
+There is a free plan. Per the help center article on the free plan (updated 15 Nov 2026, checked 25 Dec 2026) it needs no credit card, includes 15 credits a month (about 5 captioned uploads) and puts a Submagic watermark on exports. Unused credits do not roll over. The pricing page on 25 Dec 2026 also says no credit card is required to start. It is enough to test captions on one clip. It is not a substitute for a paid export if you need a file without a watermark.
 
 ## The no-refund rule
 
@@ -94,8 +95,11 @@ The first seconds decide results with any tool. Our free [50 hooks for short vid
 ### How much does Submagic cost per month?
 Monthly billing: $19, $39 and $69 (Starter, Pro, Business). Yearly billing: $12, $23 and $41 per month, charged upfront as $144, $276 and $492.
 
+### Is Submagic free?
+There is a free plan: no card, 15 credits a month per the help center (15 Nov 2026), watermark on exports. Paid plans remove the watermark.
+
 ### Is there a free plan?
-Yes, per the help center: no card, 15 credits, watermark on exports.
+Yes, per the help center: no card, 15 credits a month, watermark on exports.
 
 ### Is the price per person?
 Yes, the prices on the page are per team member.
@@ -106,4 +110,4 @@ Per the help center, refunds aren't offered. Cancellation takes effect at the en
 ### Are there discount codes?
 I don't list any: I found no official code and don't want to point to unverified coupon sites.
 
-*Sources (checked 6 Dec 2026): submagic.co/pricing, submagic.co/llms.txt, care.submagic.co (pricing, credits, free plan and refund articles), capcut.com pricing page.*
+*Sources (first read 6 Dec 2026; plan prices and free-plan article re-checked 25 Dec 2026): submagic.co/pricing, submagic.co/llms.txt, care.submagic.co (pricing, credits, free plan and refund articles), capcut.com pricing page.*
