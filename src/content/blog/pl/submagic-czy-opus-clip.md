@@ -80,7 +80,7 @@ Za Opus Clip płacę, gdy klip ma wyjść poza około 90 sekund. FAQ Magic Clips
 
 Nie puściłem obu na jednym pliku. [Opinie o Submagic](/blog/submagic-opinie/) zaznaczają, że część osób wymienia Opus Clip, gdy mówi o klipowaniu. To ich komentarz.
 
-Submagic otwieram, gdy produktem jest napis. [Wypróbuj go](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-czy-opus-clip) na klipie, który wrzucisz. Czysty eksport jest płatny, a centrum pomocy mówi, że zwrotów nie ma, więc najpierw jest darmowy przebieg. Otwieram go też, gdy z jednego długiego odcinka ma powstać wiele shortów i płaskie 8 kredytów bije rachunek za minutę, albo gdy napis ma wyjść z angielskiego. Jak eksporty są podobne, zostaję przy narzędziu, które znam.
+Submagic otwieram, gdy produktem jest napis. [Wypróbuj go](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-czy-opus-clip) na klipie, który wrzucisz. Czysty eksport jest płatny, a centrum pomocy mówi, że zwrotów nie ma, więc najpierw jest darmowy przebieg. Otwieram go też, gdy z jednego długiego odcinka ma powstać wiele shortów i płaskie 8 kredytów bije rachunek za minutę, albo gdy napis ma wyjść z angielskiego. Jak eksporty są podobne, zostaję przy narzędziu, które znam. Inne cięcie długiego źródła, z napisami na klipach: [Submagic czy Vizard](/blog/submagic-czy-vizard/).
 
 ## Test, zanim zapłacisz
 

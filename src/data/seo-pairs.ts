@@ -1,8 +1,8 @@
 /** Matching PL/EN articles. Slugs stay as written in each draft. */
 const pairs = [
-  ['automatyczne-napisy-tiktok-nie-dzialaja', 'tiktok-auto-captions-not-working', '2026-12-21'],
+  ['automatyczne-napisy-tiktok-nie-dzialaja', 'tiktok-auto-captions-not-working', '2026-12-25'],
   ['darmowa-alternatywa-capcut-napisy', 'capcut-alternative-for-captions', '2026-12-21'],
-  ['napisy-do-rolek-po-polsku', 'add-captions-to-instagram-reels', '2026-12-21'],
+  ['napisy-do-rolek-po-polsku', 'add-captions-to-instagram-reels', '2026-12-25'],
   ['napisy-do-youtube-shorts', 'add-subtitles-to-youtube-shorts', '2026-12-21'],
   ['submagic-cena', 'submagic-pricing-plans', '2026-12-21'],
   ['submagic-opinie', 'submagic-review-2026', '2026-12-21'],
@@ -34,6 +34,7 @@ const pairs = [
   ['alternatywa-dla-submagic', 'submagic-alternatives', '2026-12-21'],
   ['veed-czy-submagic', 'veed-vs-submagic', '2026-12-21'],
   ['submagic-czy-descript', 'submagic-vs-descript', '2026-12-22'],
+  ['submagic-czy-vizard', 'submagic-vs-vizard', '2026-12-25'],
 ] as const;
 
 export function pathsForSlug(slug: string) {

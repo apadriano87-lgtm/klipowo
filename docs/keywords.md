@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 22 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
+Updated 25 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -84,6 +84,10 @@ Updated 22 December 2026. Intent is the job behind the query, not a search-volum
 | alternatywa dla Descript krótkie napisy | pl | comparison | /blog/submagic-czy-descript/ |
 | Submagic vs Descript | en | comparison | /en/blog/submagic-vs-descript/ |
 | Descript alternative for short captions | en | comparison | /en/blog/submagic-vs-descript/ |
+| Submagic czy Vizard | pl | comparison | /blog/submagic-czy-vizard/ |
+| alternatywa dla Vizard | pl | comparison | /blog/submagic-czy-vizard/ |
+| Submagic vs Vizard | en | comparison | /en/blog/submagic-vs-vizard/ |
+| Vizard alternative for captioned shorts | en | comparison | /en/blog/submagic-vs-vizard/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |

@@ -54,9 +54,10 @@ Nie puszczałem wszystkich narzędzi na jednym pliku. Ten tekst czyta strony pro
 | Captions | Agent od montażu; napisy nadal są w pomocy | Gdy chcesz z góry wiedzieć, ile filmów z napisami mieści plan |
 | Descript | Montaż z transkryptu, dłuższe nagrania | Gdy robisz jedną Rolkę z telefonu i nie potrzebujesz dokumentu z tekstem |
 | Opus Clip | Cięcie długiego filmu na klipy | Gdy źródło już jest krótkim mówionym ujęciem |
+| Vizard | Cięcie długiego nagrania i napisy na klipach | Gdy źródło już jest krótkim mówionym ujęciem i liczysz filmy, nie minuty |
 | Canva | Okładka, karta, prosty napis na projekcie | Gdy napis ma iść za głosem w rytmie shorta |
 
-Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
+Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Submagic czy Vizard](/blog/submagic-czy-vizard/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
 
 ## Kiedy darmowe napisy platformy wystarczą
 
@@ -82,7 +83,7 @@ Descript 21 grudnia 2026: Hobbyist 24 USD miesięcznie albo 16 USD przy roku, 10
 
 ## Opus Clip, gdy problemem jest długość źródła
 
-Jeśli wrzucasz godzinny podcast i chcesz z niego shorty, zamiennikiem nie jest inny edytor napisów. Jest narzędzie od cięcia. Submagic ma Magic Clips. Opus Clip jest zbudowany wokół tego cięcia. Różnica zadań: [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/). Jak tniesz ręcznie: [jak pociąć podcast na shorty](/blog/jak-pociac-podcast-na-shorty/).
+Jeśli wrzucasz godzinny podcast i chcesz z niego shorty, zamiennikiem nie jest inny edytor napisów. Jest narzędzie od cięcia. Submagic ma Magic Clips. Opus Clip jest zbudowany wokół tego cięcia. Różnica zadań: [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/). Drugie narzędzie od cięcia, z napisami na klipach: [Submagic czy Vizard](/blog/submagic-czy-vizard/). Jak tniesz ręcznie: [jak pociąć podcast na shorty](/blog/jak-pociac-podcast-na-shorty/).
 
 Gdy źródło już ma 30 sekund mówienia, klipowanie nic nie wnosi. Wtedy wracasz do napisu.
 
