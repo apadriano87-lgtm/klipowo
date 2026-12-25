@@ -14,11 +14,11 @@
   --muted: color-mix(in srgb, #201515 68%, #f6f6f8);
   --line: #ffe3d1;
   --orange: #ff4f01;
+  --orange-mid: #ff7a1a;
   --link: #201515;
   --max: 1120px;
   --font: "Open Sans", "Segoe UI", sans-serif;
   --mono: ui-monospace, "Segoe UI Mono", Consolas, monospace;
-  --grad: linear-gradient(120deg, #ff5a00 0%, #ff7a1a 50%, #ff9a3c 100%);
   color-scheme: light;
 }
 
@@ -50,7 +50,7 @@ body::before {
   position: fixed;
   inset: 0 0 auto 0;
   height: 4px;
-  background: var(--grad);
+  background: var(--orange);
   z-index: 80;
   pointer-events: none;
 }
@@ -104,7 +104,7 @@ h2 {
 }
 
 ::selection {
-  background: #ffb999;
+  background: var(--peach);
   color: var(--ink);
 }
 
@@ -113,7 +113,7 @@ h2 {
   left: 1rem;
   top: -4rem;
   z-index: 90;
-  background: var(--grad);
+  background: var(--orange);
   color: var(--ink);
   font-weight: 700;
   text-decoration: none;
@@ -199,7 +199,7 @@ h2 {
 }
 
 .desk-nav a[aria-current="page"] {
-  background: #fff1ea;
+  background: transparent;
 }
 
 .bar-end {
@@ -229,7 +229,7 @@ h2 {
 }
 
 .langs a[aria-current="true"] {
-  background: var(--grad);
+  background: var(--peach);
   color: var(--ink);
 }
 
@@ -315,7 +315,7 @@ h2 {
 }
 
 .panel a.nav-link[aria-current="page"] {
-  background: #fff1ea;
+  background: var(--peach);
 }
 
 .cta-block {
@@ -332,14 +332,14 @@ h2 {
   min-height: 48px;
   padding: 0 1.15rem;
   border-radius: 999px;
-  background: var(--grad);
+  background: var(--orange);
   color: var(--ink);
   font-weight: 800;
   letter-spacing: -0.02em;
   text-decoration: none;
   border: 0;
   cursor: pointer;
-  box-shadow: 0 10px 24px color-mix(in srgb, #ff4f01 28%, transparent);
+  box-shadow: 0 10px 24px color-mix(in srgb, #ff4f01 22%, transparent);
 }
 
 .btn:visited {
@@ -347,7 +347,7 @@ h2 {
 }
 
 .btn:hover {
-  filter: brightness(1.05);
+  background: var(--orange-mid);
 }
 
 .btn-sm {
@@ -365,7 +365,7 @@ h2 {
 }
 
 .btn.ghost:hover {
-  background: #fff7f2;
+  background: var(--peach);
   filter: none;
 }
 
@@ -419,23 +419,47 @@ h2 {
   width: 0.45rem;
   height: 0.45rem;
   border-radius: 99px;
-  background: var(--grad);
+  background: var(--orange);
 }
 
 h1 {
+  isolation: isolate;
   font-size: clamp(2.15rem, 8vw, 4.4rem);
-  line-height: 1.02;
+  line-height: 1.12;
   letter-spacing: -0.045em;
   font-weight: 800;
 }
 
 h1 em {
+  position: relative;
   font-style: normal;
-  background: var(--grad);
   color: var(--ink);
-  padding: 0 0.16em 0.04em;
-  border-radius: 0.14em;
+  padding: 0 0.12em;
   white-space: nowrap;
+}
+
+h1 em::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: 0.14em;
+  bottom: -0.02em;
+  background: var(--peach);
+  border-radius: 0.14em;
+}
+
+h1 em::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0.1em;
+  right: 0.1em;
+  bottom: 0;
+  height: 0.07em;
+  background: var(--orange);
+  border-radius: 99px;
 }
 
 .lead {
@@ -475,7 +499,7 @@ h1 em {
   height: 0.45rem;
   margin-top: 0.45rem;
   border-radius: 99px;
-  background: var(--grad);
+  background: var(--orange);
   flex: none;
 }
 
@@ -502,7 +526,7 @@ h2 {
 }
 
 .band-peach {
-  background: linear-gradient(180deg, #fff 0%, #fff6f1 100%);
+  background: linear-gradient(180deg, #fff 0%, var(--peach) 100%);
 }
 
 .cards,
@@ -558,7 +582,7 @@ h2 {
   width: 2.4rem;
   height: 2.4rem;
   border-radius: 999px;
-  background: var(--grad);
+  background: var(--peach);
   color: var(--ink);
   font-weight: 800;
   margin-bottom: 0.7rem;
@@ -612,8 +636,7 @@ h2 {
   display: grid;
   gap: 0.75rem;
   justify-items: start;
-  background:
-    linear-gradient(135deg, color-mix(in srgb, #ff4f01 10%, white), #fff 70%);
+  background: linear-gradient(135deg, var(--peach), #fff 70%);
 }
 
 .code {
@@ -780,7 +803,7 @@ h2 {
 .callout {
   margin-top: 1.1rem;
   padding: 0.95rem 1rem;
-  background: #fff6f1;
+  background: var(--peach);
 }
 
 .tag {
@@ -789,7 +812,7 @@ h2 {
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  background: var(--grad);
+  background: var(--peach);
   color: var(--ink);
   border-radius: 999px;
   padding: 0.15rem 0.5rem;
@@ -1020,6 +1043,13 @@ caption {
     gap: 0.2rem;
   }
 
+  .desk-nav {
+    background: var(--peach);
+    border-radius: 999px;
+    padding: 0.18rem;
+    gap: 0.1rem;
+  }
+
   .nav-details {
     display: none;
   }
@@ -1139,7 +1169,7 @@ caption {
 }
 
 .filters button[aria-pressed='true'] {
-  background: var(--grad);
+  background: var(--peach);
   border-color: transparent;
 }
 
