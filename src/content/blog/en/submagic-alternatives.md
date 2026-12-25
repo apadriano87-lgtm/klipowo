@@ -50,9 +50,10 @@ I have not run every tool on one file. This piece reads the vendors’ pages. Yo
 | Captions | An editing agent; captions are still in the help | When you want to know, up front, how many captioned films the plan holds |
 | Descript | Transcript editing, longer recordings | When you make one Reel from a phone and do not need a text document |
 | Opus Clip | Cutting a long video into clips | When the source is already a short talking shot |
+| Vizard | Cutting a long recording, with captions on the clips | When the source is already a short talking shot and you count films, not minutes |
 | Canva | A cover, a card, a simple caption on a design | When the caption has to follow the voice at the pace of a short |
 
-Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
+Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Submagic vs Vizard](/en/blog/submagic-vs-vizard/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 
 ## When the platform’s free captions are enough
 
@@ -76,7 +77,7 @@ None of those three invoices is “cheaper Submagic”. VEED meters a seat and s
 
 ## Opus Clip, when the problem is the length of the source
 
-If you upload an hour-long podcast and want shorts from it, the replacement is a clipping tool. Submagic has Magic Clips. Opus Clip is built around that cut. The job split: [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/). If you cut by hand: [how to turn a podcast into shorts](/en/blog/how-to-turn-a-podcast-into-shorts/). When the source is already 30 seconds of speech, clipping adds nothing.
+If you upload an hour-long podcast and want shorts from it, the replacement is a clipping tool. Submagic has Magic Clips. Opus Clip is built around that cut. The job split: [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/). A second clipping tool, with captions on the clips: [Submagic vs Vizard](/en/blog/submagic-vs-vizard/). If you cut by hand: [how to turn a podcast into shorts](/en/blog/how-to-turn-a-podcast-into-shorts/). When the source is already 30 seconds of speech, clipping adds nothing.
 
 ## When you stay with Submagic
 

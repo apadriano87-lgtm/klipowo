@@ -80,7 +80,7 @@ Pay Opus Clip when the clip must pass about 90 seconds. Magic Clips’ FAQ stops
 
 I have not run both on one file. The [Submagic review 2026](/en/blog/submagic-review-2026/) notes that some users name Opus Clip when they talk about clipping. That is their comment, not my test.
 
-Open Submagic when the caption is the product. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-opus-clip-vs-submagic) on a clip you would post. Clean export is paid, and the help center says there are no refunds, so the free run comes first. Also open it when one long episode becomes many shorts and the flat 8 credits beat a per-minute bill, or the caption must leave English. If the exports match, stay with the tool you know.
+Open Submagic when the caption is the product. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-opus-clip-vs-submagic) on a clip you would post. Clean export is paid, and the help center says there are no refunds, so the free run comes first. Also open it when one long episode becomes many shorts and the flat 8 credits beat a per-minute bill, or the caption must leave English. If the exports match, stay with the tool you know. Another long-source cut, with captions on the clips: [Submagic vs Vizard](/en/blog/submagic-vs-vizard/).
 
 ## A test before you pay
 

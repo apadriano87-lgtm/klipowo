@@ -1,7 +1,7 @@
 ---
-title: "Automatyczne napisy na TikToku nie działają? Przyczyny i co zrobić"
+title: "Automatyczne napisy TikTok nie działają? 7 przyczyn i plan B"
 slug: automatyczne-napisy-tiktok-nie-dzialaja
-description: "Brak automatycznych napisów na TikToku? Sprawdź język filmu, jakość dźwięku i ustawienia widza. Plus plan B: napisy wtopione w obraz."
+description: "Automatyczne napisy na TikToku nie działają? Sprawdź język filmu, dźwięk i ustawienia widza. Gdy nadal milczą, wtop napis w kadr."
 lang: pl
 keyword: automatyczne napisy tiktok nie działają
 date: 2026-12-06
