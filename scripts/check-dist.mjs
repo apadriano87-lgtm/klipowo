@@ -226,6 +226,8 @@ for (const needle of [
   `${SITE_URL}/en/legal/`,
   `${SITE_URL}/blog/submagic/`,
   `${SITE_URL}/en/blog/submagic/`,
+  `${SITE_URL}/blog/youtube-shorts-canva/`,
+  `${SITE_URL}/en/blog/youtube-shorts-canva/`,
   `${SITE_URL}/blog/submagic-cena/`,
   `${SITE_URL}/en/blog/submagic-pricing-plans/`,
   `${SITE_URL}/blog/napisy-do-rolek-po-polsku/`,

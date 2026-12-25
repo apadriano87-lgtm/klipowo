@@ -58,6 +58,12 @@ Updated 25 December 2026. Intent is the job behind the query, not a search-volum
 | best AI caption apps | en | comparison | /en/blog/best-ai-caption-apps/ |
 | Canva czy Submagic do napisów | pl | comparison | /blog/canva-czy-submagic-do-napisow/ |
 | Canva vs Submagic for captions | en | comparison | /en/blog/canva-vs-submagic-for-captions/ |
+| YouTube Shorts Canva | pl | news | /blog/youtube-shorts-canva/ |
+| Edit in Canva Shorts | pl | news | /blog/youtube-shorts-canva/ |
+| Canva YouTube Shorts | pl | news | /blog/youtube-shorts-canva/ |
+| YouTube Shorts Canva | en | news | /en/blog/youtube-shorts-canva/ |
+| Edit in Canva YouTube Shorts | en | news | /en/blog/youtube-shorts-canva/ |
+| Canva YouTube Shorts | en | news | /en/blog/youtube-shorts-canva/ |
 | checklista przed publikacją TikToka | pl | checklist | /blog/checklista-przed-publikacja-tiktoka/ |
 | checklist before posting a TikTok | en | checklist | /en/blog/checklist-before-posting-a-tiktok/ |
 | bezpieczna strefa napisów TikTok | pl | guide | /blog/bezpieczna-strefa-napisow/ |
