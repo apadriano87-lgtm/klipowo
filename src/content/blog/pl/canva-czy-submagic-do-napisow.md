@@ -24,6 +24,8 @@ To jest uczciwy opis narzędzia do projektu. Dostajesz napis na filmie, który i
 
 Nie znam na pamięć, które paczki stylu są w którym planie Canvy w tym tygodniu. Jak z tego korzystasz, sprawdź przycisk eksportu na własnym pliku, zanim ułożysz na tym proces.
 
+15 grudnia 2026 Canva ogłosiła integrację z YouTube Shorts: szablony pod Shorts, przycisk „Edit in Canva” i publikację z Canvy. Co z tego wynika dla shortów z napisami, jest w tekście [YouTube Shorts i Canva](/blog/youtube-shorts-canva/).
+
 ## Co Submagic opisuje publicznie
 
 Submagic na stronach z grudnia 2026 opisuje napisy w 118 językach, style słowo po słowie, poprawkę słowa kliknięciem i eksport pionowy. Dłuższy materiał idzie przez Magic Clips. Ceny odczytane 6 grudnia 2026 są w tekście [Submagic cena](/blog/submagic-cena/). Nie są to „lepsze napisy”, tylko inny kształt pracy: tekst jest osią, obraz idzie za nim.

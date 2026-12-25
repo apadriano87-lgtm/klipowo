@@ -24,6 +24,8 @@ That is a fair description of a design tool. You get type on a video you are alr
 
 I do not memorise which style packs sit on which Canva plan this week. If you use it, look at the export button on your own file before you build a process on it.
 
+On 15 December 2026 Canva announced an integration with YouTube Shorts: templates made for Shorts, an "Edit in Canva" button, and publishing from Canva. What that means for Shorts with captions is in [YouTube Shorts and Canva](/en/blog/youtube-shorts-canva/).
+
 ## What Submagic says in public
 
 On its December 2026 pages Submagic describes captions in 118 languages, word-by-word styles, fixing a word with a click, and a vertical export. A longer recording goes through Magic Clips. The prices read on 6 December 2026 are in [Submagic pricing](/en/blog/submagic-pricing-plans/). These are not “better captions”. They are a different shape of work: the text is the spine and the picture follows it.
