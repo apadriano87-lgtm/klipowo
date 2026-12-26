@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 25 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
+Updated 26 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -64,6 +64,16 @@ Updated 25 December 2026. Intent is the job behind the query, not a search-volum
 | YouTube Shorts Canva | en | news | /en/blog/youtube-shorts-canva/ |
 | Edit in Canva YouTube Shorts | en | news | /en/blog/youtube-shorts-canva/ |
 | Canva YouTube Shorts | en | news | /en/blog/youtube-shorts-canva/ |
+| czy AI ze sobą rozmawia w nieznanym języku | pl | news | /blog/neuralese/ |
+| neuralese | pl | news | /blog/neuralese/ |
+| czy AI rozmawia własnym językiem | pl | news | /blog/neuralese/ |
+| co to jest neuralese | pl | news | /blog/neuralese/ |
+| czy ludzie mogą zrozumieć neuralese | pl | news | /blog/neuralese/ |
+| do AI agents talk to each other in a language humans don't understand | en | news | /en/blog/neuralese/ |
+| neuralese | en | news | /en/blog/neuralese/ |
+| do AI agents talk in their own language | en | news | /en/blog/neuralese/ |
+| what is neuralese | en | news | /en/blog/neuralese/ |
+| can humans understand neuralese | en | news | /en/blog/neuralese/ |
 | checklista przed publikacją TikToka | pl | checklist | /blog/checklista-przed-publikacja-tiktoka/ |
 | checklist before posting a TikTok | en | checklist | /en/blog/checklist-before-posting-a-tiktok/ |
 | bezpieczna strefa napisów TikTok | pl | guide | /blog/bezpieczna-strefa-napisow/ |
