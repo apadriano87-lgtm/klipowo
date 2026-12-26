@@ -24,6 +24,7 @@ const pairs = [
   ['najlepsze-aplikacje-do-napisow-ai', 'best-ai-caption-apps', '2026-12-21'],
   ['canva-czy-submagic-do-napisow', 'canva-vs-submagic-for-captions', '2026-12-25'],
   ['youtube-shorts-canva', 'youtube-shorts-canva', '2026-12-25'],
+  ['neuralese', 'neuralese', '2026-12-26'],
   ['checklista-przed-publikacja-tiktoka', 'checklist-before-posting-a-tiktok', '2026-12-10'],
   ['bezpieczna-strefa-napisow', 'caption-safe-zone-for-shorts', '2026-12-10'],
   ['edytory-wideo-ai-2026', 'ai-video-editors-2026', '2026-12-10'],
