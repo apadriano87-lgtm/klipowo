@@ -137,7 +137,7 @@ export function videoObject(clip: Clip, pagePath: string) {
     name: clip.title,
     description: clip.description,
     thumbnailUrl: [absolute(clip.poster)],
-    uploadDate: clip.uploaded,
+    uploadDate: `${clip.uploaded}T00:00:00+01:00`,
     duration: clip.duration,
     contentUrl: absolute(clip.src),
     embedUrl: absolute(pagePath),
