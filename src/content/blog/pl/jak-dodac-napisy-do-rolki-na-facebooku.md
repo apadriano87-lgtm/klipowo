@@ -1,7 +1,7 @@
 ---
-title: "Jak dodać napisy do rolki na Facebooku: w aplikacji i na stałe"
+title: "Jak dodać napisy do rolki na FB? 3 sposoby krok po kroku"
 slug: jak-dodac-napisy-do-rolki-na-facebooku
-description: "Jak dodać napisy do rolki na Facebooku: narzędzie Napisy w edytorze, napisy automatyczne dla Strony i napisy wtopione na wszystkie platformy."
+description: "Jak dodać napisy do rolki na Facebooku (FB): narzędzie Napisy w edytorze, automatyczne napisy dla Strony i napisy wtopione, widoczne na każdej platformie."
 lang: pl
 keyword: jak dodać napisy do rolki na facebooku
 date: 2026-12-06
