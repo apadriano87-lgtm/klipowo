@@ -1,7 +1,7 @@
 ---
-title: "Jak dodać napisy w CapCut: automatyczne, ręczne i co bywa w Pro"
+title: "Jak dodać napisy w CapCut: automatyczne napisy na telefonie i PC"
 slug: jak-dodac-napisy-w-capcut
-description: "Jak dodać napisy w CapCut na telefonie, komputerze i w przeglądarce: automatyczne transkrypcje, poprawki, styl i ograniczenia planu Pro. Stan: 6.12.2026."
+description: "Automatyczne napisy w CapCut krok po kroku: telefon, komputer i przeglądarka. Jak poprawić transkrypcję, ustawić styl i co wymaga planu Pro. Stan: 6.12.2026."
 lang: pl
 keyword: jak dodać napisy w capcut
 date: 2026-12-06

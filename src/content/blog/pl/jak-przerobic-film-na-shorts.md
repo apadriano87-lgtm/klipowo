@@ -1,7 +1,7 @@
 ---
-title: "Jak przerobić film na Shorts: YouTube Studio, telefon i narzędzia AI"
+title: "Jak przerobić film na Shorts? 3 sposoby: Studio, telefon, AI"
 slug: jak-przerobic-film-na-shorts
-description: "Jak przerobić długi film na YouTube Shorts: narzędzie Klipy i Shorts w Studio, Remiks w aplikacji oraz zewnętrzny montaż z napisami. Stan: 6.12.2026."
+description: "Długi film na YouTube Shorts bez zgadywania: narzędzie Klipy w YouTube Studio, Remiks w aplikacji lub montaż z napisami AI. Co wybrać i jak to zrobić. Stan: 6.12.2026."
 lang: pl
 keyword: jak przerobić film na shorts
 date: 2026-12-06
