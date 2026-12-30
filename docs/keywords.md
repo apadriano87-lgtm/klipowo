@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 26 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
+Updated 30 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -108,6 +108,10 @@ Updated 26 December 2026. Intent is the job behind the query, not a search-volum
 | alternatywa dla Vizard | pl | comparison | /blog/submagic-czy-vizard/ |
 | Submagic vs Vizard | en | comparison | /en/blog/submagic-vs-vizard/ |
 | Vizard alternative for captioned shorts | en | comparison | /en/blog/submagic-vs-vizard/ |
+| Kapwing czy Submagic | pl | comparison | /blog/kapwing-czy-submagic/ |
+| alternatywa dla Kapwing | pl | comparison | /blog/kapwing-czy-submagic/ |
+| Kapwing vs Submagic | en | comparison | /en/blog/kapwing-vs-submagic/ |
+| Kapwing alternative for captions | en | comparison | /en/blog/kapwing-vs-submagic/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |

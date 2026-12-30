@@ -53,7 +53,7 @@ I have not run every tool on one file. This piece reads the vendors’ pages. Yo
 | Vizard | Cutting a long recording, with captions on the clips | When the source is already a short talking shot and you count films, not minutes |
 | Canva | A cover, a card, a simple caption on a design | When the caption has to follow the voice at the pace of a short |
 
-Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Submagic vs Vizard](/en/blog/submagic-vs-vizard/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
+Head-to-heads, when the question is narrower: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Opus Clip vs Submagic](/en/blog/opus-clip-vs-submagic/), [Submagic vs Vizard](/en/blog/submagic-vs-vizard/), [Kapwing vs Submagic](/en/blog/kapwing-vs-submagic/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/). Free paths without Submagic: [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 
 ## When the platform’s free captions are enough
 
