@@ -57,7 +57,7 @@ Nie puszczałem wszystkich narzędzi na jednym pliku. Ten tekst czyta strony pro
 | Vizard | Cięcie długiego nagrania i napisy na klipach | Gdy źródło już jest krótkim mówionym ujęciem i liczysz filmy, nie minuty |
 | Canva | Okładka, karta, prosty napis na projekcie | Gdy napis ma iść za głosem w rytmie shorta |
 
-Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Submagic czy Vizard](/blog/submagic-czy-vizard/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
+Osobne starcia, gdy pytanie jest węższe: [Submagic czy CapCut](/blog/submagic-czy-capcut/), [VEED czy Submagic](/blog/veed-czy-submagic/), [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/), [Submagic czy Vizard](/blog/submagic-czy-vizard/), [Kapwing czy Submagic](/blog/kapwing-czy-submagic/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/). Darmowe ścieżki bez Submagic: [darmowa alternatywa CapCut do napisów](/blog/darmowa-alternatywa-capcut-napisy/).
 
 ## Kiedy darmowe napisy platformy wystarczą
 
