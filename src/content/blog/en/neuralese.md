@@ -91,6 +91,8 @@ Microsoft itself notes that a legible explanation is not the same as verified be
 
 ## Read next
 
+- [Gemini 4 leak: what was stolen from Google and is your data safe?](/en/blog/gemini-4-leak/)
+- [OpenAI Skydive: what is it and how does ChatGPT use your computer?](/en/blog/openai-skydive/)
 - [YouTube Shorts and Canva: “Edit in Canva” and one-click publishing](/en/blog/youtube-shorts-canva/)
 - [Klipowo blog, AI trends](/en/blog/)
 

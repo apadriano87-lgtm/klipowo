@@ -39,6 +39,8 @@ const pairs = [
   ['submagic-czy-descript', 'submagic-vs-descript', '2026-12-22'],
   ['submagic-czy-vizard', 'submagic-vs-vizard', '2026-12-25'],
   ['kapwing-czy-submagic', 'kapwing-vs-submagic', '2026-12-30'],
+  ['wyciek-gemini-4', 'gemini-4-leak', '2026-12-31'],
+  ['openai-skydive', 'openai-skydive', '2026-12-31'],
 ] as const;
 
 export function pathsForSlug(slug: string) {

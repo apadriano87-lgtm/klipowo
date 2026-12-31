@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 30 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
+Updated 31 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -74,6 +74,24 @@ Updated 30 December 2026. Intent is the job behind the query, not a search-volum
 | do AI agents talk in their own language | en | news | /en/blog/neuralese/ |
 | what is neuralese | en | news | /en/blog/neuralese/ |
 | can humans understand neuralese | en | news | /en/blog/neuralese/ |
+| wyciek Gemini 4 | pl | news | /blog/wyciek-gemini-4/ |
+| co ukradziono z Google Gemini 4 | pl | news | /blog/wyciek-gemini-4/ |
+| czy dane użytkowników Gemini są bezpieczne | pl | news | /blog/wyciek-gemini-4/ |
+| Gemini 4 Hydrogen Carbon kod | pl | news | /blog/wyciek-gemini-4/ |
+| Gemini 4 leak | en | news | /en/blog/gemini-4-leak/ |
+| what was stolen from Google Gemini 4 | en | news | /en/blog/gemini-4-leak/ |
+| is Gemini user data safe | en | news | /en/blog/gemini-4-leak/ |
+| Gemini 4 Hydrogen Carbon code | en | news | /en/blog/gemini-4-leak/ |
+| OpenAI Skydive | pl | news | /blog/openai-skydive/ |
+| co to jest Skydive | pl | news | /blog/openai-skydive/ |
+| ChatGPT obsługuje komputer | pl | news | /blog/openai-skydive/ |
+| Skydive darmowa godzina | pl | news | /blog/openai-skydive/ |
+| Skydive w Polsce | pl | news | /blog/openai-skydive/ |
+| OpenAI Skydive | en | news | /en/blog/openai-skydive/ |
+| what is Skydive | en | news | /en/blog/openai-skydive/ |
+| ChatGPT computer use | en | news | /en/blog/openai-skydive/ |
+| Skydive free hour | en | news | /en/blog/openai-skydive/ |
+| Skydive vs Gemini computer use | en | news | /en/blog/openai-skydive/ |
 | checklista przed publikacją TikToka | pl | checklist | /blog/checklista-przed-publikacja-tiktoka/ |
 | checklist before posting a TikTok | en | checklist | /en/blog/checklist-before-posting-a-tiktok/ |
 | bezpieczna strefa napisów TikTok | pl | guide | /blog/bezpieczna-strefa-napisow/ |

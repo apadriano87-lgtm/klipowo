@@ -93,6 +93,8 @@ Microsoft sam zaznacza, że czytelne wyjaśnienie nie jest tym samym co weryfika
 
 ## Co czytać dalej
 
+- [Wyciek Gemini 4: co ukradziono z Google i czy Twoje dane są bezpieczne?](/blog/wyciek-gemini-4/)
+- [OpenAI Skydive: co to jest i jak ChatGPT obsługuje komputer?](/blog/openai-skydive/)
 - [YouTube Shorts i Canva: „Edit in Canva” i publikacja jednym kliknięciem](/blog/youtube-shorts-canva/)
 - [Blog Klipowo, dział Trendy AI](/blog/)
 
