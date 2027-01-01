@@ -61,6 +61,8 @@ If the transcript exists, you still need a program to composite it onto the fram
 
 VLC can play a movie with an external SRT, and some versions can convert with burned-in subtitles, but the menus differ by operating system and the quality depends on the encode settings. For a creator's TikTok workflow, an editor or caption tool is usually less brittle.
 
+Premiere, mentioned above, is a full paid editor. If you have not bought it yet and mainly publish short videos, read [Adobe Premiere Pro vs Submagic](/en/blog/adobe-premiere-pro-vs-submagic/) to compare the cost of a full editor with a tool focused on captions.
+
 ## What “permanent” really means
 
 Once captions are burned in, you cannot remove them cleanly without the original un-captioned file (or a lot of messy inpainting). Keep the source video and, if you have one, the SRT. If you need a second language, export a second file rather than trying to peel the first text off the picture.

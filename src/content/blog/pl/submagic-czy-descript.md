@@ -78,6 +78,8 @@ Submagic otwieram, gdy ktoś mówi do kamery, napis ma iść za głosem, a Ty po
 
 Inne porównania, gdy pytanie jest inne: [Submagic czy Captions](/blog/submagic-czy-captions/) przy agencie od montażu, [VEED czy Submagic](/blog/veed-czy-submagic/) przy edytorze w przeglądarce. Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
+Jeśli rozważasz też rozbudowany edytor na komputer, porównanie [Adobe Premiere Pro czy Submagic](/blog/adobe-premiere-pro-czy-submagic/) opisuje ceny, języki napisów i sytuacje, w których warto montować w jednym programie, a napisy dodawać w drugim.
+
 ## Test, zanim zapłacisz
 
 1. Weź jeden plik, który możesz opublikować. Nagraj albo wybierz własne 20–40 sekund mówienia, z imieniem i liczbą. Ten sam plik puść w obu narzędziach.

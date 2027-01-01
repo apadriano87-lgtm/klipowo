@@ -90,6 +90,8 @@ Jak nagrywasz po polsku, a opis chcesz mieć też po angielsku, znak w obrazie z
 
 Ścieżka napisów od nagrania do eksportu, bez emoji, jest w tekście [jak dodać animowane napisy AI do TikToka](/blog/napisy-ai-na-tiktoku/). Ten artykuł dokłada tylko akcent. Jak akcent przeszkadza, wracasz do czystej linijki i film nadal stoi.
 
+Od edytora zależy, ile stylizowania zrobisz samodzielnie. Jeśli montujesz na rozbudowanej osi czasu, porównanie [Adobe Premiere Pro czy Submagic](/blog/adobe-premiere-pro-czy-submagic/) zestawia ustawienia napisów i ceny Adobe z animowanymi stylami Submagic według stanu na styczeń 2027. W obu narzędziach liczba emoji powinna być równie niewielka.
+
 <p class="sources">Źródła, grudzień 2026: publiczna strona Submagic o automatycznym montażu (emoji, wyróżnienia, animacja) oraz opis szablonów bezpiecznej strefy w pomocy reklamowej TikToka, cytowany w opracowaniach z listopada 2026. Pikseli „na sztywno” tu nie ma, bo platforma uzależnia strefę od długości opisu.</p>
 
 ## FAQ

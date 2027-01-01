@@ -63,6 +63,8 @@ Praktycznie: wgrywasz angielskie nagranie, dostajesz transkrypcję, tłumaczysz 
 
 Jeśli tłumaczenie jest głównym powodem zakupu, porównaj edytor w przeglądarce z narzędziem od shorta: [VEED czy Submagic](/blog/veed-czy-submagic/). Inne zamienniki, gdy Submagic nie pasuje do zadania: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 
+Zanim zapłacisz za edytor, w którym przygotujesz inną wersję językową, sprawdź, jakie języki transkrybuje. Porównanie [Adobe Premiere Pro czy Submagic](/blog/adobe-premiere-pro-czy-submagic/) zestawia listy języków transkrypcji i ceny tych dwóch narzędzi według stanu na styczeń 2027. Tłumaczenie gotowych napisów i transkrypcja oryginalnej mowy to dwie różne funkcje.
+
 ## Czego automat nie zrobi za Ciebie
 
 - Nie utrzyma tempa czytania, jeśli polskie zdanie jest dużo dłuższe.

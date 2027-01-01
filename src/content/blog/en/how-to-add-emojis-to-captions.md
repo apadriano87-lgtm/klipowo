@@ -86,6 +86,8 @@ And I do not mix marks from several styles in one export. One film, one kind of 
 
 A burned-in emoji looks the same on TikTok, Reels and Shorts if you do not crop the frame on upload. Test the mark on the 9:16 file first. A description emoji on one app will not save an unreadable line in the picture. If you speak one language and write the description in another, keep the mark simple: a digit or a plain object, not a pun. The path without emojis is in [how to add animated AI captions to a TikTok](/en/blog/ai-captions-for-tiktok/). If the accent gets in the way, go back to a plain line.
 
+Which editor you use changes how much of the styling you do yourself. If you edit on a full timeline, [Adobe Premiere Pro vs Submagic](/en/blog/adobe-premiere-pro-vs-submagic/) compares Adobe's caption settings and prices with Submagic's animated caption styles, as of January 2027. Keep the emoji count just as restrained in either tool.
+
 <p class="sources">Sources, December 2026: Submagic’s public page on its automatic editor (emojis, highlights, animation), and TikTok’s ad safe-zone templates as described in help pages quoted by guides in November 2026. No fixed pixel table here, because the platform ties the zone to caption length.</p>
 
 ## FAQ
