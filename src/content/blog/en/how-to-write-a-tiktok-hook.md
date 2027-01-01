@@ -84,7 +84,9 @@ I also do not paste someone else’s hook from someone else’s film, even “sl
 
 And I do not promise a result in the first line that I do not have. “This got me a hundred thousand” is either something you can show, or a sentence you are not learning from me, because I do not publish those numbers.
 
-Writing the hook does not need a paid tool. The tool helps afterwards, when the sentence has to land on screen word by word. For that I [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-write-a-tiktok-hook) on my own recording and read whether the first line survived the transcript. Export without a watermark is paid.
+Writing the hook does not need a paid tool. The tool helps afterwards, when the sentence has to land on screen word by word. For that I [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-write-a-tiktok-hook) on my own recording and read whether the first line survived the transcript. Exporting a video from Submagic requires a paid plan; paid exports have no watermark.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 <p class="sources">No outside statistic on “hook performance”. Three seconds is a practical length for a first sentence, not a study result. The list of five shapes lives in a separate article so the examples are not duplicated here.</p>
 

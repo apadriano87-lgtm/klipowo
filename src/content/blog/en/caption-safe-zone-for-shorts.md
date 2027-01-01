@@ -52,7 +52,9 @@ If the description will be long, you lift the caption before the description exi
 5. If a letter falls into an icon, lift the block or shorten the line. Do not shrink the type so far that you cannot read it by a window.
 6. Repeat the preview in the second app if the same file goes there too. One move upward usually saves both, at the cost of a little room beside the face.
 
-A captions tool is sometimes described as having its own safe zone on export. Submagic mentions this in material about exporting. I treat it as a help, not as a reason to skip the preview. The zone in the editor does not know how long your TikTok description will be. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-caption-safe-zone-for-shorts) on your own frame and still check the phone. Export without a watermark is paid. The limits are in [pricing](/en/blog/submagic-pricing-plans/).
+A captions tool is sometimes described as having its own safe zone on export. Submagic mentions this in material about exporting. I treat it as a help, not as a reason to skip the preview. The zone in the editor does not know how long your TikTok description will be. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-caption-safe-zone-for-shorts) on your own frame and still check the phone. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. The limits are in [pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What not to put in the zone, even when it looks free
 

@@ -61,7 +61,9 @@ I take the names from their public page. I have not measured which character “
 5. Check the caption. It stays in the middle. It does not slide under the buttons when the scale changes. That band is in [caption safe zones](/en/blog/caption-safe-zone-for-shorts/).
 6. Watch from the start on mute. If a move pulls you off the line, undo it. Keep only the pushes after which you can still repeat the sentence.
 
-You can see the automatic suggestions on your own file after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-zoom-to-a-short). I still shorten the result. Export without a watermark is on a paid plan. The limits are in [Submagic pricing](/en/blog/submagic-pricing-plans/).
+You can see the automatic suggestions on your own file after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-zoom-to-a-short). I still shorten the result. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. The limits are in [Submagic pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What zoom will not fix
 

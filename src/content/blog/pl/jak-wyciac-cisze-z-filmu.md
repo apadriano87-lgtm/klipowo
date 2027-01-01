@@ -59,7 +59,9 @@ Potem dopiero generuję albo poprawiam napisy. Jak najpierw położysz napisy, a
 5. Dopiero teraz popraw napisy i sprawdź, czy liczby mają dość czasu na ekranie.
 6. Muzykę, jeśli w ogóle, połóż na końcu, ciszej niż głos. Podkład pod słowem psuje kolejną transkrypcję i maskuje źle sklejone cięcie.
 
-Na własnym pliku zobaczysz, co automat proponuje, po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-wyciac-cisze-z-filmu). Propozycję i tak przechodzę uchem. Eksport bez znaku wodnego jest w planie płatnym, progi są w [cenie](/blog/submagic-cena/).
+Na własnym pliku zobaczysz, co automat proponuje, po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-wyciac-cisze-z-filmu). Propozycję i tak przechodzę uchem. Eksport filmu z Submagic jest w planie płatnym i nie ma wtedy znaku wodnego. Progi są w [cenie](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Drugie ujęcie to też cisza
 

@@ -33,12 +33,14 @@ Link do Submagic jest partnerski. Jeśli zostajesz przy Kapwing, nic na tym nie 
 | Pytanie | Kapwing | Submagic |
 | --- | --- | --- |
 | Do czego służy | Edytor wideo w przeglądarce: montaż, napisy, zmiana formatu, tłumaczenie | Napisy AI do krótkich filmów, style słowo po słowie, cięcie dłuższych nagrań |
-| Plan darmowy | 10 kredytów jednorazowo, znak wodny, eksport do 4 minut w 720p | Plan darmowy ze znakiem wodnym na eksporcie |
+| Plan darmowy | 10 kredytów jednorazowo, znak wodny, eksport do 4 minut w 720p | 15 kredytów co 30 dni; bez eksportu filmów |
 | Najtańszy płatny plan | Pro: 24 USD miesięcznie albo 16 USD miesięcznie przy płatności rocznej (192 USD za rok) | Starter: 19 USD miesięcznie albo 12 USD miesięcznie przy płatności rocznej (144 USD za rok) |
 | Jak liczy zużycie | Kredyty: 1 minuta transkrypcji napisów = 1 kredyt | Kredyty i liczba filmów z napisami: Starter 45 kredytów i 15 filmów |
 | Limit długości filmu | Free: eksport do 4 minut; Pro i Business: do 2 godzin | Starter: 2 minuty, Pro: 5 minut, Business: 30 minut |
 | Napisy po polsku | Polski (pl-PL) jest na liście 155 wariantów językowych automatycznych napisów | Strona mówi o 118 językach, w tym polskim |
 | Plik z napisami | SRT, VTT albo TXT | Eksport wideo z wtopionym napisem; szczegóły w cenniku |
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Ceny w dolarach, odczytane 30.12.2026 na oficjalnych cennikach. Podatek, kraj i zakup w aplikacji mogą zmienić kwotę.
 
@@ -71,7 +73,7 @@ Pomoc o kredytach (aktualizacja 10 grudnia 2026) mówi, że plan Free ma 10 kred
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 40, filmy do 5 minut, 2K |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 100, filmy do 30 minut, 4K |
 
-Płatne plany Submagic eksportują bez znaku wodnego. Według centrum pomocy plan darmowy ma znak wodny na eksporcie. Szczegóły kredytów: [Submagic cena](/blog/submagic-cena/).
+Płatne plany Submagic eksportują bez znaku wodnego. Według centrum pomocy plan darmowy nie pozwala eksportować filmów; eksport wymaga płatnego planu, chyba że konto ma kredyty za polecenia. Szczegóły kredytów: [Submagic cena](/blog/submagic-cena/).
 
 Przy płatności miesięcznej Pro w Kapwing (24 USD) jest droższy niż Starter w Submagic (19 USD). Przy płatności rocznej Kapwing Pro wychodzi 16 USD miesięcznie, a Submagic Starter 12 USD miesięcznie. To jednak różne liczniki: Kapwing sprzedaje edytor i kredyty za minuty, Submagic sprzedaje liczbę filmów z napisami i limit długości.
 
@@ -99,7 +101,7 @@ Zostaję przy Kapwing, jeśli już tam montujesz i eksport bez znaku wodnego wyg
 
 Alternatywa dla Kapwing to nie zawsze „zamiennik całego Kapwing”. Jeśli jedynym zadaniem jest napis do mówionego shorta, a montażu w przeglądarce nie potrzebujesz, porównujesz napisy, nie edytory.
 
-Submagic wybieram, gdy ktoś mówi do kamery, napis ma podążać za głosem słowo po słowie, a Ty poprawiasz jedno imię i eksportujesz pionowy film. [Wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kapwing-czy-submagic) na klipie, który naprawdę opublikujesz. Eksport bez znaku wodnego jest płatny. Jeśli eksport z Kapwing jest plikiem, który publikujesz, zostań przy Kapwing.
+Submagic wybieram, gdy ktoś mówi do kamery, napis ma podążać za głosem słowo po słowie, a Ty poprawiasz jedno imię i eksportujesz pionowy film. [Wypróbuj Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kapwing-czy-submagic) na klipie, który naprawdę opublikujesz. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. Jeśli eksport z Kapwing jest plikiem, który publikujesz, zostań przy Kapwing.
 
 Inne porównania: [Submagic czy Captions](/blog/submagic-czy-captions/), [Submagic czy Descript](/blog/submagic-czy-descript/), [Canva czy Submagic do napisów](/blog/canva-czy-submagic-do-napisow/), [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 

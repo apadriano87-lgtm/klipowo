@@ -61,7 +61,9 @@ Nazwy biorę z ich publicznej strony. Nie mierzyłem, który charakter „wygryw
 5. Sprawdź napis. Ma zostać w środku, nie wyjechać pod przyciski, gdy skala się zmienia. O pasie: [bezpieczna strefa napisów](/blog/bezpieczna-strefa-napisow/).
 6. Obejrzyj film bez dźwięku od początku. Jak ruch odciąga od linijki, cofnij go. Zostaw tylko te dojścia, po których nadal potrafisz powtórzyć zdanie.
 
-Na własnym pliku zobaczysz propozycje automatu po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-zoom-do-shorta). Wynik i tak skracam. Eksport bez znaku wodnego jest w planie płatnym, progi opisuję w [cenie Submagic](/blog/submagic-cena/).
+Na własnym pliku zobaczysz propozycje automatu po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-zoom-do-shorta). Wynik i tak skracam. Eksport filmu z Submagic jest w planie płatnym i nie ma wtedy znaku wodnego. Progi opisuję w [cenie Submagic](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Czego zoom nie naprawi
 

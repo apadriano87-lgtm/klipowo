@@ -52,6 +52,8 @@ Two voices at once ruin a transcript. I keep one person at a time in the clip, o
 
 Submagic describes Magic Clips, December 2026, as an upload or a YouTube link, up to three hours, cut into vertical clips with captions. Their page offers a length choice: auto, roughly 15 to 80 seconds, or bands under 30, 30 to 59, and 60 to 89 seconds. They also say one run costs 8 credits regardless of length, and exporting the clips sits on a paid plan. That is their description, not my reading of your invoice. Current limits: [Submagic pricing](/en/blog/submagic-pricing-plans/).
 
+*As of 1 Jan 2027 (Submagic plan information).*
+
 The same page scores a clip on hook, emotion, story and shareability. I treat the score as a listening order, not as a promise of views. I open the high-scoring clip first and often shorten it, because a “strong moment” is sometimes strong only for someone who heard the hour.
 
 The rough count of clips they give by source length I also leave as their estimate. I care how many of those clips contain a finished thought. The rest I delete.

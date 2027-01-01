@@ -57,7 +57,9 @@ Dolary Submagic zgadzają się z tekstem [Submagic cena](/blog/submagic-cena/), 
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 40 |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 100 |
 
-Ta strona wymienia limity edytora 2, 5 i 30 minut oraz eksport bez znaku wodnego w planach płatnych. Plan darmowy, według pomocy, daje 15 kredytów i znak wodny. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+Ta strona wymienia limity edytora 2, 5 i 30 minut oraz eksport bez znaku wodnego w planach płatnych. Plan darmowy, według pomocy, daje 15 kredytów odnawianych co 30 dni, a eksport filmu wymaga płatnego planu. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Miesięczny Max Captions (29,99 USD) leży między Starterem a Pro Submagic. To porównanie abonamentów, nie kosztu jednego filmu: Captions liczy kredyty od modelu, Submagic od wgrania i dodatków.
 
@@ -95,7 +97,7 @@ Inne porównania, gdy pytanie jest inne: [Submagic czy Opus Clip](/blog/submagic
 Miesięczny Max kosztuje 29,99 USD. Submagic Starter kosztuje 19 USD miesięcznie albo 12 USD przy roku. To różne liczniki: Captions sprzedaje kredyty od modelu, Submagic kredyty i liczbę filmów z napisami. Porównaj eksport na swoim pliku.
 
 ### Czy da się wyeksportować z Captions za darmo?
-Cennik z 21 grudnia 2026 mówi: do 200 kredytów na start, eksport wymaga subskrypcji. Darmowy Submagic pokazuje napisy ze znakiem wodnym.
+Cennik z 21 grudnia 2026 mówi: do 200 kredytów na start, eksport wymaga subskrypcji. Darmowy Submagic pozwala obejrzeć podgląd napisów, ale eksport filmu wymaga płatnego planu.
 
 ### Czy Captions robi napisy po polsku?
 Pomoc z 17 grudnia 2026 wymienia polski na liście języków napisów. Sprawdź minutę własnego głosu, zanim zapłacisz.

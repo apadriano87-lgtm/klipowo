@@ -76,7 +76,9 @@ The path from a recording to that style is in [how to add animated AI captions t
 5. Export vertical and play the file on a phone, sound off, brightness like daylight or a window.
 6. If you do not read a letter immediately, you go back to contrast or to length, not to publish.
 
-You can preview styles on your own voice after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-make-captions-readable). Their captions page, December 2026, talks about dozens of word-by-word styles. I have not tried all of them and I will not name a best one. I keep the one that passes the window test. Export without a watermark is paid. Limits: [Submagic pricing](/en/blog/submagic-pricing-plans/).
+You can preview styles on your own voice after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-make-captions-readable). Their captions page, December 2026, talks about dozens of word-by-word styles. I have not tried all of them and I will not name a best one. I keep the one that passes the window test. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. Limits: [Submagic pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What not to confuse with readable
 

@@ -50,7 +50,9 @@ Opinie o narzędziach SaaS mają dwa zniekształcenia. Po pierwsze, ludzie czę�
 
 ## Co z ceną
 
-Według cennika (ponownie sprawdzone 25.12.2026) płatności roczne to 144, 276 i 492 USD (Starter, Pro, Business), a miesięczne 19, 39 i 69 USD za członka zespołu. Pełne zestawienie z limitami i kredytami: [Submagic cena](/blog/submagic-cena/). Plan darmowy: centrum pomocy (aktualizacja 15.11.2026) pisze o 15 kredytach miesięcznie i znaku wodnym na eksporcie.
+Według cennika (ponownie sprawdzone 25.12.2026) płatności roczne to 144, 276 i 492 USD (Starter, Pro, Business), a miesięczne 19, 39 i 69 USD za członka zespołu. Pełne zestawienie z limitami i kredytami: [Submagic cena](/blog/submagic-cena/). Plan darmowy: centrum pomocy (aktualizacja 29.12.2026) pisze o 15 kredytach odnawianych co 30 dni; eksport filmu wymaga płatnego planu.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Dla kogo Submagic ma sens
 
@@ -76,7 +78,7 @@ Jeśli wybierasz między Submagic a profesjonalnym pakietem do montażu, porówn
 3. Policz, ile słów musisz poprawić, i obejrzyj efekt w podglądzie.
 4. Dopiero potem zdecyduj o planie. Jeśli bierzesz płatny, na początek miesięczny.
 
-[Wypróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-opinie). Eksport z planu darmowego ma znak wodny, więc to test przed decyzją.
+[Wypróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-opinie). Plan darmowy nie pozwala eksportować filmów, więc to test przed decyzją.
 
 Jeśli porównujesz, zajrzyj do tekstu [Submagic czy CapCut](/blog/submagic-czy-capcut/), [Submagic czy Captions](/blog/submagic-czy-captions/) albo [VEED czy Submagic](/blog/veed-czy-submagic/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Wybór aplikacji pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). A na start tworzenia krótkich filmów mamy darmowy zestaw: [50 hooków (PDF)](/50-hookow.pdf) i [stronę główną Klipowo](/).
 
@@ -92,7 +94,7 @@ Polski jest na liście języków na stronie producenta. Dokładność sprawdź n
 Według centrum pomocy Submagic nie ma zwrotów za usługę. Konsumenci w UE mogą mieć ustawowe prawa odstąpienia od umowy, o których wspomina regulamin, ale sprawdź aktualne zasady przed zakupem.
 
 ### Czy Submagic ma darmowy plan?
-Tak, bez karty, ze znakiem wodnym na eksportach. Liczba kredytów i jej odnawianie bywa różnie opisywana w pomocy.
+Tak, bez karty. Dostajesz 15 kredytów odnawianych co 30 dni; eksport filmu wymaga płatnego planu.
 
 ### Czy ten tekst jest niezależny?
 Nie w pełni: jestem partnerem afiliacyjnym. Dlatego podaję źródła, daty i minusy. Cokolwiek tu czytasz, zweryfikuj w źródłach.

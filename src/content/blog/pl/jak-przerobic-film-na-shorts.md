@@ -61,7 +61,9 @@ Praktyczny przebieg:
 
 Do wycinania i napisów możesz użyć CapCuta albo narzędzia, które samo proponuje klipy z długiego nagrania. Submagic ma funkcję Magic Clips: według strony producenta z 6.12.2026 wyszukuje mocniejsze fragmenty, dodaje hook i napisy, a następnie pozwala poprawić efekt w edytorze. Opinie użytkowników na ten temat są mieszane, część osób woli narzędzia wyspecjalizowane wyłącznie w klipach. Porównanie z Opus Clip, z cenami odczytanymi 15 grudnia 2026, jest w tekście [Submagic czy Opus Clip](/blog/submagic-czy-opus-clip/). Szczegóły i minusy są w [opiniach o Submagic](/blog/submagic-opinie), limity planów w [Submagic cena](/blog/submagic-cena).
 
-Jeśli chcesz zobaczyć, jak narzędzie pokroi Twoje nagranie, [wgraj jeden dłuższy film na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-przerobic-film-na-shorts). Darmowy eksport ma znak wodny, a liczba kredytów na planie darmowym bywa różnie opisywana w pomocy, więc to test, nie produkcja.
+Jeśli chcesz zobaczyć, jak narzędzie pokroi Twoje nagranie, [wgraj jeden dłuższy film na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-przerobic-film-na-shorts). Plan darmowy daje 15 kredytów odnawianych co 30 dni i nie pozwala eksportować filmów, więc to test, nie produkcja.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 O samych napisach w Shortsach piszę szerzej w [jak dodać napisy do Shorts na YouTube](/blog/napisy-do-youtube-shorts).
 

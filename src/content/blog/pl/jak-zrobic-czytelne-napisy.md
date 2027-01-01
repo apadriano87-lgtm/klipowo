@@ -76,7 +76,9 @@ Na klipie „Ten sam klip: A czy B” widać dokładnie to rozróżnienie, bez o
 5. Wyeksportuj pionowo i odtwórz plik na telefonie, dźwięk wyłączony, jasność taka jak na dworze albo przy oknie.
 6. Jak którejś litery nie czytasz od razu, wracasz do kontrastu albo do długości, nie do publikacji.
 
-Podgląd stylów na własnym głosie zobaczysz po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-zrobic-czytelne-napisy). Ich strona o napisach, grudzień 2026, mówi o kilkudziesięciu stylach słowo po słowie. Nie testowałem wszystkich i nie wskażę „najlepszego”. Zostawiam ten, który przechodzi test przy oknie. Eksport bez znaku wodnego jest płatny. Limity: [Submagic cena](/blog/submagic-cena/).
+Podgląd stylów na własnym głosie zobaczysz po [wejściu do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-zrobic-czytelne-napisy). Ich strona o napisach, grudzień 2026, mówi o kilkudziesięciu stylach słowo po słowie. Nie testowałem wszystkich i nie wskażę „najlepszego”. Zostawiam ten, który przechodzi test przy oknie. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. Limity: [Submagic cena](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Czego nie mylić z czytelnością
 

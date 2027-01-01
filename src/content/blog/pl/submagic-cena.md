@@ -24,6 +24,8 @@ Cennik Submagic wygląda prosto, dopóki nie zobaczysz, że strona domyślnie po
 | Business | 69 USD | 492 USD | 41 USD | 300 |
 | Custom | wycena indywidualna | | | |
 
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
 Domyślnie strona pokazuje przełącznik rozliczenia rocznego, więc wyższe, przekreślone kwoty obok planów to ceny przy płatności miesięcznej. Strona pomocy pisze o oszczędności do 41% przy rozliczeniu rocznym. Klienci z UE mogą według regulaminu widzieć kwoty w euro, więc końcowa suma przy płatności może się różnić od ceny w dolarach (niezależne serwisy odczytywały 12, 23 i 41 € przy rocznym rozliczeniu we Francji).
 
 ## Co dostajesz w każdym planie
@@ -43,7 +45,7 @@ Wszystkie plany działają na miesięcznej puli kredytów. Według centrum pomoc
 - wgranie filmu kosztuje **3 kredyty**,
 - napisy AI są darmowe (bez dodatkowych kredytów),
 - każda dodatkowa funkcja AI kosztuje od **1 do 3 kredytów**,
-- Magic Clips i edycja Iris kosztują po **8 kredytów**,
+- Magic Clips kosztuje **8 kredytów**, a edycja Iris **20 kredytów** za każde rozpoczęte 3 minuty,
 - dodatkowe kredyty można dokupić bez zmiany planu.
 
 Z tego wynika, że 45 kredytów to około 15 filmów z samymi napisami, 120 to około 40, a 300 to około 100 (producent podaje te wartości w opisie planów). Jeśli włączasz więcej dodatków na film, filmów będzie mniej.
@@ -62,7 +64,7 @@ To są wartości orientacyjne i zakładają pełne wykorzystanie limitu. Jeśli 
 
 ## Plan darmowy
 
-Według centrum pomocy (artykuł o planie darmowym, aktualizacja 15.11.2026, sprawdzony 25.12.2026) Submagic ma plan darmowy bez karty: 15 kredytów miesięcznie, czyli około 5 filmów z napisami, ze znakiem wodnym Submagic na eksporcie. Niewykorzystane kredyty nie przechodzą na kolejny miesiąc. Do przetestowania polskich napisów na jednym filmie wystarczy.
+Według centrum pomocy (artykuł o planie darmowym, aktualizacja 29.12.2026, sprawdzony 1.01.2027) Submagic ma plan darmowy bez karty: 15 kredytów odnawianych co 30 dni. Wgranie filmu z napisami kosztuje 3 kredyty, więc wystarcza to na maksymalnie 5 takich filmów bez dodatkowych funkcji AI. Każde darmowe konto dostaje też jeden darmowy montaż w Iris. Możesz wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu. Jedynym wyjątkiem jest darmowe konto z kredytami za polecenia, które może eksportować. Płatne plany eksportują bez znaku wodnego. Niewykorzystane kredyty nie przechodzą na kolejny okres. Do przetestowania polskich napisów na jednym filmie wystarczy.
 
 ## Brak zwrotów: co to oznacza w praktyce
 
@@ -84,7 +86,7 @@ CapCut Pro według strony cennika kosztuje 19,99 USD miesięcznie lub 179,99 USD
 - **Publikujesz co tydzień i potrzebujesz stylów Pro, Brand Kit, publikacji:** Pro.
 - **Zespół, klienci, długie filmy, API:** Business.
 
-Przed decyzją zrób test: [załóż darmowe konto w Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-cena) i wgraj jeden film po polsku. Eksport darmowy ma znak wodny, więc to tylko podgląd jakości.
+Przed decyzją zrób test: [załóż darmowe konto w Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-cena) i wgraj jeden film po polsku. Plan darmowy nie pozwala eksportować filmów, więc to tylko podgląd jakości.
 
 ## Co robić z filmami, zanim wydasz złotówkę
 
@@ -96,7 +98,7 @@ Pierwsze sekundy decydują o wynikach, niezależnie od narzędzia. Darmowe [50 h
 Przy rozliczeniu miesięcznym 19, 39 i 69 USD (Starter, Pro, Business). Przy rocznym 12, 23 i 41 USD miesięcznie, płatne z góry 144, 276 i 492 USD.
 
 ### Czy Submagic ma darmowy plan?
-Tak, według pomocy (15.11.2026): bez karty, 15 kredytów miesięcznie, znak wodny na eksportach.
+Tak, według pomocy (29.12.2026): bez karty, 15 kredytów odnawianych co 30 dni; eksport filmu wymaga płatnego planu.
 
 ### Czy cena jest za osobę?
 Tak, ceny na stronie to ceny za członka zespołu.

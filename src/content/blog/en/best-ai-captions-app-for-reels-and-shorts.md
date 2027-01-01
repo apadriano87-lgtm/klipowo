@@ -42,10 +42,12 @@ Prices from the vendors’ public pages, read 21 December 2026. VEED lists euros
 | --- | --- | --- | --- |
 | Instagram / TikTok captions | A viewer track or an in-app sticker | $0 | Whether the text is readable on your account |
 | CapCut | A full edit on a phone | Pro depends on region | Whether caption export sits on the plan you have |
-| Submagic | Word-by-word captions in the browser | Starter $19 / month, or $12 billed yearly | Watermark on a free export; 2 / 5 / 30 min caps |
+| Submagic | Word-by-word captions in the browser | Starter $19 / month, or $12 billed yearly | Free plan cannot export video; 2 / 5 / 30 min caps |
 | Captions | An editing agent; captions are still in the help | Max $29.99 / month | Export needs a subscription; 10 / 5 min caps, or 60 s on the web path |
 | VEED | A browser editor, captions on paid plans | Creator €22 / month, or €11 billed yearly | Free: 10 min of captions and a watermark |
 | Descript | Transcript editing, longer recordings | Hobbyist $24 / month, or $16 billed yearly | Transcription in 25 languages, including Polish; dynamic captions on every plan |
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Submagic detail, with credits and the no-refund rule: [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The CapCut match-up: [Submagic vs CapCut](/en/blog/submagic-vs-capcut/). The Captions match-up: [Submagic vs Captions](/en/blog/submagic-vs-captions/). The VEED match-up: [VEED vs Submagic](/en/blog/veed-vs-submagic/). The Descript match-up: [Submagic vs Descript](/en/blog/submagic-vs-descript/). Replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/).
 

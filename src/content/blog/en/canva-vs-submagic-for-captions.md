@@ -30,7 +30,9 @@ On 15 December 2026 Canva announced an integration with YouTube Shorts: template
 
 On its December 2026 pages Submagic describes captions in 118 languages, word-by-word styles, fixing a word with a click, and a vertical export. A longer recording goes through Magic Clips. The prices read on 6 December 2026 are in [Submagic pricing](/en/blog/submagic-pricing-plans/). These are not “better captions”. They are a different shape of work: the text is the spine and the picture follows it.
 
-I use that when I record a spoken film and I do not want to place every line on a timeline. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-canva-vs-submagic-for-captions) on twenty seconds of your own voice before you compare price lists. Export without a watermark is paid. A balance of the tool, including what is annoying, is in the [review](/en/blog/submagic-review-2026/).
+I use that when I record a spoken film and I do not want to place every line on a timeline. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-canva-vs-submagic-for-captions) on twenty seconds of your own voice before you compare price lists. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. A balance of the tool, including what is annoying, is in the [review](/en/blog/submagic-review-2026/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## When I stay in Canva
 

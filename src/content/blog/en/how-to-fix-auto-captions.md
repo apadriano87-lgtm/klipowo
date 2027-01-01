@@ -52,6 +52,8 @@ On a clean, short recording the pass takes less time than the recording. On nois
 
 To see where the model hesitates on your voice, [upload a clip to Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-fix-auto-captions). Exporting the finished file is paid. Reading the text on a trial account is worth doing before you buy anything.
 
+*As of 1 Jan 2027 (Submagic plan information).*
+
 <figure>
   <img src="/graphics/caption-styles-en.webp" alt="Three caption layouts side by side, a reminder that after you fix the words the line still has to stay short and readable." width="1400" height="900" />
   <figcaption>A corrected word still has to stay short. A long line after the fix is still a bad caption.</figcaption>

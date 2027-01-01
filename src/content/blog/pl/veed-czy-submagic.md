@@ -57,7 +57,9 @@ Dolary Submagic zgadzają się z cennikiem odczytanym 21 grudnia 2026. Szczegó�
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 40 |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 100 |
 
-Cennik Submagic tnie plik na 2, 5 albo 30 minut, zależnie od planu. Źródło Magic Clips idzie do 3 godzin. Plan darmowy, według pomocy, daje znak wodny. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+Cennik Submagic tnie plik na 2, 5 albo 30 minut, zależnie od planu. Źródło Magic Clips idzie do 3 godzin. Plan darmowy, według pomocy, pozwala wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Creator VEED (22 €) i Starter Submagic (19 USD) to nie jest porównanie jednej waluty ani jednego licznika. VEED sprzedaje stanowisko i godziny napisów. Submagic sprzedaje kredyty i liczbę filmów. Porównaj eksport na swoim pliku.
 
@@ -93,7 +95,7 @@ Inny edytor w przeglądarce, z napisami i plikiem SRT, odczyt 30.12.2026: [Kapwi
 21 grudnia 2026 Creator VEED kosztuje 22 € miesięcznie albo 11 € przy roku. Submagic Starter kosztuje 19 USD miesięcznie albo 12 USD przy roku. To różne waluty i różne liczniki. Porównaj eksport na swoim pliku i żywy cennik.
 
 ### Czy da się wyeksportować z VEED za darmo?
-Plan Free daje nielimitowane eksporty ze znakiem wodnym i 10 minut napisów miesięcznie. Darmowy Submagic pokazuje napisy ze znakiem wodnym.
+Plan Free daje nielimitowane eksporty ze znakiem wodnym i 10 minut napisów miesięcznie. Darmowy Submagic pozwala obejrzeć podgląd napisów, ale eksport filmu wymaga płatnego planu.
 
 ### Czy VEED robi napisy po polsku?
 VEED sprzedaje auto-napisy i tłumaczenie. Listy języków sprawdzam w produkcie przy swoim pliku, bo strona cennika nie jest testem polskiego głosu. Sprawdź minutę własnej mowy, zanim zapłacisz.

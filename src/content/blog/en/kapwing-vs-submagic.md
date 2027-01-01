@@ -33,12 +33,14 @@ The Submagic link is an affiliate link. If you stay with Kapwing, I earn nothing
 | Question | Kapwing | Submagic |
 | --- | --- | --- |
 | What it is for | Browser video editor: editing, captions, resizing, translation | AI captions for short videos, word-by-word styles, cutting longer recordings |
-| Free plan | 10 credits in total, watermark, exports up to 4 minutes at 720p | Free plan with a watermark on the export |
+| Free plan | 10 credits in total, watermark, exports up to 4 minutes at 720p | 15 credits every 30 days; no video export |
 | Cheapest paid plan | Pro: $24 a month, or $16 a month billed yearly ($192 a year) | Starter: $19 a month, or $12 a month billed yearly ($144 a year) |
 | How usage is counted | Credits: 1 minute of subtitle transcription = 1 credit | Credits and captioned videos: Starter has 45 credits and 15 videos |
 | Video length cap | Free: exports up to 4 minutes; Pro and Business: up to 2 hours | Starter: 2 minutes, Pro: 5 minutes, Business: 30 minutes |
 | Caption languages | Polish (pl-PL) is on the list of 155 language variants for automatic captions | The site says 118 languages, including Polish |
 | Subtitle file | SRT, VTT or TXT | Video export with burned-in captions; details on the pricing page |
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Prices in US dollars, read on 30.12.2026 on the official pricing pages. Tax, country and in-app purchase can change the amount.
 
@@ -71,7 +73,7 @@ The credits help article (updated 10 December 2026) says Free comes with 10 cred
 | Pro | $39 | $23 ($276 / year) | 120 | 40, videos up to 5 minutes, 2K |
 | Business | $69 | $41 ($492 / year) | 300 | 100, videos up to 30 minutes, 4K |
 
-Paid Submagic plans export without a watermark. According to the help center, the free plan puts a watermark on the export. Credit details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
+Paid Submagic plans export without a watermark. According to the help center, the free plan cannot export videos; exporting requires a paid plan, unless the account has referral credits. Credit details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
 
 With monthly billing, Kapwing Pro ($24) costs more than Submagic Starter ($19). With yearly billing, Kapwing Pro works out to $16 a month and Submagic Starter to $12 a month. These are different meters, though: Kapwing sells an editor and credits per minute, Submagic sells a number of captioned videos and a length cap.
 
@@ -99,7 +101,7 @@ I stay with Kapwing if I already edit there and the export without a watermark l
 
 A Kapwing alternative is not always a replacement for all of Kapwing. If the only job is a caption on a talking short, and you do not need browser editing, you are comparing captions, not editors.
 
-I pick Submagic when someone talks to the camera, the caption should follow the voice word by word, and I fix one name and export a vertical video. [Try Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kapwing-vs-submagic) on a clip you would actually post. Export without a watermark is paid. If the Kapwing export is the file you post, stay with Kapwing.
+I pick Submagic when someone talks to the camera, the caption should follow the voice word by word, and I fix one name and export a vertical video. [Try Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kapwing-vs-submagic) on a clip you would actually post. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. If the Kapwing export is the file you post, stay with Kapwing.
 
 Other comparisons: [Submagic vs Captions](/en/blog/submagic-vs-captions/), [Submagic vs Descript](/en/blog/submagic-vs-descript/), [Canva vs Submagic for captions](/en/blog/canva-vs-submagic-for-captions/), [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 

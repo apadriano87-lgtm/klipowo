@@ -58,7 +58,9 @@ Submagic’s dollars match the pricing page read on 22 December 2026. Credit det
 | Pro | $39 | $23 ($276 / year) | 120 | 40 |
 | Business | $69 | $41 ($492 / year) | 300 | 100 |
 
-Submagic’s pricing page caps a file at 2, 5 or 30 minutes. A Magic Clips source goes to 3 hours. Paid plans export without a watermark. The free plan, per the help center updated 15 November 2026, gives 15 credits a month and a watermark. The help center says there are no refunds.
+Submagic’s pricing page caps a file at 2, 5 or 30 minutes. A Magic Clips source goes to 3 hours. Paid plans export without a watermark. The free plan, per the help center updated 29 December 2026, gives 15 credits every 30 days, and exporting a video requires a paid plan. The help center says there are no refunds.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Descript Hobbyist at $24 a month and Submagic Starter at $19 use different meters. Compare the export on your file.
 
@@ -98,7 +100,7 @@ If you are also considering a full desktop editor, our comparison of [Adobe Prem
 On 22 December 2026 Descript Hobbyist is $24 a month or $16 billed yearly. Submagic Starter is $19 a month, or $12 billed yearly. Those are different meters. Compare the export on your own file and the live pricing page.
 
 ### Can I export from Descript for free?
-The Free plan, on the captions page and in the help, exports at 720p with a watermark and includes 1 media hour a month. Free Submagic shows captions with a watermark.
+The Free plan, on the captions page and in the help, exports at 720p with a watermark and includes 1 media hour a month. Free Submagic lets you preview captions, but exporting a video requires a paid plan.
 
 ### Does Descript caption in Polish?
 Descript’s pricing page lists transcription in 25 languages, including Polish, and caption translation in 61 languages. A list is not a test of your voice. Test a minute of your own speech before you pay.

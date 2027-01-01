@@ -54,13 +54,15 @@ Submagic’s dollars match [Submagic pricing plans](/en/blog/submagic-pricing-pl
 | Pro | $39 | $23 ($276 / year) | 120 | 15 |
 | Business | $69 | $41 ($492 / year) | 300 | 37 |
 
-That page also lists 15, 40 and 100 captioned videos, caption-editor caps of 2, 5 and 30 minutes, and a Magic Clips source of up to 3 hours on every plan. Watermark-free export is paid. Publishing and silence removal start at Pro. A help article updated 15 November 2026 still calls Magic Clips an add-on. The 15 December pricing page puts the long-video counts inside the plans. Check the billing screen before you buy a second product.
+That page also lists 15, 40 and 100 captioned videos, caption-editor caps of 2, 5 and 30 minutes, and a Magic Clips source of up to 3 hours on every plan. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. Publishing and silence removal start at Pro. A help article updated 15 November 2026 still calls Magic Clips an add-on. The 15 December pricing page puts the long-video counts inside the plans. Check the billing screen before you buy a second product.
 
 ## What one credit buys
 
 A 60-minute episode is 60 Opus Clip credits, about $6 of Starter if you use the whole 150 minutes ($15 / 150 = $0.10 a minute). A 10-minute file is about $1. A three-hour file is 180 credits, past Starter, so it needs Pro.
 
-Submagic’s Magic Clips FAQ says 8 credits per long video, any length up to 3 hours, and export costs nothing. Fifteen free credits cover one run; export needs a paid plan. Other help pages disagree on whether those 15 credits renew monthly. That split is already in the pricing article.
+Submagic’s Magic Clips FAQ says 8 credits per long video, any length up to 3 hours, and export costs nothing. Fifteen free credits cover one run; export needs a paid plan. The free credits reset every 30 days.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 The 15 November credit article says “8 per clip” in the table and “each run processes a full long video” underneath. Five times 8 is 40, inside Starter’s 45. Fifteen times 8 is Pro’s 120. Thirty-seven times 8 is 296, inside Business’s 300. That fits 8 credits per run, not per generated short. I use that reading, then watch the balance after one real episode. On it, one episode up to 3 hours is $3.80 of monthly Starter ($19 / 5) or $2.40 of the yearly price ($12 / 5). A 10-minute file costs the same run. Opus Clip is cheap on short sources and expensive on long ones. Submagic, on this reading, is the reverse.
 
@@ -103,7 +105,7 @@ A 10-minute file is about $1 of Opus Clip Starter and about $3.80 of one Magic C
 Its help lists Polish as beta, with a warning on emojis and highlighted words. Test your own voice before you pay.
 
 ### Can I export Magic Clips for free?
-The FAQ says one free run, and export needs a paid plan. Opus Clip Free exports with a watermark, for 3 days.
+The free plan gives 15 credits every 30 days, enough for one Magic Clips run at 8 credits; exporting the video needs a paid plan. Opus Clip Free exports with a watermark, for 3 days.
 
 ### Is Submagic an Opus Clip alternative for captions only?
 For a short you already cut, yes, the caption editor is the closer tool. A full timeline is the CapCut comparison.

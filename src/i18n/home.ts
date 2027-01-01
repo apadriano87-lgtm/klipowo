@@ -52,7 +52,7 @@ const home = {
       },
       {
         title: 'Wiesz, za co płacisz',
-        text: 'Wypalony plik z napisami jest w planach płatnych. Konto próbne pozwala zobaczyć tekst i pobrać SRT. Cennik zmienia się u nich. My go nie ustalamy.',
+        text: 'Wypalony plik z napisami jest w planach płatnych. Darmowy plan pozwala zobaczyć tekst i pobrać SRT. Stan: 1.01.2027. Cennik zmienia się u nich. My go nie ustalamy.',
       },
     ],
     stepsKicker: 'Trzy kroki',
@@ -186,7 +186,7 @@ const home = {
       },
       {
         title: 'The paywall is obvious',
-        text: 'Exporting the finished captioned video sits on a paid plan. A free try lets you see the words and download an SRT. Their prices move. We don’t set them.',
+        text: 'Exporting the finished captioned video sits on a paid plan. The free plan lets you see the words and download an SRT. As of 1 Jan 2027. Their prices move. We don’t set them.',
       },
     ],
     stepsKicker: 'Three steps',

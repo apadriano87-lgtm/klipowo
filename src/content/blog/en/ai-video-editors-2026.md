@@ -36,7 +36,9 @@ A voice. A translated track or a read. The picture stays, the words change, the 
 
 On its December 2026 pages Submagic leans on the first job and adds pieces of the second, plus extras: captions in 118 languages, Magic Clips for a long file, b-roll, emoji, zoom, silence removal. They describe caption translation into 38 languages and voice dubbing into 29. It is not a full editor for many layers timed to a beat, and it is not a generator of a person from a photo. If your job is “someone talks, I fix the text and export vertical”, that shape fits. If the job is “I am cutting a music video”, you stay with CapCut. The comparison: [Submagic or CapCut](/en/blog/submagic-vs-capcut/).
 
-Prices read on 6 December 2026 are in [pricing](/en/blog/submagic-pricing-plans/). The link is an affiliate link. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-video-editors-2026) on one short recording and see whether the text is even readable. Export without a watermark is paid.
+Prices read on 6 December 2026 are in [pricing](/en/blog/submagic-pricing-plans/). The link is an affiliate link. [Open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-video-editors-2026) on one short recording and see whether the text is even readable. Exporting a video from Submagic requires a paid plan; paid exports have no watermark.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What I would not buy blind this season
 

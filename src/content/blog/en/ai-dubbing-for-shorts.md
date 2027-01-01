@@ -43,7 +43,9 @@ I also stay when the film is short. Twenty seconds can be said a second time. An
 5. Label the voice if it is synthetic and the platform asks. On our examples we say so in plain words.
 6. Play it on a phone with the sound off. The caption has to carry the sentence alone.
 
-For the caption after the track I [upload the file to Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-dubbing-for-shorts). The link is an affiliate link. I am not telling you to dub if a caption is enough. Export without a watermark is paid. [Pricing](/en/blog/submagic-pricing-plans/).
+For the caption after the track I [upload the file to Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-dubbing-for-shorts). The link is an affiliate link. I am not telling you to dub if a caption is enough. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. [Pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What not to promise
 

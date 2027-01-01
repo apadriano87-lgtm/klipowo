@@ -43,7 +43,9 @@ Zostaję też, gdy film jest krótki. Dwadzieścia sekund da się powiedzieć dr
 5. Oznacz głos, jeśli jest syntetyczny i platforma o to prosi. Na naszych przykładach robimy to wprost.
 6. Odtwórz na telefonie bez dźwięku. Napis ma nieść zdanie sam.
 
-Do kroku z napisem po ścieżce [wgrywam plik do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-dubbing-ai-do-shortow). Link jest partnerski. Nie każę dubbingować, jeśli wystarczy napis. Eksport bez znaku wodnego jest płatny. [Cena](/blog/submagic-cena/).
+Do kroku z napisem po ścieżce [wgrywam plik do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-dubbing-ai-do-shortow). Link jest partnerski. Nie każę dubbingować, jeśli wystarczy napis. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. [Cena](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Krótki przykład zamiast obietnicy języków
 

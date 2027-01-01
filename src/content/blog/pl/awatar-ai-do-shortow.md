@@ -42,7 +42,9 @@ Piszesz skrypt tak, jakbyś miał go powiedzieć przy oknie. Krótkie zdania. Je
 
 Generujesz postać i eksportujesz plik. Nie poprawiasz napisu wewnątrz generatora, jeśli ten napis jest tylko dekoracją na podglądzie. Prawdziwy napis dokładasz w narzędziu od transkryptu, na gotowym pliku, i czytasz go na głos.
 
-Do tego kroku [wgrywam plik do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-awatar-ai-do-shortow). Ich robota, opisana w grudniu 2026, to napis za głosem, nie składanie twarzy. Link jest partnerski. Eksport bez znaku wodnego jest płatny. [Cena](/blog/submagic-cena/).
+Do tego kroku [wgrywam plik do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-awatar-ai-do-shortow). Ich robota, opisana w grudniu 2026, to napis za głosem, nie składanie twarzy. Link jest partnerski. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. [Cena](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Na końcu podgląd na telefonie, dźwięk wyłączony. Jak nie wiesz, o czym film, skrypt był za gęsty albo napis za mały. Wracasz do zdania, nie do kolejnego awatara z katalogu.
 

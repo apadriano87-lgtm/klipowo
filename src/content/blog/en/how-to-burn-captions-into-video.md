@@ -45,9 +45,11 @@ Typical steps:
 4. Place the lines away from the bottom and side UI.
 5. Export MP4. The new file is the burned-in version; your original stays untouched if you export a copy.
 
-Submagic works this way in the browser. According to its site on 6 Dec 2026, it supports 118 languages, times captions word by word, and lets you edit any word. The free plan needs no credit card and adds a watermark on export. Paid plans start at USD 19 a month, or USD 12 a month billed yearly. Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans). Reviews and the no-refund policy: [Submagic review](/en/blog/submagic-review-2026).
+Submagic works this way in the browser. According to its site on 6 Dec 2026, it supports 118 languages, times captions word by word, and lets you edit any word. The free plan needs no credit card and lets you preview captions, but exporting the video requires a paid plan. Paid plans start at USD 19 a month, or USD 12 a month billed yearly. Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans). Reviews and the no-refund policy: [Submagic review](/en/blog/submagic-review-2026).
 
-[Burn captions on one test clip with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-burn-captions-into-video). Because of the watermark, don't treat a free export as the file you post.
+*As of 1 Jan 2027 (Submagic plan information).*
+
+[Preview captions on one test clip with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-burn-captions-into-video). The free plan lets you preview the result, but you need a paid plan to export the captioned video.
 
 CapCut, Canva, VN and similar editors also burn captions when you export after adding auto captions or text layers. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions) and, for phone-specific steps, [how to add captions to a video on iPhone](/en/blog/how-to-add-captions-to-a-video-on-iphone). If you are choosing which paid app to buy for Reels and TikTok, use [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). A head-to-head of two caption tools: [Submagic vs Captions](/en/blog/submagic-vs-captions/).
 

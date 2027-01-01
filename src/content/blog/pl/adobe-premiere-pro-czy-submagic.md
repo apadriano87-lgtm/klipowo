@@ -51,7 +51,7 @@ Linki do Submagic są linkami partnerskimi. Adobe nic nam nie płaci. To porówn
 | Limity | Brak ustalonego limitu Speech to Text przy uczciwym i rozsądnym użyciu we własnych projektach indywidualnych subskrybentów | 15, 40 lub 100 filmów z napisami miesięcznie, zależnie od planu |
 | Praca offline | Speech to Text działa offline po zainstalowaniu pakietu językowego | Narzędzie online, do którego wgrywasz MP4 lub MOV |
 
-Ceny i funkcje z 1 stycznia 2027, z amerykańskiej strony planów Adobe i oficjalnych stron Submagic. Podatki i kraj mogą zmienić ostateczną kwotę. Polska strona Adobe pokazywała tego dnia Premiere dla osób indywidualnych za 26,86 EUR miesięcznie z VAT, w planie rocznym płatnym co miesiąc.
+*Stan: 1.01.2027.* Ceny i funkcje z 1 stycznia 2027, z amerykańskiej strony planów Adobe i oficjalnych stron Submagic. Podatki i kraj mogą zmienić ostateczną kwotę. Polska strona Adobe pokazywała tego dnia Premiere dla osób indywidualnych za 26,86 EUR miesięcznie z VAT, w planie rocznym płatnym co miesiąc.
 
 ## Ceny i plany w styczniu 2027
 

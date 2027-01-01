@@ -89,7 +89,9 @@ Gdy źródło już ma 30 sekund mówienia, klipowanie nic nie wnosi. Wtedy wraca
 
 ## Kiedy zostajesz przy Submagic
 
-Zostajesz, gdy ktoś mówi do kamery, napis ma iść za głosem, poprawiasz imię w edytorze i eksportujesz pion na kilka platform. [Wypróbuj go](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-alternatywa-dla-submagic) na klipie, który wrzucisz. Czysty eksport jest płatny. Plan darmowy, według pomocy, daje znak wodny. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+Zostajesz, gdy ktoś mówi do kamery, napis ma iść za głosem, poprawiasz imię w edytorze i eksportujesz pion na kilka platform. [Wypróbuj go](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-alternatywa-dla-submagic) na klipie, który wrzucisz. Czysty eksport jest płatny. Plan darmowy, według pomocy, pozwala wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Nie zostajesz, gdy potrzebujesz osi czasu wielu ujęć, montażu z transkryptu godzinnego nagrania albo darmowego eksportu bez znaku wodnego przy jednym filmie w miesiącu. Wtedy zamiennik jest konkretny, nie „jakaś inna aplikacja AI”.
 
@@ -117,7 +119,7 @@ Przy pełnym montażu często tak. Przy samym napisie słowo po słowie to inne 
 21 grudnia 2026 VEED Creator kosztuje 22 € miesięcznie albo 11 € przy roku, Submagic Starter 19 USD albo 12 USD przy roku. To różne waluty i różne liczniki. Sprawdź żywy cennik i eksport na swoim pliku.
 
 ### Czy da się obejść Submagic za darmo?
-Tak, gdy napisy platformy albo darmowy edytor dają tekst, który wrzucisz. Darmowy Submagic pokazuje napisy ze znakiem wodnym. To test jakości, nie gotowa publikacja.
+Tak, gdy napisy platformy albo darmowy edytor dają tekst, który wrzucisz. Darmowy Submagic pozwala obejrzeć podgląd napisów, ale eksport filmu wymaga płatnego planu. To test jakości, nie gotowa publikacja.
 
 ### Czy link do Submagic zmienia cenę?
 Nie. Zakup przez ten link może dać nam prowizję. Pozostałe narzędzia z tej strony nic nam nie płacą.

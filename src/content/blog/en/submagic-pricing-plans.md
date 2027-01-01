@@ -24,6 +24,8 @@ Submagic's pricing looks simple until you notice the page shows yearly prices by
 | Business | $69 | $492 | $41 | 300 |
 | Custom | by quote | | | |
 
+*As of 1 Jan 2027 (Submagic plan information).*
+
 The pricing page opens on yearly billing, so the higher struck-through numbers next to each plan are the monthly-billing prices. The help center says you can save up to 41% by going yearly. EU customers may see euro amounts per the terms, and independent trackers read €12, €23 and €41 per month on yearly billing in France, so the final charge can differ from the dollar price.
 
 ## What each plan includes
@@ -43,7 +45,7 @@ All plans run on a monthly credit pool. Per the help center:
 - uploading a video costs **3 credits**,
 - AI captions themselves are free,
 - each extra AI feature costs **1 to 3 credits**,
-- Magic Clips and an Iris edit cost **8 credits** each,
+- Magic Clips costs **8 credits**, and an Iris edit costs **20 credits** per started 3 minutes,
 - you can top up credits without changing plan.
 
 So 45 credits is roughly 15 captioned videos, 120 is about 40 and 300 is about 100 (the company gives these in its plan descriptions). With more extras per video you get fewer videos.
@@ -62,7 +64,7 @@ These are rough and assume you use the whole allowance. If you post 8 videos a m
 
 ## Is Submagic free?
 
-There is a free plan. Per the help center article on the free plan (updated 15 Nov 2026, checked 25 Dec 2026) it needs no credit card, includes 15 credits a month (about 5 captioned uploads) and puts a Submagic watermark on exports. Unused credits do not roll over. The pricing page on 25 Dec 2026 also says no credit card is required to start. It is enough to test captions on one clip. It is not a substitute for a paid export if you need a file without a watermark.
+There is a free plan. Per the help center article on the free plan (updated 29 Dec 2026, checked 1 Jan 2027) it needs no credit card and includes 15 credits that reset every 30 days. A captioned upload costs 3 credits, so that covers up to 5 captioned uploads if you use no extra AI features. Every free account also gets one free Iris edit. You can upload and edit videos, but exporting a video requires a paid plan. The one exception is a free account with referral credits, which can export. Paid plans export without a watermark. Unused credits do not roll over. The pricing page on 1 Jan 2027 also says no credit card is required to start. It is enough to test captions on one clip before you pay.
 
 ## The no-refund rule
 
@@ -84,7 +86,7 @@ CapCut Pro costs USD 19.99 per month or USD 179.99 per year per its pricing page
 - **Weekly publishing, Pro caption styles, Brand Kit, publishing tools:** Pro.
 - **Teams, clients, long videos, API:** Business.
 
-Test before deciding: [create a free Submagic account](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-pricing-plans) and upload one clip. Free exports are watermarked, so it's a quality check only.
+Test before deciding: [create a free Submagic account](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-pricing-plans) and upload one clip. The free plan does not allow video exports, so it's a quality check only.
 
 ## Before you spend anything
 
@@ -96,10 +98,10 @@ The first seconds decide results with any tool. Our free [50 hooks for short vid
 Monthly billing: $19, $39 and $69 (Starter, Pro, Business). Yearly billing: $12, $23 and $41 per month, charged upfront as $144, $276 and $492.
 
 ### Is Submagic free?
-There is a free plan: no card, 15 credits a month per the help center (15 Nov 2026), watermark on exports. Paid plans remove the watermark.
+There is a free plan: no card, 15 credits every 30 days per the help center (29 Dec 2026), and no video export. Paid plans export videos without a watermark.
 
 ### Is there a free plan?
-Yes, per the help center: no card, 15 credits a month, watermark on exports.
+Yes, per the help center: no card, 15 credits every 30 days; exporting a video requires a paid plan.
 
 ### Is the price per person?
 Yes, the prices on the page are per team member.

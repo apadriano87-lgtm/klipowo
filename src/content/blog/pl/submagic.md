@@ -67,7 +67,9 @@ Cennik submagic.co/pricing, odczytany 25.12.2026, pokazuje ceny w dolarach za cz
 
 Na tej samej stronie: Starter obejmuje filmy do 2 minut i eksport 1080p, Pro do 5 minut i 2K, Business do 30 minut i 4K 60 FPS. Kredyty, limity i wyliczenie kosztu jednego filmu są w tekście [Submagic cena](/blog/submagic-cena/). Kwoty mogą się zmienić, a klienci z UE mogą zobaczyć euro, więc przed zakupem sprawdź żywy cennik.
 
-Plan darmowy: centrum pomocy (aktualizacja 15.11.2026) pisze o 15 kredytach miesięcznie, około 5 filmach z napisami, bez karty i ze znakiem wodnym na eksporcie. Polska strona generatora napisów (25.12.2026) dodaje, że plik SRT da się pobrać na darmowym koncie, a eksport filmu z wtopionymi napisami jest na planie płatnym. Te dwa opisy uzupełniają się, ale przy rejestracji i tak sprawdź, co widzisz na koncie.
+Plan darmowy: centrum pomocy (aktualizacja 29.12.2026) pisze o 15 kredytach odnawianych co 30 dni, czyli maksymalnie 5 filmach z napisami, bez karty. Możesz wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu, chyba że konto ma kredyty za polecenia. Strona generatora napisów (1.01.2027) dodaje, że plik SRT da się pobrać na darmowym koncie. Płatne plany eksportują bez znaku wodnego.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Centrum pomocy mówi, że Submagic nie oferuje zwrotów za usługę. Konsumenci w UE mogą mieć ustawowe prawo odstąpienia; zasady sprawdź w regulaminie przed płatnością.
 
@@ -78,7 +80,7 @@ Centrum pomocy mówi, że Submagic nie oferuje zwrotów za usługę. Konsumenci 
 3. Przeczytaj napisy i policz poprawki. Obejrzyj podgląd w pionie.
 4. Dopiero potem wybierz plan. Jeśli płacisz, zacznij od miesiąca, nie od roku.
 
-[Otwórz Submagic i sprawdź napisy na swoim klipie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic). Link jest partnerski. Darmowy eksport ma znak wodny albo, według strony generatora, wtopiony film wychodzi dopiero na planie płatnym. W obu opisach to test jakości, nie gotowy plik do publikacji bez sprawdzenia.
+[Otwórz Submagic i sprawdź napisy na swoim klipie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic). Link jest partnerski. Plan darmowy nie pozwala wyeksportować filmu; eksport wymaga płatnego planu. To test jakości napisów, a nie sposób na pobranie gotowego filmu.
 
 ## Co czytać dalej
 
@@ -101,7 +103,7 @@ Tak. Centrum pomocy (15.11.2026) wymienia Polish na liście języków napisów, 
 Według cennika z 25.12.2026: 19, 39 i 69 USD miesięcznie albo 12, 23 i 41 USD miesięcznie przy płatności rocznej (Starter, Pro, Business), za członka zespołu. Szczegóły: [Submagic cena](/blog/submagic-cena/).
 
 ### Czy Submagic jest za darmo?
-Jest plan darmowy bez karty. Pomoc opisuje znak wodny na eksporcie. Pełne warunki są w cenniku i w pomocy; nie zakładaj, że darmowy eksport nadaje się do publikacji.
+Jest plan darmowy bez karty. Według pomocy możesz w nim wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu. Pełne warunki są w cenniku i w pomocy.
 
 ### Gdzie są opinie o Submagic?
 W osobnym tekście: [Submagic opinie 2026](/blog/submagic-opinie/). Tam są plusy, minusy i źródła z datami.

@@ -42,7 +42,9 @@ Nie obiecuję rytmu „jeden film dziennie i wzrost”. Obiecuję tydzień, któ
 
 Dzień pierwszy: wypisujesz pięć zdań, każde da się powiedzieć w trzech sekundach. Dzień drugi: do każdego zdania dokładasz jedno ujęcie, własne albo z biblioteki. Dzień trzeci: nagrywasz głos albo zostajesz przy samym napisie, jeśli zdanie jest kompletne bez mowy. Dzień czwarty: napisy, korekta liczb, podgląd na telefonie. Dzień piąty: publikujesz dwa, nie pięć. Trzy zostają, jeśli któreś ujęcie było słabe. Lepiej dwa domknięte niż pięć urwanych.
 
-Narzędzie do napisów wchodzi w dzień czwarty, nie zamiast dnia pierwszego. [Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kanal-bez-twarzy-z-napisami) opisuje w grudniu 2026 napis za głosem i b-roll do mówionego materiału. Przy filmie bez głosu i tak wpisujesz tekst sam. Link jest partnerski. Eksport bez znaku wodnego jest płatny. [Cena](/blog/submagic-cena/).
+Narzędzie do napisów wchodzi w dzień czwarty, nie zamiast dnia pierwszego. [Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-kanal-bez-twarzy-z-napisami) opisuje w grudniu 2026 napis za głosem i b-roll do mówionego materiału. Przy filmie bez głosu i tak wpisujesz tekst sam. Link jest partnerski. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. [Cena](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Muzyka, głos i prawo, zanim klikniesz publikuj
 

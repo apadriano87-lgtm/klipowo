@@ -57,7 +57,9 @@ Do krótkich filmów w social mediach zwykle chcesz, żeby polski tekst był w o
 
 Narzędzia do napisów AI często mają opcję tłumaczenia w tym samym projekcie. Submagic na swojej polskiej stronie (stan na 6.12.2026) pisze, że transkrybuje 118 języków i tłumaczy napisy na 38, a opcjonalny dubbing głosu obejmuje 29 języków. To deklaracje producenta, nie mój pomiar. Polski jest na liście języków transkrypcji. Dokładny zakres tłumaczenia sprawdź w interfejsie przy swoim filmie, bo listy bywają aktualizowane.
 
-Praktycznie: wgrywasz angielskie nagranie, dostajesz transkrypcję, tłumaczysz napisy na polski, poprawiasz najdłuższe linie i eksportujesz pionowy plik. Plan darmowy Submagic, według pomocy, daje kilka testowych filmów ze znakiem wodnym, bez karty. Szczegóły cen i kredytów: [Submagic cena](/blog/submagic-cena). Uczciwe minusy, w tym brak zwrotów: [Submagic opinie](/blog/submagic-opinie).
+Praktycznie: wgrywasz angielskie nagranie, dostajesz transkrypcję, tłumaczysz napisy na polski, poprawiasz najdłuższe linie i eksportujesz pionowy plik. Plan darmowy Submagic, według pomocy, daje 15 kredytów odnawianych co 30 dni, bez karty; eksport filmu wymaga płatnego planu. Szczegóły cen i kredytów: [Submagic cena](/blog/submagic-cena). Uczciwe minusy, w tym brak zwrotów: [Submagic opinie](/blog/submagic-opinie).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 [Wypróbuj tłumaczenie na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-przetlumaczyc-napisy-z-angielskiego-na-polski) na jednym, krótkim klipie. Porównaj polski tekst z angielskim dźwiękiem zanim cokolwiek opublikujesz. Link jest partnerski.
 

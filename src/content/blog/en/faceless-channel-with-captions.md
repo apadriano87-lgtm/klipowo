@@ -42,7 +42,9 @@ I am not promising a rhythm of “one film a day and growth”. I am promising a
 
 Day one: you write five sentences, each sayable in three seconds. Day two: you attach one picture to each, your own or from a library. Day three: you record a voice, or you stay with the caption alone if the sentence is complete without speech. Day four: captions, numbers checked, a preview on a phone. Day five: you post two, not five. Three stay back if a picture was weak. Two finished films beat five chopped ones.
 
-The captions tool arrives on day four, not instead of day one. [Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-faceless-channel-with-captions) describes, in December 2026, a caption that follows a voice and b-roll for spoken material. On a film with no voice you still type the text yourself. The link is an affiliate link. Export without a watermark is paid. [Pricing](/en/blog/submagic-pricing-plans/).
+The captions tool arrives on day four, not instead of day one. [Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-faceless-channel-with-captions) describes, in December 2026, a caption that follows a voice and b-roll for spoken material. On a film with no voice you still type the text yourself. The link is an affiliate link. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. [Pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## What this format does not settle
 

@@ -55,10 +55,12 @@ Co daje:
 Co możesz wybrać:
 
 - **CapCut** (telefon, przeglądarka, komputer). Polski interfejs jest, ale CapCut nie publikuje oficjalnej listy języków napisów, a część funkcji napisów może wymagać planu Pro, więc zrób próbny eksport. Plan Pro kosztuje według strony CapCut USD 19,99 miesięcznie lub 179,99 rocznie (ceny orientacyjne, zależą od regionu).
-- **Submagic.** Strona producenta podaje obsługę 118 języków, polski jest na liście. Animowane napisy słowo po słowie, emoji, szablony stylów i poprawianie słów w edytorze. Wersja darmowa daje kilka filmów próbnych ze znakiem wodnym, płatne plany zdejmują znak wodny. Czym jest narzędzie: [Submagic](/blog/submagic/). Szczegóły: [cennik Submagic](/blog/submagic-cena/). Uczciwa ocena z minusami: [opinie o Submagic](/blog/submagic-opinie/).
+- **Submagic.** Strona producenta podaje obsługę 118 języków, polski jest na liście. Animowane napisy słowo po słowie, emoji, szablony stylów i poprawianie słów w edytorze. Wersja darmowa daje 15 kredytów odnawianych co 30 dni i nie pozwala eksportować filmów; płatne plany pozwalają eksportować bez znaku wodnego. Czym jest narzędzie: [Submagic](/blog/submagic/). Szczegóły: [cennik Submagic](/blog/submagic-cena/). Uczciwa ocena z minusami: [opinie o Submagic](/blog/submagic-opinie/).
 - **Aplikacje mobilne z napisami AI**, np. VN czy Captions Bro (według opisów producentów eksport bez znaku wodnego), opisane w tekście o [darmowych alternatywach CapCuta](/blog/darmowa-alternatywa-capcut-napisy/).
 
-Jeśli chcesz zobaczyć, jak wyglądają napisy po polsku na Twoim własnym nagraniu, [spróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-rolek-po-polsku). To tylko test, bo darmowe eksporty mają znak wodny.
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
+Jeśli chcesz zobaczyć, jak wyglądają napisy po polsku na Twoim własnym nagraniu, [spróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-napisy-do-rolek-po-polsku). To tylko test, bo eksport filmu wymaga płatnego planu.
 
 Gdy już wiesz, że napis ma być w kadrze, i porównujesz, za co zapłacić, osobny tekst zestawia aplikacje pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/). Starcie z edytorem w przeglądarce: [VEED czy Submagic](/blog/veed-czy-submagic/). Gdy źródło jest długim nagraniem, a nie jedną Rolką z telefonu: [Submagic czy Vizard](/blog/submagic-czy-vizard/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/). Tu zostaje instrukcja: jak dodać napis.
 

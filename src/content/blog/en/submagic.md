@@ -65,13 +65,15 @@ The pricing page at submagic.co/pricing, read on 25 Dec 2026, lists USD prices p
 
 On the same page: Starter covers videos up to 2 minutes and 1080p export, Pro up to 5 minutes and 2K, Business up to 30 minutes and 4K at 60 FPS. Credits, limits and cost per video are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). Prices can change, and EU customers may see euro amounts, so check the live pricing page before you buy.
 
-Free plan: the help center (updated 15 Nov 2026) describes 15 credits a month, about 5 captioned uploads, no credit card, and a Submagic watermark on exports. The caption product page on 25 Dec 2026 adds that a free account can download an SRT file, while burned-in video export sits on a paid plan. Those two descriptions can both be true; check what your account actually allows.
+Free plan: the help center (updated 29 Dec 2026) describes 15 credits every 30 days, up to 5 captioned uploads, and no credit card. You can upload and edit videos, but exporting a video requires a paid plan, unless the account has referral credits. The caption product page on 1 Jan 2027 adds that a free account can download an SRT file. Paid plans export without a watermark.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 The help center says Submagic does not offer refunds for the software. EU consumers may have a statutory withdrawal right; read the terms before you pay.
 
 ## Is Submagic free?
 
-There is a free plan, and the pricing page on 25 Dec 2026 says no credit card is required. The help center says free exports carry a watermark. Treat the free plan as a test of caption quality, not as a finished file for a channel. The longer answer, with credits and the no-refund rule, is on [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
+There is a free plan, and the pricing page on 25 Dec 2026 says no credit card is required. The help center says exporting a video requires a paid plan. Treat the free plan as a test of caption quality, not as a finished file for a channel. The longer answer, with credits and the no-refund rule, is on [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
 
 ## How to test it on your own clip
 
@@ -80,7 +82,7 @@ There is a free plan, and the pricing page on 25 Dec 2026 says no credit card is
 3. Read the captions and count the fixes. Watch the preview in vertical.
 4. Only then pick a plan. If you pay, start monthly, not yearly.
 
-[Open Submagic and check captions on your own clip](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-en-submagic). The link is an affiliate link. Free exports are watermarked according to the help center, so this is a quality check, not a publish-ready file.
+[Open Submagic and check captions on your own clip](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-en-submagic). The link is an affiliate link. According to the help center, the free plan does not allow video exports, so this is a quality check, not a publish-ready file.
 
 ## What to read next
 
@@ -103,7 +105,7 @@ People who publish short videos regularly and want styled captions without placi
 Per the pricing page on 25 Dec 2026: $19, $39 and $69 a month, or $12, $23 and $41 a month billed yearly (Starter, Pro, Business), per team member. Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/).
 
 ### Is Submagic free?
-There is a free plan with no card. The help center describes a watermark on exports. Do not assume a free export is ready to publish.
+There is a free plan with no card. The help center says you can upload and edit videos on it, but exporting a video requires a paid plan.
 
 ### Where is the Submagic review?
 On a separate page: [Submagic review 2026](/en/blog/submagic-review-2026/). That is where the pluses, minuses and dated sources sit.
