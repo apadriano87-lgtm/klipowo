@@ -53,9 +53,11 @@ For TikTok, Reels and Shorts, burned-in captions are the reliable choice: they'r
 
 You can transcribe in one place and translate the SRT in another, or use a tool that does both in one project. Submagic's site, checked on 6 Dec 2026, says it transcribes 118 languages and translates captions into 38, with optional AI voice dubbing in 29 languages. Those figures are the company's claims, not an independent test. Check the language lists in the product when you upload your file, because they change.
 
-The free plan, per Submagic's help center, needs no credit card and watermarks exports. Pricing and credits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans). Downsides, including the no-refund rule, are in the [Submagic review](/en/blog/submagic-review-2026).
+The free plan, per Submagic's help center, needs no credit card and lets you preview captions, but exporting a video requires a paid plan. Pricing and credits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans). Downsides, including the no-refund rule, are in the [Submagic review](/en/blog/submagic-review-2026).
 
-[Try a translated export on Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-translate-captions-on-tiktok) with one short clip, then compare the new captions against the original audio before you post. The link is an affiliate link.
+*As of 1 Jan 2027 (Submagic plan information).*
+
+[Try translated captions on Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-translate-captions-on-tiktok) with one short clip, then compare the new captions against the original audio before you post. The link is an affiliate link.
 
 If translation is the reason you would pay, compare a browser editor with a shorts tool: [VEED vs Submagic](/en/blog/veed-vs-submagic/). Other replacements, when Submagic does not fit the job: [Submagic alternatives](/en/blog/submagic-alternatives/).
 

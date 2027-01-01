@@ -57,7 +57,9 @@ Submagic’s dollars match the pricing page read on 21 December 2026. Credit det
 | Pro | $39 | $23 ($276 / year) | 120 | 40 |
 | Business | $69 | $41 ($492 / year) | 300 | 100 |
 
-Submagic’s pricing page caps a file at 2, 5 or 30 minutes, depending on the plan. A Magic Clips source goes to 3 hours. The free plan, per the help center, adds a watermark. The help center says there are no refunds. The free run comes first.
+Submagic’s pricing page caps a file at 2, 5 or 30 minutes, depending on the plan. A Magic Clips source goes to 3 hours. The free plan, per the help center, lets you upload and edit videos, but exporting a video requires a paid plan. The help center says there are no refunds. The free run comes first.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 VEED Creator at €22 and Submagic Starter at $19 are not a comparison of one currency or one meter. VEED sells a seat and subtitle hours. Submagic sells credits and a count of films. Compare the export on your file.
 
@@ -93,7 +95,7 @@ Another browser editor, with captions and an SRT file, as of 30.12.2026: [Kapwin
 On 21 December 2026 VEED Creator is €22 a month or €11 billed yearly. Submagic Starter is $19 a month, or $12 billed yearly. Those are different currencies and different meters. Compare the export on your own file and the live pricing page.
 
 ### Can I export from VEED for free?
-The Free plan gives unlimited exports with a watermark and 10 minutes of captions a month. Free Submagic shows captions with a watermark.
+The Free plan gives unlimited exports with a watermark and 10 minutes of captions a month. Free Submagic lets you preview captions, but exporting a video requires a paid plan.
 
 ### Does VEED caption in Polish?
 VEED sells auto subtitles and translation. I check language lists in the product on my own file, because a pricing page is not a test of a Polish voice. Test a minute of your own speech before you pay.

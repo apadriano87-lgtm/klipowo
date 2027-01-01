@@ -53,7 +53,9 @@ A simple sequence:
 3. Fix the words and keep the text away from the bottom of the frame, where Facebook shows the name, caption and reactions.
 4. Export a vertical 9:16 file and upload it as a Reel.
 
-CapCut, Instagram's Edits app and other editors are compared in [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions). If you want a consistent caption style across platforms, a captions-first tool such as Submagic is built for that. Its site, checked on 6 Dec 2026, lists 118 languages and animated word-by-word captions. The free plan watermarks exports; paid plans are in [Submagic pricing plans](/en/blog/submagic-pricing-plans).
+CapCut, Instagram's Edits app and other editors are compared in [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions). If you want a consistent caption style across platforms, a captions-first tool such as Submagic is built for that. Its site, checked on 6 Dec 2026, lists 118 languages and animated word-by-word captions. The free plan does not allow video exports; paid plans are in [Submagic pricing plans](/en/blog/submagic-pricing-plans).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 [Try Submagic on the free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-captions-to-facebook-reels) with one short Reel. It's a quality check, not a finished deliverable.
 

@@ -45,7 +45,9 @@ This is the part missing from promotional material:
 
 ## What it costs
 
-Per member, per the pricing page re-checked on 25 Dec 2026: Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The help center article on the free plan (updated 15 Nov 2026) describes 15 credits a month and a watermark on exports.
+Per member, per the pricing page re-checked on 25 Dec 2026: Starter USD 19 monthly or USD 144 yearly, Pro USD 39 monthly or USD 276 yearly, Business USD 69 monthly or USD 492 yearly. Details, credits and limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The help center article on the free plan (updated 29 Dec 2026) describes 15 credits every 30 days; exporting a video requires a paid plan.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## Who Submagic suits
 
@@ -75,7 +77,7 @@ The homepage carries a long list of five-star quotes from Trustpilot, G2 and Goo
 3. Count how many words you have to fix and check the preview.
 4. Only then pick a plan. If you pay, begin with monthly.
 
-You can [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-review-2026). Free exports are watermarked, so it's a test before you decide.
+You can [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-review-2026). The free plan does not allow video exports, so it's a test before you decide.
 
 If you're still comparing, read our [captions for TikTok guide](/en/blog/tiktok-auto-captions-not-working/), the [CapCut comparison](/en/blog/capcut-alternative-for-captions/), [Submagic vs Captions](/en/blog/submagic-vs-captions/), [VEED vs Submagic](/en/blog/veed-vs-submagic/), [Submagic alternatives](/en/blog/submagic-alternatives/), and [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). To start making short videos, grab our free [50 hooks (PDF)](/en/50-hooks.pdf) and visit the [Klipowo homepage](/en/).
 
@@ -91,7 +93,7 @@ Yes, the site lists 118 languages, including Polish, Spanish, German and many mo
 Per the help center, no refunds. EU consumers may have statutory withdrawal rights that the terms mention, but check the current terms before you buy.
 
 ### Is there a free plan?
-Yes, no card needed, with a Submagic watermark on exports. Help pages describe the credits slightly differently.
+Yes, no card needed. It includes 15 credits that reset every 30 days; exporting a video requires a paid plan.
 
 ### Is this review independent?
 Not entirely: I'm an affiliate. That's why I list sources, dates and downsides. Verify anything important at the source.

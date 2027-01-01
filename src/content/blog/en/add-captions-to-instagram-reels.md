@@ -55,10 +55,12 @@ What you gain:
 Options to consider:
 
 - **CapCut** works on phone, web and desktop. It doesn't publish an official list of caption languages, and some caption features may need the Pro plan (USD 19.99 per month or USD 179.99 per year, indicative, as shown on CapCut's pricing page on 6 Dec 2026), so test an export first.
-- **Submagic.** Its site lists 118 languages and animated word-by-word captions with templates. The free plan adds a watermark; paid plans start at USD 19 per month (USD 12 per month billed yearly). What the tool is: [Submagic](/en/blog/submagic/). Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/) and an honest look with the downsides in the [Submagic review](/en/blog/submagic-review-2026/).
+- **Submagic.** Its site lists 118 languages and animated word-by-word captions with templates. The free plan lets you upload and edit videos but not export them; paid plans start at USD 19 per month (USD 12 per month billed yearly). What the tool is: [Submagic](/en/blog/submagic/). Details: [Submagic pricing plans](/en/blog/submagic-pricing-plans/) and an honest look with the downsides in the [Submagic review](/en/blog/submagic-review-2026/).
 - **Mobile editors** like VN or Captions Bro, which according to their own descriptions export without a watermark. See [CapCut alternative for captions](/en/blog/capcut-alternative-for-captions/).
 
-If you want to try it on your own clip, [start with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-captions-to-instagram-reels). Free exports are watermarked, so it's a quality check rather than a finished post.
+*As of 1 Jan 2027 (Submagic plan information).*
+
+If you want to try it on your own clip, [start with Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-add-captions-to-instagram-reels). The free plan does not allow video exports, so it's a quality check rather than a finished post.
 
 When you already know the caption has to sit in the frame, and you are comparing what to pay for, a separate piece lines up the apps for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/). The browser-editor head-to-head: [VEED vs Submagic](/en/blog/veed-vs-submagic/). The replacement map: [Submagic alternatives](/en/blog/submagic-alternatives/). This page stays the how-to.
 

@@ -62,7 +62,9 @@ CapCut's pricing page on 6 Dec 2026 listed Pro at USD 19.99 a month or USD 179.9
 
 CapCut is the right place if you already edit there and the auto-caption feature works on your plan. It's a weaker fit if you mainly want repeatable, word-by-word caption styles, or if auto captions are blocked on your account.
 
-Submagic is a browser tool aimed at that captions job. Its site, checked on 6 Dec 2026, lists 118 languages, animated styles and word-level editing. The free plan watermarks exports and needs no card. Paid plans are USD 19, 39 and 69 a month, or USD 12, 23 and 41 a month billed yearly, per member. Full numbers: [Submagic pricing plans](/en/blog/submagic-pricing-plans). A comparison of the two products: the existing [Submagic vs CapCut](/en/blog/submagic-vs-capcut) post. Reviews, including the no-refund policy: [Submagic review](/en/blog/submagic-review-2026).
+Submagic is a browser tool aimed at that captions job. Its site, checked on 6 Dec 2026, lists 118 languages, animated styles and word-level editing. The free plan needs no card, but exporting a video requires a paid plan. Paid plans are USD 19, 39 and 69 a month, or USD 12, 23 and 41 a month billed yearly, per member. Full numbers: [Submagic pricing plans](/en/blog/submagic-pricing-plans). A comparison of the two products: the existing [Submagic vs CapCut](/en/blog/submagic-vs-capcut) post. Reviews, including the no-refund policy: [Submagic review](/en/blog/submagic-review-2026).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 [Upload one clip to Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-captions-in-capcut-without-pro) and see how many lines you have to fix. Because Submagic does not offer subscription refunds, according to its help center, don't start with a yearly plan.
 

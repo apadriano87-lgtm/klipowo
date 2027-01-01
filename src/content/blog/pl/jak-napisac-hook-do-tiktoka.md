@@ -84,7 +84,9 @@ Nie wklejam też cudzego hooka z czyjegoś filmu, nawet „trochę zmienionego�
 
 I nie obiecuję w pierwszej linijce wyniku, którego nie mam. „Ten sposób dał mi sto tysięcy” jest albo prawdą, którą potrafisz pokazać, albo zdaniem, którego tu nie uczysz się ode mnie, bo ja takich liczb nie podaję.
 
-Napisanie hooka nie wymaga płatnego narzędzia. Narzędzie przydaje się potem, gdy zdanie ma się znaleźć na obrazie słowo po słowie. Do tego [otwieram Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-napisac-hook-do-tiktoka) na własnym nagraniu i czytam, czy pierwsza linijka przeżyła transkrypcję. Eksport bez znaku wodnego jest płatny.
+Napisanie hooka nie wymaga płatnego narzędzia. Narzędzie przydaje się potem, gdy zdanie ma się znaleźć na obrazie słowo po słowie. Do tego [otwieram Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-napisac-hook-do-tiktoka) na własnym nagraniu i czytam, czy pierwsza linijka przeżyła transkrypcję. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 <p class="sources">Bez zewnętrznej statystyki „skuteczności hooków”. Trzy sekundy biorę jako praktyczną długość pierwszego zdania, nie jako wynik badania. Lista pięciu układów jest na tym samym blogu, osobno, żeby nie dublować przykładów.</p>
 

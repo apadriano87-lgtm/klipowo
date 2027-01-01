@@ -50,7 +50,7 @@ The Submagic links are affiliate links. Adobe pays us nothing. This comparison i
 | Usage limits | No set Speech to Text limit for fair and reasonable use by individual subscribers on their own projects | 15, 40 or 100 captioned videos per month, depending on the plan |
 | Offline work | Speech to Text works offline after installing the language pack | Online tool for uploading MP4 or MOV files |
 
-Prices and features as of 1 January 2027, from Adobe's US plans page and the official Submagic pages. Taxes and country can change the final amount.
+*As of 1 Jan 2027.* Prices and features as of 1 January 2027, from Adobe's US plans page and the official Submagic pages. Taxes and country can change the final amount.
 
 ## Prices and plans as of January 2027
 

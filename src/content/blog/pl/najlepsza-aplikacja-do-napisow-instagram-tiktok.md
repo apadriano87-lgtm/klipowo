@@ -42,10 +42,12 @@ Ceny z publicznych stron producentów, odczyt 21 grudnia 2026. VEED podaje euro 
 | --- | --- | --- | --- |
 | Napisy Instagrama / TikToka | Ścieżka widza albo naklejka w aplikacji | 0 | Czy polski tekst jest czytelny na Twoim koncie |
 | CapCut | Pełny montaż na telefonie | Pro zależy od regionu | Czy eksport napisów jest w planie, który masz |
-| Submagic | Napis słowo po słowie w przeglądarce | Starter 19 USD / mies. albo 12 USD przy roku | Znak wodny na darmowym eksporcie, limit 2 / 5 / 30 min |
+| Submagic | Napis słowo po słowie w przeglądarce | Starter 19 USD / mies. albo 12 USD przy roku | Brak eksportu filmów w planie darmowym, limit 2 / 5 / 30 min |
 | Captions | Agent od montażu; napisy nadal są w pomocy | Max 29,99 USD / mies. | Eksport wymaga subskrypcji; limity 10 / 5 min albo 60 s na webie |
 | VEED | Edytor w przeglądarce, napisy na planach płatnych | Creator 22 € / mies. albo 11 € przy roku | Free: 10 min napisów i znak wodny |
 | Descript | Montaż z transkryptu, dłuższe nagrania | Hobbyist 24 USD / mies. albo 16 USD przy roku | 25 języków transkrypcji, w tym polski; napisy dynamiczne są na każdym planie |
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Szczegóły Submagic, z kredytami i brakiem zwrotów: [Submagic cena](/blog/submagic-cena/). Starcie z CapCutem: [Submagic czy CapCut](/blog/submagic-czy-capcut/). Starcie z Captions: [Submagic czy Captions](/blog/submagic-czy-captions/). Starcie z VEED: [VEED czy Submagic](/blog/veed-czy-submagic/). Starcie z Descript: [Submagic czy Descript](/blog/submagic-czy-descript/). Mapa zamienników: [alternatywa dla Submagic](/blog/alternatywa-dla-submagic/).
 

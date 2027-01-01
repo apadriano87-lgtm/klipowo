@@ -40,7 +40,9 @@ CapCut, VN albo Edits od Instagrama zrobią napisy przy montażu na telefonie. C
 
 ### Narzędzie od napisów, w przeglądarce
 
-Jeśli zależy Ci głównie na stylu napisów, a nie na pełnym montażu, wygodniejszy bywa serwis nastawiony na transkrypcję i szablony. Submagic, według strony z 6.12.2026, transkrybuje 118 języków (polski jest na liście), układa animowane napisy słowo po słowie i pozwala poprawić każde słowo w edytorze. Deklaruje też tłumaczenie napisów na 38 języków. Plan darmowy jest bez karty, ze znakiem wodnym na eksporcie. Płatne plany: 19, 39 i 69 USD miesięcznie albo 12, 23 i 41 USD przy rozliczeniu rocznym, za członka zespołu. Źródła i limity kredytów: [Submagic cena](/blog/submagic-cena). Plusy i minusy z recenzji użytkowników, w tym brak zwrotów: [Submagic opinie](/blog/submagic-opinie).
+Jeśli zależy Ci głównie na stylu napisów, a nie na pełnym montażu, wygodniejszy bywa serwis nastawiony na transkrypcję i szablony. Submagic, według strony z 6.12.2026, transkrybuje 118 języków (polski jest na liście), układa animowane napisy słowo po słowie i pozwala poprawić każde słowo w edytorze. Deklaruje też tłumaczenie napisów na 38 języków. Plan darmowy jest bez karty, ale eksport filmu wymaga płatnego planu. Płatne plany: 19, 39 i 69 USD miesięcznie albo 12, 23 i 41 USD przy rozliczeniu rocznym, za członka zespołu. Źródła i limity kredytów: [Submagic cena](/blog/submagic-cena). Plusy i minusy z recenzji użytkowników, w tym brak zwrotów: [Submagic opinie](/blog/submagic-opinie).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 [Wgraj jeden polski klip na darmowym planie Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-zrobic-napisy-do-filmu-ai) i policz, ile linijek musisz poprawić. To najlepszy test, mocniejszy niż jakakolwiek recenzja.
 
@@ -91,7 +93,7 @@ Wiele systemów deklaruje obsługę polskiego, w tym Submagic na swojej liście 
 Przy krótkim filmie zwykle sekundy albo 1–2 minuty, zależnie od kolejki i długości pliku. Nie podaję tu jednej liczby, bo każde narzędzie liczy inaczej.
 
 ### Czy muszę mieć konto i kartę?
-Do testu często wystarczy konto bez karty. Submagic tak właśnie opisuje plan darmowy. Płatny plan bierz dopiero po eksporcie próbnym, zwłaszcza gdy regulamin nie przewiduje zwrotów.
+Do testu często wystarczy konto bez karty. Submagic tak właśnie opisuje plan darmowy. Płatny plan bierz dopiero po sprawdzeniu podglądu, zwłaszcza gdy regulamin nie przewiduje zwrotów.
 
 ### Co z prywatnością nagrania?
 W narzędziach chmurowych plik trafia na serwer. Jeśli materiał jest poufny, rozważ transkrypcję lokalną albo przeczytaj politykę prywatności wybranego serwisu.

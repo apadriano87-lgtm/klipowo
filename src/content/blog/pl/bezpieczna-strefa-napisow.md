@@ -52,7 +52,9 @@ Jak opis ma być długi, napis podnosisz wyżej, zanim opis powstanie. Nie odwro
 5. Jak litera wpada w ikonę, podnieś blok albo skróć linijkę. Nie zmniejszaj czcionki tak bardzo, że przy oknie jej nie czytasz.
 6. Powtórz podgląd na drugiej aplikacji, jeśli ten sam plik idzie też tam. Jedna poprawka w górę zwykle ratuje obie, kosztem odrobiny miejsca przy twarzy.
 
-Narzędzie do napisów bywa opisane jako mające własną „safe zone” przy eksporcie. Submagic wspomina o tym w materiałach o eksporcie. Traktuję to jako pomoc, nie jako zwolnienie z podglądu. Strefa w edytorze nie zna długości Twojego opisu na TikToku. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-bezpieczna-strefa-napisow) na własnym kadrze i i tak sprawdź telefon. Eksport bez znaku wodnego jest płatny, progi w [cenie](/blog/submagic-cena/).
+Narzędzie do napisów bywa opisane jako mające własną „safe zone” przy eksporcie. Submagic wspomina o tym w materiałach o eksporcie. Traktuję to jako pomoc, nie jako zwolnienie z podglądu. Strefa w edytorze nie zna długości Twojego opisu na TikToku. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-bezpieczna-strefa-napisow) na własnym kadrze i i tak sprawdź telefon. Eksport filmu z Submagic wymaga płatnego planu, a płatne eksporty nie mają znaku wodnego. Progi znajdziesz w [cenie](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Robię też zdjęcie telefonu, nie zrzut z edytora. Trzymam aparat drugą ręką albo proszę kogoś o jedno zdjęcie ekranu z włączonym opisem. Na zdjęciu widać, czy litera wpada w ikonę, czego podgląd w przeglądarce nie pokaże. Zdjęcie zostawiam przy pliku projektu. Przy następnym filmie porównuję, czy znowu nie zjechałem w dół „bo tak ładniej na komputerze”.
 

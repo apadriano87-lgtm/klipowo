@@ -51,7 +51,9 @@ Praktyczny przebieg:
 3. Popraw słowa i przesuń tekst z dala od dolnej krawędzi (na Facebooku na dole są nazwa, opis i reakcje).
 4. Wyeksportuj pionowy plik 9:16 i wrzuć go jako rolkę.
 
-Do wyboru masz CapCut, Edits od Instagrama albo inne aplikacje opisane w [darmowych alternatywach dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy). Jeśli chcesz spójnego stylu na wielu platformach, narzędziem nastawionym na napisy jest Submagic. Według strony producenta z 6.12.2026 obsługuje 118 języków, w tym polski, i robi animowane napisy słowo po słowie. Plan darmowy ma znak wodny na eksporcie; ceny płatnych planów są w tekście [Submagic cena](/blog/submagic-cena).
+Do wyboru masz CapCut, Edits od Instagrama albo inne aplikacje opisane w [darmowych alternatywach dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy). Jeśli chcesz spójnego stylu na wielu platformach, narzędziem nastawionym na napisy jest Submagic. Według strony producenta z 6.12.2026 obsługuje 118 języków, w tym polski, i robi animowane napisy słowo po słowie. Plan darmowy nie pozwala eksportować filmów; ceny płatnych planów są w tekście [Submagic cena](/blog/submagic-cena).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 [Sprawdź Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-napisy-do-rolki-na-facebooku) na jednej, krótkiej rolce. To tylko test jakości transkrypcji.
 

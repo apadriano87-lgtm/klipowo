@@ -52,6 +52,8 @@ Dwa głosy naraz psują transkrypcję. W klipie zostawiam jedną osobę na raz a
 
 Submagic opisuje Magic Clips, grudzień 2026, jako wgranie pliku albo linku do YouTube, do trzech godzin, z cięciem na pionowe klipy z napisami. Na ich stronie jest wybór długości: automatycznie mniej więcej 15–80 sekund, albo przedziały poniżej 30, 30–59 i 60–89 sekund. Piszą też, że jeden przebieg kosztuje 8 kredytów niezależnie od długości, a eksport klipów jest w planie płatnym. To ich opis, nie mój rachunek Twojego konta. Aktualne progi: [Submagic cena](/blog/submagic-cena/).
 
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
 Na tej samej stronie jest ocena klipu, rozbita na hook, emocję, historię i „shareability”. Traktuję ją jako kolejność odsłuchu, nie jako obietnicę wyświetleń. Najpierw otwieram klip z wysoką oceną i często go skracam, bo „mocny moment” bywa mocny tylko dla kogoś, kto słyszał godzinę.
 
 Liczbę klipów, którą podają orientacyjnie w zależności od długości źródła, też zostawiam jako ich szacunek. Mnie obchodzi, ile z tych klipów ma domkniętą myśl. Resztę kasuję.

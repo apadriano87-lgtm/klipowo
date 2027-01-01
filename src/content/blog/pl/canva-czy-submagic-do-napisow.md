@@ -30,7 +30,9 @@ Nie znam na pamięć, które paczki stylu są w którym planie Canvy w tym tygod
 
 Submagic na stronach z grudnia 2026 opisuje napisy w 118 językach, style słowo po słowie, poprawkę słowa kliknięciem i eksport pionowy. Dłuższy materiał idzie przez Magic Clips. Ceny odczytane 6 grudnia 2026 są w tekście [Submagic cena](/blog/submagic-cena/). Nie są to „lepsze napisy”, tylko inny kształt pracy: tekst jest osią, obraz idzie za nim.
 
-Sięgam po to, gdy nagrywam mówiony film i nie chcę układać każdej linijki na osi czasu. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-canva-czy-submagic-do-napisow) na dwudziestu sekundach własnego głosu, zanim porównasz cenniki. Eksport bez znaku wodnego jest płatny. Bilans narzędzia, w tym rzeczy, które irytują, jest w [opiniach](/blog/submagic-opinie/).
+Sięgam po to, gdy nagrywam mówiony film i nie chcę układać każdej linijki na osi czasu. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-canva-czy-submagic-do-napisow) na dwudziestu sekundach własnego głosu, zanim porównasz cenniki. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. Bilans narzędzia, w tym rzeczy, które irytują, jest w [opiniach](/blog/submagic-opinie/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Kiedy zostaję w Canvie
 

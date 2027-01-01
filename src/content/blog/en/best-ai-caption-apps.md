@@ -37,6 +37,8 @@ This is where Submagic sits. On the vendor’s pages in December 2026 they descr
 
 The prices we read on 6 December 2026 are in [Submagic pricing](/en/blog/submagic-pricing-plans/): Starter, Pro and Business, length caps of 2, 5 and 30 minutes, export without a watermark on paid plans. I am not repeating the table here, because it should age in one place. The link from this page is an affiliate link. [You can open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-best-ai-caption-apps) and read the caption on your own voice before you buy anything. A plain balance of what works and what does not, including refund trouble, is in the [review](/en/blog/submagic-review-2026/).
 
+*As of 1 Jan 2027 (Submagic plan information).*
+
 I reach for this tool when the film is spoken and I do not want to place type frame by frame. I do not reach for it when the edit is wider than a talking head.
 
 ## A full edit
@@ -79,7 +81,7 @@ No. It replaces the slow work of placing captions on a spoken film. It does not 
 For a card and a simple line, often yes. For type that follows a voice word by word, usually no.
 
 ### Is a free plan enough to decide?
-Enough to read the text. Not always enough to export without a watermark. You see that on a test file, not in a table.
+Enough to read the text. In Submagic, the free plan does not allow video exports; exporting requires a paid plan. You see that on a test file, not in a table.
 
 ### Why are there not ten names here?
 Because this piece separates three jobs. Captions, VEED and Descript prices were read on 21 December 2026 in separate comparisons. A name without a source would be a list, not a comparison.

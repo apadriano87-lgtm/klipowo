@@ -49,10 +49,12 @@ They solve different problems. CapCut is a general editor you can use on phone, 
 | | CapCut | Submagic |
 |---|---|---|
 | Type | General video editor | Caption- and short-form-focused tool |
-| Free plan | Yes, basic editing; some caption features reportedly Pro | Yes, free credits, watermarked exports |
+| Free plan | Yes, basic editing; some caption features reportedly Pro | Yes, 15 free credits every 30 days; video export requires a paid plan |
 | Paid | Pro USD 19.99 per month / USD 179.99 per year | Starter, Pro, Business: USD 19, 39, 69 monthly or USD 12, 23, 41 per month billed yearly |
 | Languages for captions | No official list found | 118 on the site, includes Polish and many others |
 | Refunds | Check store terms | Help center: no refunds |
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Third-party comparisons I read describe Submagic as better when captions are the main deliverable and CapCut as better when you need a full editor at no cost. That matches the table, but I haven't run my own timing test, and accuracy numbers on both sides come from vendors or small tests, so run your own sample.
 
@@ -66,7 +68,7 @@ It's worth it when:
 - you want one consistent caption style across platforms,
 - you work for clients, not just yourself.
 
-It isn't when you make one video a month or plain captions are enough. You can see for yourself: [start Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-capcut-alternative-for-captions) and upload one clip. Free exports have a watermark, so it's a test, not production. Note the policy: Submagic's help center says it doesn't offer refunds, so only pay after testing.
+It isn't when you make one video a month or plain captions are enough. You can see for yourself: [start Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-capcut-alternative-for-captions) and upload one clip. The free plan does not allow video exports, so it's a test, not production. Note the policy: Submagic's help center says it doesn't offer refunds, so only pay after testing.
 
 If Captions is the other name on your list: [Submagic vs Captions](/en/blog/submagic-vs-captions/). If you are choosing an app for Reels and TikTok: [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/).
 
@@ -86,7 +88,7 @@ There isn't one answer. On mobile, test Edits, VN and Captions Bro; on Windows, 
 It varies. By the roundups, Edits, VN, Captions Bro and FilMode export without a watermark, while InShot adds one on the free version. Always check in the app.
 
 ### Is Submagic free?
-It has a free plan with watermarked exports. Help pages describe whether the 15 free credits renew monthly or are a one-time grant inconsistently, so check at sign-up.
+Yes, it has a free plan with 15 credits that reset every 30 days. You can upload and edit videos, but exporting a video requires a paid plan.
 
 ### Do I need to proofread captions?
 Yes, in every tool. Names, numbers and grammar are the usual weak spots.

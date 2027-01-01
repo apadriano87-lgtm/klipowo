@@ -64,7 +64,9 @@ Order matters. A mark on the wrong word freezes the error, because the eye goes 
 5. Watch those two seconds on a phone. Check that the mark did not fall under the right-hand icons or the description at the bottom.
 6. Turn the sound off and read the line to someone who does not know the topic. If they ask “what is that picture”, the mark is unclear. If they repeat the sentence, you can move on.
 
-Submagic’s page about its automatic editor, read in December 2026, describes adding emojis along with word highlights and animation. That is their description of a feature, not a measurement of mine. I am not saying an icon will raise your reach. I am saying you can turn it off if it gets in the way. To see it on your own file, [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-emojis-to-captions). Exporting without a watermark sits on a paid plan there. The current limits are in [Submagic pricing](/en/blog/submagic-pricing-plans/).
+Submagic’s page about its automatic editor, read in December 2026, describes adding emojis along with word highlights and animation. That is their description of a feature, not a measurement of mine. I am not saying an icon will raise your reach. I am saying you can turn it off if it gets in the way. To see it on your own file, [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-emojis-to-captions). Exporting a video requires a paid plan there; paid exports have no watermark. The current limits are in [Submagic pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## Where to put the mark so it stays visible
 

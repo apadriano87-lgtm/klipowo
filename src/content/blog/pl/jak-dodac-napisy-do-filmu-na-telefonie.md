@@ -59,7 +59,9 @@ iMovie, darmowy edytor Apple, pozwala dodać animowany napis do klipu, ale **nie
 
 ## Sposób 5: narzędzie w przeglądarce, też z telefonu
 
-Nie musisz montować wyłącznie w aplikacji ze sklepu. Narzędzia webowe otworzysz w Safari albo Chrome, wgrasz film z galerii i dostaniesz animowane napisy do poprawienia. Jednym z nich jest Submagic: według strony producenta (stan na 6.12.2026) obsługuje 118 języków, w tym polski, i robi napisy słowo po słowie. Plan darmowy nie wymaga karty, ale eksport ma znak wodny. Płatne plany i limity są w tekście [Submagic cena](/blog/submagic-cena), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie).
+Nie musisz montować wyłącznie w aplikacji ze sklepu. Narzędzia webowe otworzysz w Safari albo Chrome, wgrasz film z galerii i dostaniesz animowane napisy do poprawienia. Jednym z nich jest Submagic: według strony producenta (stan na 6.12.2026) obsługuje 118 języków, w tym polski, i robi napisy słowo po słowie. Plan darmowy nie wymaga karty, ale eksport filmu wymaga płatnego planu. Płatne plany i limity są w tekście [Submagic cena](/blog/submagic-cena), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Jeśli chcesz zobaczyć efekt na swoim nagraniu, [wypróbuj Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-napisy-do-filmu-na-telefonie). To test, nie gotowa publikacja.
 

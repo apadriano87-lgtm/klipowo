@@ -36,7 +36,9 @@ Głos. Tłumaczenie ścieżki albo lektor. Obraz zostaje, słowa się zmieniają
 
 Na stronach z grudnia 2026 Submagic stawia na pierwszą robotę i dokłada kawałki drugiej oraz dodatki: napisy w 118 językach, Magic Clips do długiego pliku, b-roll, emoji, zoom, usuwanie ciszy. Tłumaczenie napisów opisują na 38 języków, a dubbing głosu na 29. Nie jest to pełny edytor wielu ścieżek pod bit i nie jest to generator postaci ze zdjęcia. Jak Twoja robota jest „ktoś mówi, ja poprawiam tekst i eksportuję pion”, ten kształt pasuje. Jak robota jest „składam teledysk”, zostajesz przy CapCut. Porównanie: [Submagic czy CapCut](/blog/submagic-czy-capcut/).
 
-Ceny odczytane 6 grudnia 2026 są w [cenie](/blog/submagic-cena/). Link jest partnerski. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-edytory-wideo-ai-2026) na jednym krótkim nagraniu i sprawdź, czy tekst w ogóle nadaje się do czytania. Eksport bez znaku wodnego jest płatny.
+Ceny odczytane 6 grudnia 2026 są w [cenie](/blog/submagic-cena/). Link jest partnerski. [Otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-edytory-wideo-ai-2026) na jednym krótkim nagraniu i sprawdź, czy tekst w ogóle nadaje się do czytania. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Czego nie kupować w ciemno w tym sezonie
 

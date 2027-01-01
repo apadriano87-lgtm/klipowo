@@ -37,6 +37,8 @@ Tu siedzi Submagic. Na stronach producenta z grudnia 2026 opisują napisy w 118 
 
 Ceny, które odczytaliśmy 6 grudnia 2026, są w tekście [Submagic cena](/blog/submagic-cena/): Starter, Pro i Business, limity długości 2, 5 i 30 minut, eksport bez znaku wodnego w planach płatnych. Nie powtarzam tu tabeli, bo ma się starzeć w jednym miejscu. Link z tej strony jest partnerski. [Możesz otworzyć Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-najlepsze-aplikacje-do-napisow-ai) i przeczytać napis na własnym głosie, zanim cokolwiek kupisz. Uczciwy bilans plusów i minusów, w tym kłopotów ze zwrotami, jest w [opiniach](/blog/submagic-opinie/).
 
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
 Sięgam po to narzędzie, gdy film jest mówiony i nie chcę układać napisu klatka po klatce. Nie sięgam, gdy montaż jest szerszy niż talking head.
 
 ## Pełny montaż
@@ -81,7 +83,7 @@ Nie. Zastępuje żmudne układanie napisu na mówionym filmie. Wielu ujęć i te
 Do karty i prostego napisu często tak. Do napisu, który idzie za głosem słowo po słowie, zwykle nie.
 
 ### Czy darmowy plan wystarczy, żeby sprawdzić?
-Wystarczy, żeby przeczytać tekst. Nie zawsze wystarczy, żeby wyeksportować bez znaku wodnego. To widać na próbnym pliku, nie w tabeli.
+Wystarczy, żeby przeczytać tekst. W Submagic plan darmowy nie pozwala eksportować filmów; eksport wymaga płatnego planu. To widać na próbnym pliku, nie w tabeli.
 
 ### Dlaczego nie ma tu dziesięciu nazw?
 Bo ten tekst rozdziela trzy zadania. Captions, VEED i Descript mają cennik odczytany 21 grudnia 2026 w osobnych porównaniach. Wpisanie nazwy bez źródła byłoby listą, nie porównaniem.

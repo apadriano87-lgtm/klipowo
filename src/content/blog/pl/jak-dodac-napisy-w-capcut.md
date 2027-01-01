@@ -69,9 +69,11 @@ Niezależne opisy z 2026 roku (m.in. eunoiacreativ.pl, capsai.co) sugerowały, �
 
 CapCut jest dobrym wyborem, gdy i tak w nim montujesz: cięcia, efekty, muzyka i napisy w jednym miejscu. Słabiej wypada, gdy chcesz przede wszystkim powtarzalnego stylu napisów słowo po słowie na wielu platformach, albo gdy automat na Twoim koncie jest ograniczony.
 
-Wtedy sens ma narzędzie skupione na napisach, na przykład Submagic. Działa w przeglądarce, według strony producenta z 6.12.2026 obsługuje 118 języków (w tym polski) i robi animowane napisy. Ma plan darmowy ze znakiem wodnym oraz płatne plany (19, 39 i 69 USD miesięcznie, albo 12, 23 i 41 USD przy roku). Porównanie obu narzędzi: [Submagic czy CapCut](/blog/submagic-czy-capcut). Cennik: [Submagic cena](/blog/submagic-cena). Inne darmowe opcje: [darmowa alternatywa dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy).
+Wtedy sens ma narzędzie skupione na napisach, na przykład Submagic. Działa w przeglądarce, według strony producenta z 6.12.2026 obsługuje 118 języków (w tym polski) i robi animowane napisy. Ma plan darmowy, w którym nie można eksportować filmów, oraz płatne plany (19, 39 i 69 USD miesięcznie, albo 12, 23 i 41 USD przy roku). Porównanie obu narzędzi: [Submagic czy CapCut](/blog/submagic-czy-capcut). Cennik: [Submagic cena](/blog/submagic-cena). Inne darmowe opcje: [darmowa alternatywa dla CapCuta](/blog/darmowa-alternatywa-capcut-napisy).
 
-Żeby ocenić transkrypcję na swoim głosie, [wgraj jeden klip do Submagic na planie darmowym](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-napisy-w-capcut). Eksport będzie ze znakiem wodnym, więc to tylko test. Submagic nie oferuje zwrotów za subskrypcję, więc płatny plan bierz po tej próbie.
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
+Żeby ocenić transkrypcję na swoim głosie, [wgraj jeden klip do Submagic na planie darmowym](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-napisy-w-capcut). Eksport filmu wymaga płatnego planu, więc to tylko test w podglądzie. Submagic nie oferuje zwrotów za subskrypcję, więc płatny plan bierz po tej próbie.
 
 Przydatny bywa też darmowy zestaw [50 hooków (PDF)](/50-hookow.pdf) i [strona główna Klipowo](/), bo napisy nie zastąpią słabego otwarcia filmu.
 

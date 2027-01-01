@@ -47,7 +47,9 @@ iMovie is free and already on many iPhones, but **it does not transcribe speech*
 
 ## Method 4: a browser-based caption tool
 
-You can also open a captioning site in Safari, upload from Photos, and export a styled file. Submagic is one such tool. According to its site on 6 Dec 2026, it captions in 118 languages, times words to speech, and lets you fix any word in the editor. The free plan needs no credit card; exports carry a watermark. Paid plans and credit limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans), and a balanced look at reviews is in the [Submagic review](/en/blog/submagic-review-2026).
+You can also open a captioning site in Safari, upload from Photos, and export a styled file. Submagic is one such tool. According to its site on 6 Dec 2026, it captions in 118 languages, times words to speech, and lets you fix any word in the editor. The free plan needs no credit card, but exporting a video requires a paid plan. Paid plans and credit limits are in [Submagic pricing plans](/en/blog/submagic-pricing-plans), and a balanced look at reviews is in the [Submagic review](/en/blog/submagic-review-2026).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 To see how it handles your voice, [try Submagic's free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-add-captions-to-a-video-on-iphone) with one short clip. Treat it as a test, not a finished post.
 

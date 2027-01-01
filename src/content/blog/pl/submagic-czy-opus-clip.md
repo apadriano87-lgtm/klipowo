@@ -54,13 +54,15 @@ Dolary Submagic zgadzają się z tekstem [Submagic cena](/blog/submagic-cena/), 
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 15 |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 37 |
 
-Ta strona wymienia też 15, 40 i 100 filmów z napisami, limity edytora 2, 5 i 30 minut oraz źródło Magic Clips do 3 godzin w każdym planie. Eksport bez znaku wodnego jest płatny. Publikacja i wycinanie ciszy zaczynają się od Pro. Artykuł pomocy z 15 listopada 2026 nadal nazywa Magic Clips dodatkiem. Cennik z 15 grudnia wpisuje długie filmy w plany. Sprawdź ekran płatności, zanim kupisz drugi produkt.
+Ta strona wymienia też 15, 40 i 100 filmów z napisami, limity edytora 2, 5 i 30 minut oraz źródło Magic Clips do 3 godzin w każdym planie. Eksport filmu z Submagic wymaga płatnego planu; płatne eksporty nie mają znaku wodnego. Publikacja i wycinanie ciszy zaczynają się od Pro. Artykuł pomocy z 15 listopada 2026 nadal nazywa Magic Clips dodatkiem. Cennik z 15 grudnia wpisuje długie filmy w plany. Sprawdź ekran płatności, zanim kupisz drugi produkt.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Co kupuje jeden kredyt
 
 Godzinny odcinek to 60 kredytów Opus Clip, około 6 USD ze Startera, gdy zużyjesz całe 150 minut (15 USD / 150 = 0,10 USD za minutę). Plik 10-minutowy to około 1 USD. Plik trzygodzinny to 180 kredytów, poza Starterem, więc potrzebuje Pro.
 
-FAQ Magic Clips u Submagic mówi o 8 kredytach za długi film, dowolna długość do 3 godzin, i o eksporcie bez kredytów. Piętnaście darmowych kredytów starcza na jeden przebieg. Eksport wymaga planu płatnego. Inne strony pomocy nie są zgodne, czy te 15 kredytów odnawia się co miesiąc. Ten rozjazd jest już w tekście o cenie.
+FAQ Magic Clips u Submagic mówi o 8 kredytach za długi film, dowolna długość do 3 godzin, i o eksporcie bez kredytów. Piętnaście darmowych kredytów starcza na jeden przebieg. Eksport wymaga planu płatnego. Darmowe kredyty odnawiają się co 30 dni.
 
 Artykuł o kredytach z 15 listopada mówi w tabeli „8 per clip”, a pod spodem, że przebieg przerabia cały długi film. Pięć razy 8 to 40, w środku 45 kredytów Startera. Piętnaście razy 8 to 120 w Pro. Trzydzieści siedem razy 8 to 296, w środku 300 w Business. To pasuje do 8 kredytów za przebieg, nie za każdy short. Zostawiam ten odczyt, a saldo sprawdzam po jednym prawdziwym odcinku. Przy nim odcinek do 3 godzin to 3,80 USD miesięcznego Startera (19 USD / 5) albo 2,40 USD ceny rocznej (12 USD / 5). Plik 10-minutowy kosztuje ten sam przebieg. Opus Clip jest tani na krótkim źródle i drogi na długim. Submagic, przy tym odczycie, jest odwrotnie.
 
@@ -103,7 +105,7 @@ Plik 10-minutowy to około 1 USD z Opus Clip Starter i około 3,80 USD za jeden 
 Pomoc oznacza polski jako betę, z ostrzeżeniem o emoji i podświetlonych słowach. Zanim zapłacisz, sprawdź własny głos.
 
 ### Czy da się wyeksportować Magic Clips za darmo?
-FAQ mówi o jednym darmowym przebiegu, a eksport wymaga planu płatnego. Darmowy Opus Clip eksportuje ze znakiem wodnym, przez 3 dni.
+Plan darmowy daje 15 kredytów co 30 dni, co wystarcza na jeden przebieg Magic Clips za 8 kredytów, a eksport wymaga planu płatnego. Darmowy Opus Clip eksportuje ze znakiem wodnym, przez 3 dni.
 
 ### Czy Submagic jest alternatywą dla Opus Clip, gdy chcę tylko napisy?
 Do shorta, który już wycięłeś, tak: bliższy jest edytor napisów. Pełna oś czasu to porównanie z CapCutem.

@@ -59,7 +59,9 @@ Only then I generate or fix captions. If you lay captions first and then cut hal
 5. Only now fix the captions and check that numbers have enough time on screen.
 6. Music, if any, goes on last, quieter than the voice. A bed under the words ruins the next transcript and hides a bad join.
 
-You can see what the automatic pass suggests on your own file after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-remove-silence-from-a-video). I still go through the suggestion by ear. Export without a watermark is on a paid plan. The limits are in [pricing](/en/blog/submagic-pricing-plans/).
+You can see what the automatic pass suggests on your own file after you [open Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-how-to-remove-silence-from-a-video). I still go through the suggestion by ear. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. The limits are in [pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 ## A second take is silence too
 

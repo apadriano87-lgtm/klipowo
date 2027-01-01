@@ -60,7 +60,9 @@ Submagic’s dollars match the pricing page read on 25 December 2026. Credit det
 | Pro | $39 | $23 ($276 / year) | 120 | 40 |
 | Business | $69 | $41 ($492 / year) | 300 | 100 |
 
-Submagic caps a file at 2, 5 or 30 minutes. A Magic Clips source goes to 3 hours. Paid plans export without a watermark. Help updated 15 November 2026: the free plan has 15 credits, about 5 uploads, and a watermark. A second help page says 15 credits once. Check at signup. There are no refunds.
+Submagic caps a file at 2, 5 or 30 minutes. A Magic Clips source goes to 3 hours. Paid plans export without a watermark. Help updated 29 December 2026: the free plan has 15 credits, enough for up to 5 captioned uploads, and exporting a video requires a paid plan. The credits reset every 30 days. There are no refunds.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Vizard Creator at $29 and Submagic Starter at $19 use different meters. Compare the export on your file.
 
@@ -112,7 +114,7 @@ Other questions: [Submagic vs Captions](/en/blog/submagic-vs-captions/), [VEED v
 On 25 December 2026 Vizard Creator is $29 a month or $174 billed yearly. Submagic Starter is $19 a month, or $12 billed yearly. Those are different meters. Compare the export on your own file and the live pricing page.
 
 ### Can I export from Vizard for free?
-The Free plan, per the help, includes 60 credits a month, 720p export up to 10 minutes, a watermark, and a project that lasts 3 days. Free Submagic shows captions with a watermark.
+The Free plan, per the help, includes 60 credits a month, 720p export up to 10 minutes, a watermark, and a project that lasts 3 days. Free Submagic lets you preview captions, but exporting a video requires a paid plan.
 
 ### Does Vizard caption in Polish?
 Vizard’s language help lists Polish among 40 transcription languages and on the subtitle-translation list. A list is not a test of your voice. Test a minute of your own speech before you pay.

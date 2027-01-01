@@ -44,7 +44,9 @@ Pamiętaj, że to deklaracje, a nie moje testy. Różnice robią się widoczne d
 
 ## Kiedy warto zapłacić za narzędzie specjalizowane
 
-Narzędzia takie jak Submagic robią jedną rzecz: stylowe napisy słowo po słowie, plus dodatki (podświetlanie słów, emoji, B-roll, usuwanie ciszy). Według strony producenta obsługa obejmuje 118 języków, w tym polski. Plan darmowy daje kilka filmów próbnych ze znakiem wodnym, a płatne plany, według cennika z 6.12.2026, kosztują przy rozliczeniu rocznym 12, 23 i 41 USD miesięcznie (Starter, Pro, Business), a miesięcznie 19, 39 i 69 USD. Wszystkie szczegóły, w tym ograniczenia, zebrałem w [tekście o cenach Submagic](/blog/submagic-cena/), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie/).
+Narzędzia takie jak Submagic robią jedną rzecz: stylowe napisy słowo po słowie, plus dodatki (podświetlanie słów, emoji, B-roll, usuwanie ciszy). Według strony producenta obsługa obejmuje 118 języków, w tym polski. Plan darmowy daje 15 kredytów odnawianych co 30 dni i nie pozwala eksportować filmów, a płatne plany, według cennika z 6.12.2026, kosztują przy rozliczeniu rocznym 12, 23 i 41 USD miesięcznie (Starter, Pro, Business), a miesięcznie 19, 39 i 69 USD. Wszystkie szczegóły, w tym ograniczenia, zebrałem w [tekście o cenach Submagic](/blog/submagic-cena/), a uczciwy bilans plusów i minusów w [opiniach o Submagic](/blog/submagic-opinie/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Zapłacenie ma sens, gdy:
 
@@ -52,7 +54,7 @@ Zapłacenie ma sens, gdy:
 - chcesz jednego, spójnego stylu napisów na wszystkich platformach,
 - pracujesz dla klientów, a nie tylko dla siebie.
 
-Nie ma sensu, gdy robisz jeden film w miesiącu albo wystarczają Ci proste napisy. Jeśli chcesz porównać na swoim filmie, [sprawdź Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-darmowa-alternatywa-capcut-napisy). Wersja darmowa ma znak wodny, więc to test, nie produkcja. Zwróć uwagę na politykę zwrotów: według pomocy Submagic firma nie oferuje zwrotów za subskrypcje, więc płatny plan warto brać po teście.
+Nie ma sensu, gdy robisz jeden film w miesiącu albo wystarczają Ci proste napisy. Jeśli chcesz porównać na swoim filmie, [sprawdź Submagic na darmowym planie](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-darmowa-alternatywa-capcut-napisy). Wersja darmowa nie pozwala eksportować filmów, więc to test, nie produkcja. Zwróć uwagę na politykę zwrotów: według pomocy Submagic firma nie oferuje zwrotów za subskrypcje, więc płatny plan warto brać po teście.
 
 ## Pełne porównanie dwóch podejść
 
@@ -74,7 +76,7 @@ Nie ma jednej. Dla iPhone'a i Androida warto przetestować Edits, VN i Captions 
 Różnie: według zestawień Edits, VN, Captions Bro i FilMode eksportują bez znaku wodnego, a InShot dodaje go w darmowej wersji. Zawsze sprawdź w aplikacji.
 
 ### Czy Submagic jest darmowy?
-Ma darmowy plan z kilkoma filmami próbnymi i znakiem wodnym. Strony pomocy Submagic różnie opisują, czy 15 darmowych kredytów odnawia się co miesiąc, czy jest jednorazowe, więc sprawdź przy rejestracji.
+Ma darmowy plan z 15 kredytami, które odnawiają się co 30 dni. Można w nim wgrywać i edytować filmy, ale eksport filmu wymaga płatnego planu.
 
 ### Czy napisy trzeba poprawiać ręcznie?
 Tak, w każdym narzędziu. Błędy po polsku dotyczą najczęściej odmiany, nazw i liczb.

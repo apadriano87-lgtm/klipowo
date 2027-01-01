@@ -64,7 +64,9 @@ Kolejność ma znaczenie. Znak na błędnym słowie utrwala błąd, bo oko leci 
 5. Obejrzyj te dwie sekundy na telefonie. Sprawdź, czy znak nie wszedł w prawe ikony ani w dolny opis.
 6. Wyłącz dźwięk i przeczytaj linijkę komuś, kto nie zna tematu. Jak pyta „co to za obrazek”, znak jest niejasny. Jak powtarza zdanie, możesz iść dalej.
 
-Submagic na swojej stronie o automatycznym montażu, odczytanej w grudniu 2026, opisuje dodawanie emoji razem z wyróżnieniem słów i animacją. To ich opis funkcji, nie mój pomiar. Nie obiecuję, że ikona podniesie zasięg. Obiecuję tylko tyle, że da się ją wyłączyć, jeśli przeszkadza. Żeby zobaczyć to na własnym pliku, [otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-emoji-do-napisow). Eksport filmu bez znaku wodnego jest u nich w planie płatnym. Aktualne progi są w tekście [Submagic cena](/blog/submagic-cena/).
+Submagic na swojej stronie o automatycznym montażu, odczytanej w grudniu 2026, opisuje dodawanie emoji razem z wyróżnieniem słów i animacją. To ich opis funkcji, nie mój pomiar. Nie obiecuję, że ikona podniesie zasięg. Obiecuję tylko tyle, że da się ją wyłączyć, jeśli przeszkadza. Żeby zobaczyć to na własnym pliku, [otwórz Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-dodac-emoji-do-napisow). Eksport filmu jest u nich w planie płatnym i nie ma wtedy znaku wodnego. Aktualne progi są w tekście [Submagic cena](/blog/submagic-cena/).
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 ## Gdzie postawić znak, żeby został na ekranie
 

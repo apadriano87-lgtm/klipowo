@@ -57,7 +57,9 @@ Submagic’s dollars match [Submagic pricing plans](/en/blog/submagic-pricing-pl
 | Pro | $39 | $23 ($276 / year) | 120 | 40 |
 | Business | $69 | $41 ($492 / year) | 300 | 100 |
 
-That page lists caption-editor caps of 2, 5 and 30 minutes, and watermark-free export on paid plans. The free plan, per the help center, gives 15 credits and a watermark. The help center says there are no refunds. The free run comes first.
+That page lists caption-editor caps of 2, 5 and 30 minutes, and watermark-free export on paid plans. The free plan, per the help center, gives 15 credits every 30 days, and exporting a video requires a paid plan. The help center says there are no refunds. The free run comes first.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Captions Max at $29.99 a month sits between Submagic Starter and Pro. That compares subscriptions, not the cost of one film: Captions meters credits by model, Submagic meters upload and extras.
 
@@ -95,7 +97,7 @@ Other comparisons, when the question is different: [Opus Clip vs Submagic](/en/b
 Monthly Max is $29.99. Submagic Starter is $19 a month, or $12 billed yearly. Those are different meters: Captions sells credits by model, Submagic sells credits and a count of captioned videos. Compare the export on your own file.
 
 ### Can I export from Captions for free?
-The 21 December 2026 pricing page says up to 200 credits to start, and export needs a subscription. Free Submagic shows captions with a watermark.
+The 21 December 2026 pricing page says up to 200 credits to start, and export needs a subscription. Free Submagic lets you preview captions, but exporting a video requires a paid plan.
 
 ### Does Captions caption in Polish?
 Help dated 17 December 2026 lists Polish among caption languages. Test a minute of your own voice before you pay.

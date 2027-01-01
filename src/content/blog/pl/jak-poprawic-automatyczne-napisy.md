@@ -52,6 +52,8 @@ Na czystym, krótkim nagraniu korekta zajmuje mniej niż samo nagranie. Na hała
 
 Żeby zobaczyć, gdzie model się waha na Twoim głosie, [wgraj klip do Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-jak-poprawic-automatyczne-napisy). Eksport gotowego pliku jest płatny. Samo przeczytanie tekstu na próbnym koncie ma sens, zanim cokolwiek kupisz.
 
+*Stan: 1.01.2027 (informacje o planach Submagic).*
+
 <figure>
   <img src="/graphics/caption-styles-pl.webp" alt="Trzy układy napisu obok siebie, jako przypomnienie, że po korekcie tekstu układ nadal ma być krótki i czytelny." width="1400" height="900" />
   <figcaption>Poprawione słowo i tak ma zostać krótkie. Długa linijka po korekcie to nadal zły napis.</figcaption>

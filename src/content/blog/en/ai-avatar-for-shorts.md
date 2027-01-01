@@ -42,7 +42,9 @@ You write the script as if you had to say it by a window. Short sentences. One t
 
 You generate the figure and you export the file. You do not treat a caption inside the generator as finished if it is only decoration on a preview. The real caption goes on in a transcript tool, on the finished file, and you read it aloud.
 
-For that step I [upload the file to Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-avatar-for-shorts). Their job, as described in December 2026, is a caption that follows a voice, not building a face. The link is an affiliate link. Export without a watermark is paid. [Pricing](/en/blog/submagic-pricing-plans/).
+For that step I [upload the file to Submagic](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-ai-avatar-for-shorts). Their job, as described in December 2026, is a caption that follows a voice, not building a face. The link is an affiliate link. Exporting a video from Submagic requires a paid plan; paid exports have no watermark. [Pricing](/en/blog/submagic-pricing-plans/).
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 At the end, a preview on a phone, sound off. If you cannot tell what the film is, the script was too dense or the type too small. You go back to the sentence, not to the next avatar in the catalogue.
 

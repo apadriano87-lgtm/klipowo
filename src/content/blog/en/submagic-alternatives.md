@@ -81,7 +81,9 @@ If you upload an hour-long podcast and want shorts from it, the replacement is a
 
 ## When you stay with Submagic
 
-Stay when someone talks to a camera, the caption has to follow the voice, you fix a name in the editor, and you export vertical for several platforms. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-alternatives) on a clip you would post. Clean export is paid. The free plan, per the help center, adds a watermark. The help center says there are no refunds. The free run comes first.
+Stay when someone talks to a camera, the caption has to follow the voice, you fix a name in the editor, and you export vertical for several platforms. [Try it](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-alternatives) on a clip you would post. Clean export is paid. The free plan, per the help center, lets you upload and edit videos, but exporting a video requires a paid plan. The help center says there are no refunds. The free run comes first.
+
+*As of 1 Jan 2027 (Submagic plan information).*
 
 Do not stay when you need a multi-shot timeline, a transcript edit of an hour-long recording, or a free watermark-free export for one film a month. Then the replacement is specific, not “some other AI app”.
 
@@ -109,7 +111,7 @@ For a full edit, often yes. For a word-by-word caption alone, they are different
 On 21 December 2026 VEED Creator is €22 a month or €11 billed yearly; Submagic Starter is $19 or $12 billed yearly. Those are different currencies and different meters. Check the live pricing page and the export on your file.
 
 ### Can I skip Submagic for free?
-Yes, when platform captions or a free editor give you text you would post. Free Submagic shows captions with a watermark. That is a quality check, not a finished post.
+Yes, when platform captions or a free editor give you text you would post. Free Submagic lets you preview captions, but exporting a video requires a paid plan. That is a quality check, not a finished post.
 
 ### Does the Submagic link change the price?
 No. A purchase through it may pay us a commission. The other tools on this page pay us nothing.

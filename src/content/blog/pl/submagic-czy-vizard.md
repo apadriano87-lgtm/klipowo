@@ -60,7 +60,9 @@ Dolary Submagic zgadzają się z cennikiem z 25 grudnia 2026. Szczegóły: [Subm
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 40 |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 100 |
 
-Cennik Submagic tnie plik na 2, 5 albo 30 minut. Źródło Magic Clips idzie do 3 godzin. Płatne plany eksportują bez znaku wodnego. Pomoc z 15 listopada 2026: plan darmowy ma 15 kredytów, około 5 wgrań i znak wodny. Druga strona pomocy mówi o 15 kredytach jednorazowo. Sprawdź przy rejestracji. Zwrotów nie ma.
+Cennik Submagic tnie plik na 2, 5 albo 30 minut. Źródło Magic Clips idzie do 3 godzin. Płatne plany eksportują bez znaku wodnego. Pomoc z 29 grudnia 2026: plan darmowy ma 15 kredytów, maksymalnie 5 wgrań z napisami; eksport filmu wymaga płatnego planu. Kredyty odnawiają się co 30 dni. Zwrotów nie ma.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Creator Vizard (29 USD) i Starter Submagic (19 USD) to nie jeden licznik. Vizard sprzedaje minuty źródła. Submagic sprzedaje filmy z limitem 2 minut na Starterze. Porównaj eksport na swoim pliku.
 
@@ -112,7 +114,7 @@ Inne pytania: [Submagic czy Captions](/blog/submagic-czy-captions/), [VEED czy S
 25 grudnia 2026 Creator Vizard kosztuje 29 USD miesięcznie albo 174 USD przy roku. Submagic Starter kosztuje 19 USD miesięcznie albo 12 USD przy roku. To różne liczniki: Vizard sprzedaje minuty źródła, Submagic sprzedaje kredyty i liczbę filmów z napisami. Porównaj eksport na swoim pliku i żywy cennik.
 
 ### Czy da się wyeksportować z Vizard za darmo?
-Plan Free, według pomocy, daje 60 kredytów miesięcznie, eksport 720p do 10 minut, znak wodny i projekt ważny 3 dni. Darmowy Submagic pokazuje napisy ze znakiem wodnym.
+Plan Free, według pomocy, daje 60 kredytów miesięcznie, eksport 720p do 10 minut, znak wodny i projekt ważny 3 dni. Darmowy Submagic pozwala obejrzeć podgląd napisów, ale eksport filmu wymaga płatnego planu.
 
 ### Czy Vizard robi napisy po polsku?
 Pomoc językowa Vizard wymienia polski wśród 40 języków transkrypcji i na liście tłumaczenia napisów. Lista nie jest testem Twojego głosu. Sprawdź minutę własnej mowy, zanim zapłacisz.

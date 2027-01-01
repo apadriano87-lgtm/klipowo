@@ -58,7 +58,9 @@ Dolary Submagic zgadzają się z cennikiem odczytanym 22 grudnia 2026. Szczegó�
 | Pro | 39 USD | 23 USD (276 USD / rok) | 120 | 40 |
 | Business | 69 USD | 41 USD (492 USD / rok) | 300 | 100 |
 
-Cennik Submagic tnie plik na 2, 5 albo 30 minut, zależnie od planu. Źródło Magic Clips idzie do 3 godzin. Płatne plany są opisane jako eksport bez znaku wodnego. Plan darmowy, według pomocy zaktualizowanej 15 listopada 2026, daje 15 kredytów miesięcznie, około 5 wgrań z napisami i znak wodny. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+Cennik Submagic tnie plik na 2, 5 albo 30 minut, zależnie od planu. Źródło Magic Clips idzie do 3 godzin. Płatne plany są opisane jako eksport bez znaku wodnego. Plan darmowy, według pomocy zaktualizowanej 29 grudnia 2026, daje 15 kredytów odnawianych co 30 dni, czyli maksymalnie 5 wgrań z napisami; eksport filmu wymaga płatnego planu. Centrum pomocy mówi, że zwrotów nie ma. Najpierw jest darmowy przebieg.
+
+*Stan: 1.01.2027 (informacje o planach Submagic).*
 
 Hobbyist Descript (24 USD miesięcznie) i Starter Submagic (19 USD) to nie jest porównanie jednego licznika. Descript sprzedaje godziny mediów i kredyty AI. Submagic sprzedaje kredyty i liczbę filmów, z limitem 2 minut na Starterze. Porównaj eksport na swoim pliku.
 
@@ -98,7 +100,7 @@ Jeśli rozważasz też rozbudowany edytor na komputer, porównanie [Adobe Premie
 22 grudnia 2026 Hobbyist Descript kosztuje 24 USD miesięcznie albo 16 USD przy roku. Submagic Starter kosztuje 19 USD miesięcznie albo 12 USD przy roku. To różne liczniki: Descript sprzedaje godziny mediów i kredyty AI, Submagic sprzedaje kredyty i liczbę filmów z napisami. Porównaj eksport na swoim pliku i żywy cennik.
 
 ### Czy da się wyeksportować z Descript za darmo?
-Plan Free, na stronie napisów i w pomocy, eksportuje w 720p ze znakiem wodnym i daje 1 godzinę mediów miesięcznie. Darmowy Submagic pokazuje napisy ze znakiem wodnym.
+Plan Free, na stronie napisów i w pomocy, eksportuje w 720p ze znakiem wodnym i daje 1 godzinę mediów miesięcznie. Darmowy Submagic pozwala obejrzeć podgląd napisów, ale eksport filmu wymaga płatnego planu.
 
 ### Czy Descript robi napisy po polsku?
 Cennik Descript wymienia transkrypcję w 25 językach, w tym polski, oraz tłumaczenie napisów w 61 językach. Lista nie jest testem Twojego głosu. Sprawdź minutę własnej mowy, zanim zapłacisz.
