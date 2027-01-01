@@ -4,36 +4,47 @@ import { categoryMeta } from '../data/categories';
 import type { Lang } from '../data/site';
 import { ui } from '../i18n/ui';
 import { formatDate } from '../lib/format';
+import Icon from './Icon.astro';
 
 interface Props {
   lang: Lang;
   article: ArticleCard;
   eager?: boolean;
+  headingLevel?: 'h2' | 'h3';
 }
-const { lang, article, eager = false } = Astro.props;
+const { lang, article, eager = false, headingLevel = 'h2' } = Astro.props;
 const label = categoryMeta[lang][article.category].label;
 const t = ui[lang];
+const Heading = headingLevel;
+const badgeClass = article.category === 'trend' ? 'bx-badge bx-badge--accent' : 'bx-badge';
 ---
 
-<article class="post-card" data-category={article.category}>
-  <a href={article.path}>
-    <img
-      class="post-cover"
-      src={article.cover}
-      alt={article.coverAlt}
-      width="1200"
-      height="630"
-      loading={eager ? 'eager' : 'lazy'}
-      decoding="async"
-    />
+<article class="post-card bx-card" data-category={article.category}>
+  <a class="bx-card-link" href={article.path}>
+    <div class="bx-card-media">
+      <img
+        class="post-cover"
+        src={article.cover}
+        alt={article.coverAlt}
+        width="1200"
+        height="630"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+      <span class={badgeClass}>{label}</span>
+    </div>
     <div class="post-card-body">
       <p class="meta-line">
-        <span class="chip">{label}</span>
         <time datetime={article.date}>{formatDate(article.date, lang)}</time>
-        <span>· {article.minutes} {t.read}</span>
+        <span class="bx-dot" aria-hidden="true">·</span>
+        <span class="bx-read-time"><Icon name="clock" />{article.minutes} {t.read}</span>
       </p>
-      <h2>{article.title}</h2>
-      <p class="fine">{article.description}</p>
+      <Heading class="bx-card-title">{article.title}</Heading>
+      <p class="fine bx-card-desc">{article.description}</p>
+      <span class="bx-card-more">
+        <span>{t.readMore}</span>
+        <span class="bx-arrow" aria-hidden="true"><Icon name="arrow" /></span>
+      </span>
     </div>
   </a>
 </article>

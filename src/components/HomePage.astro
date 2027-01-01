@@ -1,11 +1,14 @@
 ---
 import { clipsFor, videoObject } from '../data/clips';
+import { categoryMeta } from '../data/categories';
 import { pages, type Lang } from '../data/site';
 import { homeCopy } from '../i18n/home';
 import { ui } from '../i18n/ui';
 import { listArticles } from '../lib/articles';
 import Base from '../layouts/Base.astro';
+import BleamexVisuals from './BleamexVisuals.astro';
 import CtaLink from './CtaLink.astro';
+import Icon from './Icon.astro';
 import LeadForm from './LeadForm.astro';
 import PhoneClip from './PhoneClip.astro';
 import PostCard from './PostCard.astro';
@@ -20,7 +23,7 @@ const t = homeCopy(lang);
 const labels = ui[lang];
 const clips = clipsFor(lang);
 const heroClip = clips[0];
-const latest = (await listArticles(lang)).slice(0, 3);
+const latest = (await listArticles(lang)).slice(0, 6);
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -44,12 +47,15 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
   current="home"
   jsonLd={[faqLd, ...videoLd]}
 >
-  <section class="hero">
+  <section class="hero bx-home-hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="kicker">{t.eyebrow}</p>
+        <p class="kicker bx-kicker-pill">{t.eyebrow}</p>
         <h1>{t.h1Before}<em>{t.h1Mark}</em>{t.h1After}</h1>
         <p class="lead">{t.lead}</p>
+        <p class="bx-hero-ai-note">
+          <a href={pages.blog[lang]}>{t.aiBlogNote}</a>
+        </p>
         <p class="fine">{t.fine}</p>
         <div class="cta-row">
           <CtaLink lang={lang} id="hero" label={t.cta} meta />
@@ -59,34 +65,71 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
           {t.notes.map((note) => <li>{note}</li>)}
         </ul>
       </div>
-      <PhoneClip src={heroClip.src} poster={heroClip.poster} title={heroClip.title} />
-    </div>
-  </section>
-
-  <section class="section band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">{labels.blog}</p>
-        <h2>{labels.latest}</h2>
-      </div>
-      <div class="post-list">
-        {latest.map((article, index) => <PostCard lang={lang} article={article} eager={index === 0} />)}
+      <div class="bx-hero-stage">
+        <BleamexVisuals variant="hero-blob" />
+        <PhoneClip src={heroClip.src} poster={heroClip.poster} title={heroClip.title} />
       </div>
     </div>
   </section>
 
-  <section class="section band" id={t.stepsId}>
+  <div class="bx-ticker" aria-hidden="true">
+    <div class="bx-ticker-track">
+      {[...labels.tickerItems, ...labels.tickerItems].map((item) => (
+        <span class="bx-ticker-item">
+          <span class="bx-ticker-dot"></span>
+          {item}
+        </span>
+      ))}
+    </div>
+  </div>
+
+  <section class="section band bx-latest-section">
+    <div class="wrap">
+      <div class="bx-latest-head">
+        <div class="section-head">
+          <p class="kicker bx-kicker-pill">{labels.latestKicker}</p>
+          <h2>{labels.latest}</h2>
+          <p class="lead">{labels.latestIntro}</p>
+        </div>
+        <div class="bx-latest-actions">
+          <a class="bx-pill-link" href={`${pages.blog[lang]}#${categoryMeta[lang].trend.hash}`}>
+            {labels.aiNewsBadge}
+          </a>
+          <a class="bx-pill-link" href={`${pages.blog[lang]}#${lang === 'pl' ? 'narzedzia' : 'tools'}`}>
+            {labels.toolsGuidesBadge}
+          </a>
+        </div>
+      </div>
+      <div class="post-list bx-post-grid">
+        {latest.map((article, index) => (
+          <PostCard lang={lang} article={article} eager={index < 2} headingLevel="h3" />
+        ))}
+      </div>
+      <div class="bx-latest-footer">
+        <a class="btn bx-see-all" href={pages.blog[lang]}>
+          <span>{labels.seeAllPosts}</span>
+          <span class="bx-arrow" aria-hidden="true"><Icon name="arrow" /></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="bx-wave-wrap bx-wave-on-surface">
+    <BleamexVisuals variant="wave-to-bg" />
+  </div>
+
+  <section class="section" id={t.stepsId}>
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.stepsKicker}</p>
+        <p class="kicker bx-kicker-pill">{t.stepsKicker}</p>
         <h2>{t.stepsTitle}</h2>
         <p class="lead">{t.stepsIntro}</p>
       </div>
-      <div class="steps">
+      <div class="steps bx-steps">
         {
           t.steps.map((step, index) => (
-            <article>
-              <p class="num" aria-hidden="true">{index + 1}</p>
+            <article class="bx-step-card">
+              <p class="num" aria-hidden="true">0{index + 1}</p>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
             </article>
@@ -96,16 +139,21 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
     </div>
   </section>
 
-  <section class="section">
+  <div class="bx-wave-wrap bx-wave-on-bg">
+    <BleamexVisuals variant="wave-to-surface" />
+  </div>
+
+  <section class="section band">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.benefitKicker}</p>
+        <p class="kicker bx-kicker-pill">{t.benefitKicker}</p>
         <h2>{t.benefitTitle}</h2>
       </div>
-      <ul class="cards">
+      <ul class="cards bx-benefit-cards">
         {
-          t.benefits.map((item) => (
-            <li>
+          t.benefits.map((item, index) => (
+            <li class="bx-benefit-item">
+              <BleamexVisuals variant="benefit-icon" index={index} />
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </li>
@@ -115,10 +163,14 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
     </div>
   </section>
 
+  <div class="bx-wave-wrap bx-wave-on-surface">
+    <BleamexVisuals variant="wave-to-peach" />
+  </div>
+
   <section class="section band-peach">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.previewKicker}</p>
+        <p class="kicker bx-kicker-pill bx-kicker-pill--white">{t.previewKicker}</p>
         <h2>{t.previewTitle}</h2>
         <p class="lead">{t.previewText}</p>
       </div>
@@ -130,13 +182,17 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
     </div>
   </section>
 
+  <div class="bx-wave-wrap bx-wave-on-peach">
+    <BleamexVisuals variant="wave-to-bg" />
+  </div>
+
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.usesKicker}</p>
+        <p class="kicker bx-kicker-pill">{t.usesKicker}</p>
         <h2>{t.usesTitle}</h2>
       </div>
-      <ul class="uses">
+      <ul class="uses bx-uses">
         {
           t.uses.map((item) => (
             <li>
@@ -153,8 +209,9 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
 
   <section class="section" id={t.magnetId}>
     <div class="wrap">
-      <div class="promo lead-magnet">
-        <p class="kicker">{t.magnetKicker}</p>
+      <div class="promo lead-magnet bx-cta-card">
+        <BleamexVisuals variant="cta-blob" />
+        <p class="kicker bx-kicker-pill bx-kicker-pill--white">{t.magnetKicker}</p>
         <h2>{t.magnetTitle}</h2>
         <p class="fine">{t.magnetText}</p>
         <a class="btn" href={t.magnetHref}>
@@ -177,10 +234,10 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
   <section class="section" id={t.faqId}>
     <div class="wrap">
       <div class="section-head">
-        <p class="kicker">{t.faqKicker}</p>
+        <p class="kicker bx-kicker-pill">{t.faqKicker}</p>
         <h2>{t.faqTitle}</h2>
       </div>
-      <div class="faq">
+      <div class="faq bx-faq">
         {
           t.faq.map((item) => (
             <details>
@@ -193,7 +250,7 @@ const videoLd = clips.map((clip) => videoObject(clip, pages.home[lang]));
     </div>
   </section>
 
-  <section class="section final">
+  <section class="section final bx-final">
     <div class="wrap">
       <div class="section-head">
         <h2>{t.finalTitle}</h2>
