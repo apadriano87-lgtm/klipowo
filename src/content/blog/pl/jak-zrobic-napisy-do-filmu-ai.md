@@ -75,6 +75,8 @@ Unikaj też wrzucania surowego wyniku do kilku sieci naraz „na szybko". Jeden 
 
 Dobre napisy nie zastąpią słabego wstępu. Wejścia do shortów zbiera [50 hooków (PDF)](/50-hookow.pdf), a cały proces jest na [stronie głównej Klipowo](/). Jeśli porównujesz dwa konkretne programy, zajrzyj do [Submagic czy CapCut](/blog/submagic-czy-capcut) albo [Submagic czy Captions](/blog/submagic-czy-captions/). Gdy pytanie brzmi, którą aplikację kupić pod Reels i TikToka: [najlepsza aplikacja do napisów na Instagram i TikTok](/blog/najlepsza-aplikacja-do-napisow-instagram-tiktok/).
 
+Nowość z końca 2026 roku: [Telegram TinyASR](/blog/telegram-tinyasr/), darmowy model, który zamienia mowę na tekst bez internetu, także po polsku.
+
 ## FAQ
 
 ### Czy napisy AI są darmowe?

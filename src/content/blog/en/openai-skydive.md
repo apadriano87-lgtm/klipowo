@@ -94,6 +94,7 @@ PauliBot is an experimental assistant from the Chinese company CyboPal Lab. Tech
 
 ## Read next
 
+- [Telegram TinyASR: free offline speech-to-text, and does it support Polish?](/en/blog/telegram-tinyasr/)
 - [Gemini 4 leak: what was stolen from Google and is your data safe?](/en/blog/gemini-4-leak/)
 - [Do AI agents talk to each other in a language humans don't understand?](/en/blog/neuralese/)
 - [AI video editors 2026](/en/blog/ai-video-editors-2026/)

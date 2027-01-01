@@ -94,6 +94,7 @@ PauliBot to eksperymentalny asystent chińskiego CyboPal Lab. TechNode pisze, ż
 
 ## Co czytać dalej
 
+- [Telegram TinyASR: darmowa transkrypcja mowy bez internetu, także po polsku?](/blog/telegram-tinyasr/)
 - [Wyciek Gemini 4: co ukradziono z Google i czy Twoje dane są bezpieczne?](/blog/wyciek-gemini-4/)
 - [Czy AI ze sobą rozmawia w nieznanym języku?](/blog/neuralese/)
 - [Edytory wideo AI 2026](/blog/edytory-wideo-ai-2026/)

@@ -73,6 +73,8 @@ Burned-in captions are the reason a clip still makes sense when someone saves it
 
 The first line of the video still has to earn the second of attention. Use the free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) and the [Klipowo homepage](/en/).
 
+New at the end of 2026: [Telegram TinyASR](/en/blog/telegram-tinyasr/), a free model that turns speech into text offline, including Polish.
+
 ## FAQ
 
 ### What's the difference between burning captions and adding an SRT?
