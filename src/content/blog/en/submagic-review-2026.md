@@ -62,6 +62,8 @@ Probably a good fit if you:
 - If your main need is clipping long podcasts, compare tools built for clipping.
 - If you hate subscriptions without refunds, start on the free plan and then monthly, never annual first.
 
+Creators choosing between Submagic and a professional editing suite can compare both subscriptions in [Adobe Premiere Pro vs Submagic](/en/blog/adobe-premiere-pro-vs-submagic/). Premiere is the broader editing tool, while Submagic focuses on captioning short videos.
+
 ## A note on the testimonials on Submagic's own site
 
 The homepage carries a long list of five-star quotes from Trustpilot, G2 and Google. They are selected by the company, so treat them as marketing. Independent places such as Trustpilot's full page, Product Hunt and Reddit show the mixed picture above.

@@ -67,6 +67,8 @@ Najlepiej pasuje, gdy:
 - jeśli potrzebujesz przede wszystkim klipowania długich podcastów: porównaj narzędzia wyspecjalizowane w klipach,
 - jeśli nie lubisz abonamentów bez zwrotów: zacznij od planu darmowego i miesięcznego, nie rocznego.
 
+Jeśli wybierasz między Submagic a profesjonalnym pakietem do montażu, porównaj oba abonamenty w tekście [Adobe Premiere Pro czy Submagic](/blog/adobe-premiere-pro-czy-submagic/). Premiere to szersze narzędzie do montażu, a Submagic skupia się na napisach do krótkich filmów.
+
 ## Rozsądny sposób na test
 
 1. Załóż darmowe konto (karta niepotrzebna według strony producenta).

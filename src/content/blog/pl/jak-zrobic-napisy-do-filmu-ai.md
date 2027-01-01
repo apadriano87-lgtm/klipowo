@@ -48,6 +48,8 @@ Jeśli zależy Ci głównie na stylu napisów, a nie na pełnym montażu, wygodn
 
 Jeśli nie chcesz wysyłać nagrania na serwer, możesz uruchomić rozpoznawanie mowy na własnym komputerze, na przykład modelem Whisper, i dostać plik SRT. To droga dla osób, które ogarniają instalację programu. Potem i tak musisz wtopić napisy w edytorze albo zostawić SRT dla YouTube. Nie opisuję tu instalacji krok po kroku, bo zależy od systemu i wersji modelu.
 
+Jeśli dopiero wybierasz płatny program, porównanie [Adobe Premiere Pro czy Submagic](/blog/adobe-premiere-pro-czy-submagic/) pokazuje różnicę w cenie i obsłudze języka polskiego między rozbudowanym edytorem a narzędziem nastawionym na napisy.
+
 ## SRT czy napisy wtopione?
 
 | Sytuacja | Lepszy eksport |

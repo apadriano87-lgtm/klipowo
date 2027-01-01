@@ -146,6 +146,8 @@ Updated 1 January 2027. Intent is the job behind the query, not a search-volume 
 | alternatywa dla Kapwing | pl | comparison | /blog/kapwing-czy-submagic/ |
 | Kapwing vs Submagic | en | comparison | /en/blog/kapwing-vs-submagic/ |
 | Kapwing alternative for captions | en | comparison | /en/blog/kapwing-vs-submagic/ |
+| Adobe Premiere Pro czy Submagic | pl | comparison | /blog/adobe-premiere-pro-czy-submagic/ |
+| Adobe Premiere Pro vs Submagic | en | comparison | /en/blog/adobe-premiere-pro-vs-submagic/ |
 | pomysły na hooki | pl | tool | /hooki/ |
 | hook ideas | en | tool | /en/hook-ideas/ |
 | 50 hooków | pl | lead magnet | /50-hookow.pdf |

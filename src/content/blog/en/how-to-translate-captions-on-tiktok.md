@@ -61,6 +61,8 @@ If translation is the reason you would pay, compare a browser editor with a shor
 
 If TikTok's own auto captions are missing in the source language, fix that first; the usual causes are in [TikTok auto captions not working](/en/blog/tiktok-auto-captions-not-working). The wider how-to for burned-in text is [how to burn captions into video](/en/blog/how-to-burn-captions-into-video).
 
+Before paying for an editor to produce another language version, check which languages it can transcribe. [Adobe Premiere Pro vs Submagic](/en/blog/adobe-premiere-pro-vs-submagic/) compares the transcription language lists and prices of those two tools as of January 2027; translating existing captions and transcribing the original speech are different features.
+
 ## What automatic translation will not do for you
 
 - It won't keep a punchy hook punchy. Rewrite the first line in the target language, don't only translate it. Our [50 hooks for short videos (PDF)](/en/50-hooks.pdf) is a starting set; the rest of the process is on the [Klipowo homepage](/en/).

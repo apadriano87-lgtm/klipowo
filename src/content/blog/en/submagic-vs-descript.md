@@ -78,6 +78,8 @@ Open Submagic when someone talks to a camera, the caption has to follow the voic
 
 Other comparisons: [Submagic vs Captions](/en/blog/submagic-vs-captions/) for an editing agent, [VEED vs Submagic](/en/blog/veed-vs-submagic/) for a browser editor, [best AI captions app for Reels and Shorts](/en/blog/best-ai-captions-app-for-reels-and-shorts/) for Reels and TikTok.
 
+If you are also considering a full desktop editor, our comparison of [Adobe Premiere Pro vs Submagic](/en/blog/adobe-premiere-pro-vs-submagic/) covers prices, caption languages and when to edit in one app and caption in the other.
+
 ## A test before you pay
 
 1. Use one file you can post. Record or pick 20–40 seconds of your own speech, with a name and a number. Run that same file in both tools.
