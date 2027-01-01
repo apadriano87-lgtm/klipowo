@@ -5,12 +5,12 @@ description: "Looking for Submagic alternatives? CapCut, VEED, Captions, Descrip
 lang: en
 keyword: submagic alternatives
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 category: comparison
 motif: apps
 cover: "Instead of Submagic"
 coverAlt: "Illustration of three cards with no logos: a spoken caption, a full edit, and a cut from a long recording."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 howto:
   - name: Name what is missing
     text: "Write one sentence naming the caption, a multi-shot edit, clipping a podcast, translation, or a watermark-free export. Without that you are comparing subscriptions, not jobs."
@@ -26,7 +26,7 @@ howto:
 
 A Submagic alternative only makes sense once you know what Submagic is missing. Otherwise you swap one subscription for another and still fix the same name. This piece separates the jobs: a caption on a talking short, a full edit, clipping a long recording, translation, and the platform’s own free captions. I read the pricing pages on 21 December 2026. Always check the vendor’s live page, because the figures change. Updated: 21 December 2026.
 
-The Submagic link on this page is an affiliate link. Staying with CapCut, VEED, Captions, Descript, Opus Clip or the platform’s own captions pays me nothing. If one of those gives you a file you would post, stay with it.
+This page contains affiliate links to AI tools: Submagic, quso.ai, Klap and Revid.ai. A purchase through a marked link may earn us a commission. Staying with CapCut, VEED, Captions, Descript, Opus Clip or the platform’s own captions pays me nothing. If one of those gives you a file you would post, stay with it.
 
 What the tool is: [Submagic](/en/blog/submagic/). Prices, caps and the no-refund rule sit in [Submagic pricing plans](/en/blog/submagic-pricing-plans/). The balance of pluses and minuses is in the [Submagic review](/en/blog/submagic-review-2026/). I am not repeating the table here, so it ages in one place. Current rates are on Submagic’s live pricing page.
 
@@ -97,6 +97,24 @@ Do not stay when you need a multi-shot timeline, a transcript edit of an hour-lo
 
 [Try that file on Submagic’s free plan](https://submagic.co/?via=adrian-99c6f8&fp_sid=blog-submagic-alternatives). The link does not change the price. If CapCut, VEED, Captions, Descript or the platform captions give you a file you would post, stay with them.
 
+## Other AI tools for clipping and creating videos
+
+If you need to clip long recordings, compare quso.ai and Klap. Revid.ai does a different job: it creates a new video from text or a link.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### quso.ai: short clips from a long video
+
+<!-- partner-tool:en:quso -->
+
+### Klap: vertical shorts from long videos
+
+<!-- partner-tool:en:klap -->
+
+### Revid.ai: videos from text or links
+
+<!-- partner-tool:en:revid -->
+
 <p class="sources">Sources, read 21 December 2026: submagic.co, submagic.co/pricing, submagic.co/llms.txt; veed.io/pricing/plans.md and VEED’s FAQ on subtitles; captions.ai/pricing; descript.com/pricing. CapCut and Opus Clip: separate comparisons on Klipowo. No ratings, no user counts, and no test of every tool on one file. Figures on the pricing pages can change.</p>
 
 ## FAQ
@@ -114,4 +132,4 @@ On 21 December 2026 VEED Creator is €22 a month or €11 billed yearly; Submag
 Yes, when platform captions or a free editor give you text you would post. Free Submagic lets you preview captions, but exporting a video requires a paid plan. That is a quality check, not a finished post.
 
 ### Does the Submagic link change the price?
-No. A purchase through it may pay us a commission. The other tools on this page pay us nothing.
+No. A purchase through it may pay us a commission. We may also earn a commission when you buy through the marked links to quso.ai, Klap or Revid.ai. The other tools on this page pay us nothing.

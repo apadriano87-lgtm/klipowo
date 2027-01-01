@@ -14,6 +14,28 @@ export const SITE_URL = 'https://klipowo.pl';
 export const AFFILIATE_URL = 'https://submagic.co/?via=adrian-99c6f8&fp_sid=web';
 export const PROMO_CODE = '';
 
+/** Additional affiliate programs and their real partner codes (registered 2027-01-01). */
+export const PARTNER_TOOLS = {
+  "quso": {
+    "name": "quso.ai",
+    "url": "https://quso.ai?via=blgahv",
+    "pricingUrl": "https://quso.ai/pricing",
+    "code": ""
+  },
+  "klap": {
+    "name": "Klap",
+    "url": "https://klap.app?via=adrian-plazinski",
+    "pricingUrl": "https://klap.app/pricing",
+    "code": "9WCKPVJM"
+  },
+  "revid": {
+    "name": "Revid.ai",
+    "url": "https://www.revid.ai/?via=klipowo",
+    "pricingUrl": "https://www.revid.ai/pricing",
+    "code": "KLIPOWO"
+  }
+};
+
 /** Public contact. Not a Submagic support address. */
 export const CONTACT_EMAIL = 'kontakt@klipowo.pl';
 

@@ -5,12 +5,12 @@ description: "A faceless channel still has a frame: a hook, footage you have rig
 lang: en
 keyword: faceless channel AI captions
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2027-01-01
 category: trend
 motif: faceless
 cover: "No face, with type"
 coverAlt: "Illustration of a frame with no face: a hook bar, a cutaway field and a caption line in the middle."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 ---
 
 Updated: December 2026. “Faceless” does not mean a channel with no picture. It means your face is not in the frame, and neither is a guest’s. What remains is a sentence, a thing you show, and a caption, because on mute there was no face anyway. This piece is about that layout. It is not about lifting other people’s films and laying music under them.
@@ -51,6 +51,16 @@ The captions tool arrives on day four, not instead of day one. [Submagic](https:
 It does not settle an empty topic. A blank plate with large type that says “watch to the end” is a request, not content. It does not settle music rights. A track from a “free” folder whose licence you have not read does not become yours because your face is absent. And it does not settle trust. A faceless channel can be honest. It can also be a pile of other people’s shots. A viewer will not always tell. You have to tell before you post.
 
 The map of the four jobs this season, so “faceless” is not confused with “an avatar” or “a dub”: [AI video editors in 2026](/en/blog/ai-video-editors-2026/).
+
+## Generating a video for a faceless channel
+
+If you don’t have your own recording, you can start with text. Review a generated video just as you would review your own: check the facts, the voice and the captions.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### Revid.ai: videos from text or links
+
+<!-- partner-tool:en:revid -->
 
 <p class="sources">No statistic on “faceless channels”. The layout follows what remains on a muted screen, December 2026. Picture sources: yours, or a licence you have read. Captions: Submagic’s pages from this month.</p>
 

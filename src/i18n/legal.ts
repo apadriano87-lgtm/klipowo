@@ -17,7 +17,7 @@ const legal = {
   pl: {
     metaTitle: 'Prywatność i linki partnerskie — Klipowo',
     metaDescription:
-      'Polityka prywatności Klipowo i informacja o linkach partnerskich do Submagic. Strona statyczna, bez kont i bez analityki.',
+      'Polityka prywatności Klipowo i informacja o linkach partnerskich do narzędzi AI. Strona statyczna, bez kont i bez analityki.',
     kicker: 'Prawne',
     h1: 'Prywatność i linki partnerskie',
     updatedLabel: 'Aktualizacja',
@@ -32,7 +32,7 @@ const legal = {
         paragraphs: [
           'Nie ma tu rejestracji, komentarzy ani płatności. Nie osadzamy analityki, pikseli reklamowych ani odtwarzaczy TikToka, YouTube albo Instagrama. Krótkie przykłady leżą jako pliki na tym serwerze. Nie ustawiamy własnych ciasteczek.',
           'Przy darmowej liście hooków jest pole e-mail. W tej wersji strony nie ma podłączonego adresu Brevo, więc przeglądarka nie wysyła wpisanego adresu, a PDF pobiera się bezpośrednio. Gdy w site.config.mjs pojawi się adres formularza Brevo, pole zacznie wysyłać e-mail do Brevo i ten opis trzeba zaktualizować przed publikacją tej zmiany.',
-          'Nie zakładamy Ci konta w Submagic. Kliknięcie wynosi Cię na ich serwis. Od tego momentu obowiązują ich zasady, nie nasze.',
+          'Nie zakładamy Ci konta w serwisach narzędzi AI, do których prowadzą linki partnerskie. Kliknięcie wynosi Cię na serwis danego dostawcy. Od tego momentu obowiązują jego zasady, w tym zasady dotyczące ciasteczek, nie nasze.',
         ],
       },
       {
@@ -47,10 +47,10 @@ const legal = {
         id: 'affiliate',
         h2: 'Linki partnerskie',
         paragraphs: [
-          'Część linków prowadzi do Submagic (domena submagic.co). W kodzie strony mają atrybut rel="sponsored". Adres zawiera parametr polecenia, żeby Submagic mógł rozpoznać wejście z Klipowo.',
+          'Klipowo zawiera linki partnerskie do narzędzi AI: Submagic, quso.ai, Klap (klap.app) i Revid.ai. W kodzie strony mają atrybut rel="sponsored". Adres zawiera parametr polecenia, żeby dostawca narzędzia mógł rozpoznać wejście z Klipowo.',
           'Jeśli później kupisz u nich plan, możemy otrzymać prowizję. Nie podnosi to Twojej ceny. Za samo kliknięcie prowizji nie ma.',
-          'Nie dostajemy Twojego hasła, treści filmów ani danych karty. Nie jesteśmy Submagic, nie reprezentujemy tej marki i nie jesteśmy jej sklepem.',
-          'Opis funkcji opieramy na publicznych stronach Submagic. Funkcje i ceny zmieniają się u nich. Zanim zapłacisz, przeczytaj aktualny cennik już na ich stronie.',
+          'Nie dostajemy Twojego hasła, treści filmów ani danych karty. Nie jesteśmy żadną z tych firm, nie reprezentujemy ich marek i nie jesteśmy ich sklepem.',
+          'Opis funkcji opieramy na publicznych stronach dostawców narzędzi. Funkcje i ceny zmieniają się u nich. Zanim zapłacisz, przeczytaj aktualny cennik już na ich stronie.',
         ],
         cta: true,
       },
@@ -83,7 +83,7 @@ const legal = {
   en: {
     metaTitle: 'Privacy and affiliate links — Klipowo',
     metaDescription:
-      'Klipowo’s privacy notice and the affiliate disclosure for Submagic links. A static site, with no accounts and no analytics.',
+      'Klipowo’s privacy notice and the affiliate disclosure for AI tool links. A static site, with no accounts and no analytics.',
     kicker: 'Legal',
     h1: 'Privacy and affiliate links',
     updatedLabel: 'Updated',
@@ -98,7 +98,7 @@ const legal = {
         paragraphs: [
           'There is no account signup, comment box or payment here. We don’t embed analytics, ad pixels, or TikTok, YouTube or Instagram players. Short examples are files on this server. We don’t set our own cookies.',
           'The free hooks list has an email field. This version of the site has no Brevo address connected, so the browser does not send what you type and the PDF downloads directly. If site.config.mjs later contains a Brevo form address, the field will post the email to Brevo and this notice has to be updated before that change is published.',
-          'We don’t open a Submagic account for you. A click takes you to their site. From that moment their rules apply, not ours.',
+          'We don’t open accounts for you on the AI tools linked through affiliate links. A click takes you to the provider’s site. From that moment their rules apply, including their cookie policies, not ours.',
         ],
       },
       {
@@ -113,10 +113,10 @@ const legal = {
         id: 'affiliate',
         h2: 'Affiliate links',
         paragraphs: [
-          'Some links go to Submagic (the submagic.co domain). In the page markup they use rel="sponsored". The address includes a referral parameter so Submagic can tell the visit came from Klipowo.',
+          'Klipowo contains affiliate links to AI tools: Submagic, quso.ai, Klap (klap.app) and Revid.ai. In the page markup they use rel="sponsored". The address includes a referral parameter so the tool’s provider can tell the visit came from Klipowo.',
           'If you later buy a plan from them, we may earn a commission. It does not raise your price. A click on its own pays us nothing.',
-          'We never receive your password, your videos or your card details. We are not Submagic, we don’t represent that brand and we are not their store.',
-          'Feature descriptions follow Submagic’s public pages. Features and prices change on their side. Read the current pricing on their site before you pay.',
+          'We never receive your password, your videos or your card details. We are not any of these companies, we don’t represent their brands and we are not their store.',
+          'Feature descriptions follow the tool providers’ public pages. Features and prices change on their side. Read the current pricing on their site before you pay.',
         ],
         cta: true,
       },

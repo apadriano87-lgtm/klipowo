@@ -5,12 +5,12 @@ description: "AI video editors in 2026 do four different jobs: captions, cutting
 lang: en
 keyword: AI video editors 2026
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2027-01-01
 category: trend
 motif: trend
 cover: "Four AI jobs"
 coverAlt: "Illustration of four rising bars as a diagram of categories: captions, clipping, an avatar and a voice, not a sales chart."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 ---
 
 Updated: December 2026. This year “AI video editor” means several different things at once, and vendors are happy to pour them into one button. At a desk you still have four jobs: a caption for speech, cutting a long recording, a figure from a script, and a second voice track. A tool that promises all four usually does one of them cleanly. This piece is about naming the job before you pay for a bundle.
@@ -53,6 +53,24 @@ I do not stack an avatar, a dub and a cut in one film only because all three are
 One twenty-second recording in your own voice, through a captions tool, with the window test. One longer file, from which you pull one finished thought, not ten fragments. And a decision about whether you need a generated figure at all. If you can stand by a window and say the sentence, an avatar is a workaround, not a duty.
 
 The rest of the season’s trends I read about in roundups stay out of this piece until I have a vendor page with a date. A narrower map is better than twelve names with no source.
+
+## quso.ai, Klap and Revid.ai: clipping or generating video
+
+The first two tools clip recordings you already have. The third generates a video from scratch.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### quso.ai: short clips from a long video
+
+<!-- partner-tool:en:quso -->
+
+### Klap: vertical shorts from long videos
+
+<!-- partner-tool:en:klap -->
+
+### Revid.ai: videos from text or links
+
+<!-- partner-tool:en:revid -->
 
 <p class="sources">Sources, December 2026: Submagic’s pages on captions, Magic Clips, the automatic editor, and on caption translation (38) and dubbing (29). Pricing read on 6 December 2026. No market share.</p>
 

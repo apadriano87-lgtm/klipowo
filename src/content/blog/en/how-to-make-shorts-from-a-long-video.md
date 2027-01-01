@@ -5,11 +5,12 @@ description: "How to make YouTube Shorts from a long video: Studio's Clips and S
 lang: en
 keyword: how to make shorts from a long video
 date: 2026-12-06
+updated: 2027-01-01
 category: tutorial
 motif: clips
 cover: "Long video to Shorts"
 coverAlt: "Cover: one long bar cut into short blocks, title “Long video to Shorts”."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 ---
 
 A 12-minute YouTube video or an hour-long podcast episode is not a Short until you cut a moment that stands on its own, reframe it to 9:16, and usually add captions. Google also suggests “how to make YouTube Shorts from a long video” and “from a long form video”, which is the same job. Below are YouTube's official tools and a workflow you can reuse on TikTok and Reels.
@@ -66,6 +67,20 @@ CapCut can do the cut and the captions. Tools built to find clips in long record
 *As of 1 Jan 2027 (Submagic plan information).*
 
 For caption options on the platform itself, use [how to add subtitles to YouTube Shorts](/en/blog/add-subtitles-to-youtube-shorts).
+
+## Automatic long-video clipping: quso.ai and Klap
+
+If you don’t want to cut every clip by hand, use an AI tool. Use your own recordings or material you have the rights to use.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### quso.ai: short clips from a long video
+
+<!-- partner-tool:en:quso -->
+
+### Klap: vertical shorts from long videos
+
+<!-- partner-tool:en:klap -->
 
 ## How to choose moments that work as Shorts
 

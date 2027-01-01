@@ -5,12 +5,12 @@ description: "An AI avatar for shorts builds a speaker from a script. When that 
 lang: en
 keyword: AI avatar for shorts
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2027-01-01
 category: trend
 motif: avatar
 cover: "Avatar and caption"
 coverAlt: "Illustration: a script card, a simplified figure of circles and rectangles, and an arrow to a phone with a caption. No real person’s likeness."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 ---
 
 Updated: December 2026. In this piece an AI avatar means a speaking figure built from a script, not a real person’s photo pasted in without their consent. Tools in this category describe a presenter who was never on a set. I have not tested any of their price lists on my own account this month, and I am not quoting their rates. I am quoting an order of work that stays, whatever the product is called: script, figure, a correction, a caption.
@@ -53,6 +53,16 @@ At the end, a preview on a phone, sound off. If you cannot tell what the film is
 If you have a face, a window and twenty seconds, the recording is usually shorter than the loop: script, generate, fix the mouth, fix the caption. An avatar earns its place when you repeat the same message in several languages, or when there will be no camera. Otherwise it is a workaround. The four jobs of this season, without forcing all of them at once: [AI video editors in 2026](/en/blog/ai-video-editors-2026/).
 
 A channel that shows no face at all, real or generated, is a further decision. [A faceless channel with captions](/en/blog/faceless-channel-with-captions/).
+
+## An example of an AI video generator with avatars
+
+Revid.ai is one generator that, besides creating videos from text, offers avatars on its Growth plan.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### Revid.ai: videos from text or links
+
+<!-- partner-tool:en:revid -->
 
 <p class="sources">No price list for a specific avatar generator: I did not read one on my own account in December 2026. The order of work follows what a muted phone still needs. Captions: Submagic’s pages from December 2026.</p>
 
