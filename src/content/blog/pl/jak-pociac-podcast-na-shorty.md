@@ -5,11 +5,12 @@ description: "Jak pociąć podcast na TikToki i Shorts: jeden temat na klip, zgo
 lang: pl
 keyword: jak pociąć podcast na shorty
 date: 2026-12-10
+updated: 2027-01-01
 category: tutorial
 motif: clips
 cover: "Podcast na shorty"
 coverAlt: "Ilustracja długiego paska nagrania pociętego na trzy krótkie klocki z napisami."
-disclosure: "#reklama · linki partnerskie"
+disclosure: "#reklama · linki partnerskie do narzędzi AI"
 howto:
   - name: Wybierz jedną myśl
     text: Klip ma początek, środek i koniec. Fragment urwany w pół zdania nie jest shortem, jest zwiastunem.
@@ -74,6 +75,20 @@ Po wycięciu pięciu klipów odkładam je na godzinę i wracam tylko z pytaniem:
 ## Czego nie obiecywać w opisie klipu
 
 Nie piszę „najlepszy fragment odcinka”, jeśli nie umiem tego pokazać inaczej niż krzykiem. Nie piszę wyniku, którego nie mam. I nie udaję, że klip zastępuje odcinek. W opisie może być zdanie, gdzie jest całość, jeśli całość jest publiczna. Sam klip ma stać bez tego linku. Kto nie kliknie, i tak ma zrozumieć myśl.
+
+## Inne narzędzia AI do cięcia podcastu na shorty
+
+Przy wyborze narzędzi porównaj sposób liczenia limitu: quso.ai liczy kredyty za czas przetworzonego wideo, a Klap za wygenerowane klipy. Każdy wybrany fragment obejrzyj przed publikacją.
+
+Opisy poniżej opierają się na publicznych cennikach producentów. Ta strona zawiera linki partnerskie; jeśli kupisz plan przez oznaczony link, możemy otrzymać prowizję.
+
+### quso.ai: krótkie klipy z długiego nagrania
+
+<!-- partner-tool:pl:quso -->
+
+### Klap: pionowe shorty z długich filmów
+
+<!-- partner-tool:pl:klap -->
 
 <p class="sources">Źródła, grudzień 2026: strona Submagic o Magic Clips (długość źródła do 3 godzin, widełki długości klipu, 8 kredytów za przebieg, eksport w planie płatnym, ocena jako wskazówka, nie obietnica wyświetleń). Liczby sprawdzaj u nich w dniu cięcia.</p>
 

@@ -5,11 +5,12 @@ description: "Długi film na YouTube Shorts bez zgadywania: narzędzie Klipy w Y
 lang: pl
 keyword: jak przerobić film na shorts
 date: 2026-12-06
+updated: 2027-01-01
 category: tutorial
 motif: clips
 cover: "Film na Shorts"
 coverAlt: "Okładka: długi pasek pocięty na krótkie klocki, tytuł „Film na Shorts”."
-disclosure: "#reklama · linki partnerskie"
+disclosure: "#reklama · linki partnerskie do narzędzi AI"
 ---
 
 Z godzinnego odcinka albo 12-minutowego filmu da się wyciągnąć kilka Shortsów, ale nie przez „przycięcie od początku". Potrzebujesz momentu z hakiem, pionowego kadru 9:16 i napisów, bo większość osób ogląda bez dźwięku. W podpowiedziach Google ta fraza sąsiaduje z „jak zrobić shorts z filmu" i „z filmu na yt". Poniżej trzy sposoby, od wbudowanych narzędzi YouTube po osobny montaż.
@@ -66,6 +67,20 @@ Jeśli chcesz zobaczyć, jak narzędzie pokroi Twoje nagranie, [wgraj jeden dłu
 *Stan: 1.01.2027 (informacje o planach Submagic).*
 
 O samych napisach w Shortsach piszę szerzej w [jak dodać napisy do Shorts na YouTube](/blog/napisy-do-youtube-shorts).
+
+## Automatyczne cięcie długiego filmu: quso.ai i Klap
+
+Jeśli nie chcesz wycinać każdego fragmentu ręcznie, użyj narzędzia AI. Korzystaj z własnych nagrań albo materiałów, do których masz prawa.
+
+Opisy poniżej opierają się na publicznych cennikach producentów. Ta strona zawiera linki partnerskie; jeśli kupisz plan przez oznaczony link, możemy otrzymać prowizję.
+
+### quso.ai: krótkie klipy z długiego nagrania
+
+<!-- partner-tool:pl:quso -->
+
+### Klap: pionowe shorty z długich filmów
+
+<!-- partner-tool:pl:klap -->
 
 ## Jak wybierać fragmenty, które mają szansę działać
 

@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import { SITE_URL } from './site.config.mjs';
+import { remarkPartnerTools } from './src/data/partner-tools.mjs';
 import { slugifyHeading } from './src/lib/slug.ts';
 
 function textOf(node) {
@@ -60,6 +61,7 @@ export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
   markdown: {
+    remarkPlugins: [remarkPartnerTools],
     rehypePlugins: [rehypeArticleHtml],
   },
   build: {

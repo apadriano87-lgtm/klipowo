@@ -4,7 +4,7 @@ const about = {
   pl: {
     metaTitle: 'O nas — Klipowo',
     metaDescription:
-      'Klipowo to niezależny poradnik o shortach i napisach AI. Jak zarabiamy na linkach do Submagic i czym nie jesteśmy.',
+      'Klipowo to niezależny poradnik o shortach i napisach AI. Jak zarabiamy na linkach partnerskich i czym nie jesteśmy.',
     kicker: 'O nas',
     h1: 'Poradnik, nie obietnica zasięgów',
     lead: 'Klipowo jest dwujęzyczną stroną o krótkich filmach. Po polsku, bo konkretnego warsztatu brakowało w tym języku, i po angielsku, bo sam fach jest ten sam.',
@@ -26,7 +26,7 @@ const about = {
       {
         h2: 'Skąd się biorą pieniądze',
         paragraphs: [
-          'Linki do Submagic są partnerskie. Jeśli przejdziesz z tej strony i kupisz plan, możemy dostać prowizję. Nie doliczamy jej do Twojej ceny.',
+          'Na stronie są linki partnerskie do narzędzi AI: Submagic, quso.ai, Klap i Revid.ai. Jeśli przejdziesz z oznaczonego linku i kupisz plan, możemy dostać prowizję. Nie doliczamy jej do Twojej ceny.',
           'Nie sprzedajemy miejsc na opinie i nie przyjmujemy opłat za recenzje. Na stronie nie ma cudzych „historii sukcesu”, bo ich nie zbieraliśmy.',
         ],
       },
@@ -42,7 +42,7 @@ const about = {
   en: {
     metaTitle: 'About — Klipowo',
     metaDescription:
-      'Klipowo is an independent guide to short-form video and AI captions. How the Submagic affiliate links pay for the site, and what we are not.',
+      'Klipowo is an independent guide to short-form video and AI captions. How affiliate links pay for the site, and what we are not.',
     kicker: 'About',
     h1: 'A guide, not a promise of reach',
     lead: 'Klipowo is a bilingual site about short video. Polish first, because a practical version of this craft was thin in that language, and English as well, because the work itself is the same.',
@@ -64,7 +64,7 @@ const about = {
       {
         h2: 'Where the money comes from',
         paragraphs: [
-          'Links to Submagic are affiliate links. If you come from this site and buy a plan, we may earn a commission. It is not added to your price.',
+          'This site contains affiliate links to AI tools: Submagic, quso.ai, Klap and Revid.ai. If you follow a marked link and buy a plan, we may earn a commission. It is not added to your price.',
           'We don’t sell review placements and we don’t take fees to mention a product. There are no borrowed “success stories” here, because we didn’t collect any.',
         ],
       },

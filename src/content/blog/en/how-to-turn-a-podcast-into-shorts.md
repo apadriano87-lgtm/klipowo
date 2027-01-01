@@ -5,11 +5,12 @@ description: "How to turn a podcast into TikToks and Shorts: one idea per clip, 
 lang: en
 keyword: how to turn a podcast into shorts
 date: 2026-12-10
+updated: 2027-01-01
 category: tutorial
 motif: clips
 cover: "A podcast into shorts"
 coverAlt: "Illustration of a long recording bar cut into three short blocks with captions."
-disclosure: "#ad · affiliate links"
+disclosure: "#ad · affiliate links to AI tools"
 howto:
   - name: Pick one thought
     text: The clip has a start, a middle and an end. A fragment cut mid-sentence is a trailer, not a short.
@@ -72,6 +73,20 @@ To see suggestions on your own episode, [upload it to Submagic](https://submagic
 ## What not to promise under the clip
 
 I do not write “the best moment of the episode” if I cannot show that any way except by shouting. I do not write a result I do not have. And I do not pretend the clip replaces the episode. The description can say where the full thing is, if the full thing is public. The clip still has to stand without that link. Someone who does not tap it should still understand the thought.
+
+## Other AI tools for turning a podcast into shorts
+
+When choosing a tool, compare how its limit is counted: quso.ai counts credits for processed video time, while Klap counts generated clips. Watch every selected clip before you publish it.
+
+The descriptions below are based on the vendors’ public pricing pages. This page contains affiliate links; if you buy a plan through a marked link, we may earn a commission.
+
+### quso.ai: short clips from a long video
+
+<!-- partner-tool:en:quso -->
+
+### Klap: vertical shorts from long videos
+
+<!-- partner-tool:en:klap -->
 
 <p class="sources">Sources, December 2026: Submagic’s Magic Clips page (source length up to 3 hours, clip-length bands, 8 credits a run, export on a paid plan, the score as a hint rather than a promise of views). Check the numbers on their site the day you cut.</p>
 

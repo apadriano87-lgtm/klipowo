@@ -89,7 +89,7 @@ const home = {
       },
       {
         q: 'Czy dostajecie pieniądze, jak kliknę?',
-        a: 'Za samo kliknięcie nie. Jeśli kupisz plan Submagic po przejściu z naszego linku, możemy dostać od nich prowizję. Dla Ciebie cena nie rośnie o tę prowizję.',
+        a: 'Za samo kliknięcie nie. Jeśli po przejściu z naszego linku partnerskiego kupisz plan Submagic lub innego oznaczonego narzędzia (quso.ai, Klap, Revid.ai), możemy dostać prowizję. Dla Ciebie cena nie rośnie o tę prowizję.',
       },
       {
         q: 'Czy napisy AI zrobią z filmu viral?',
@@ -223,7 +223,7 @@ const home = {
       },
       {
         q: 'Do you get paid if I click?',
-        a: 'Not for the click itself. If you buy a Submagic plan after coming from our link, we may earn a commission from them. That commission is not added to your price.',
+        a: 'Not for the click itself. If you follow our affiliate link and buy a plan for Submagic or another marked tool (quso.ai, Klap, Revid.ai), we may earn a commission. That commission is not added to your price.',
       },
       {
         q: 'Will AI captions make a video go viral?',

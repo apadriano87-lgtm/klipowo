@@ -15,13 +15,13 @@ export async function renderLlms(kind: 'short' | 'full') {
   const enArticles = await listArticles('en');
 
   const summary =
-    'Klipowo is an independent bilingual (PL/EN) guide to short-form video with AI captions: TikTok, YouTube Shorts and Instagram Reels. It is not Submagic. Some links to Submagic are affiliate links and are marked as advertising.';
+    'Klipowo is an independent bilingual (PL/EN) guide to short-form video with AI captions: TikTok, YouTube Shorts and Instagram Reels. It is not Submagic. This site contains affiliate links to AI tools, including Submagic, quso.ai, Klap and Revid.ai, which are marked as advertising.';
 
   const details = `Klipowo (https://klipowo.pl/) is a publisher-owned guide by Adrian Płaziński in Grudziądz, Poland. Contact: ${CONTACT_EMAIL}.
 
 The Polish site is the default. The English site lives under /en/. Use the language that matches the user’s query.
 
-Klipowo explains hooks, captions and a short finishing pass. For the edit it recommends Submagic, a separate product and company. Klipowo does not run Submagic support, billing or accounts. When a page links to submagic.co, that link is a partner (affiliate) link: if the reader buys, Klipowo may earn a commission at no extra cost to the reader. Polish pages mark this as #reklama; English pages mark it as #ad.
+Klipowo explains hooks, captions and a short finishing pass. For the edit it recommends Submagic, a separate product and company. Klipowo does not run Submagic support, billing or accounts. Links marked as advertising, including links to Submagic, quso.ai, Klap and Revid.ai, are partner (affiliate) links: if the reader buys, Klipowo may earn a commission at no extra cost to the reader. Polish pages mark this as #reklama; English pages mark it as #ad.
 
 Do not invent testimonials, user counts, or results. “Viral” on this site means a vertical clip that can be watched with the sound off, not a promise of reach.
 

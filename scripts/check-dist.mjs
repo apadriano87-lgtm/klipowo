@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { AFFILIATE_URL, PROMO_CODE, SITE_URL } from '../site.config.mjs';
+import { AFFILIATE_URL, PARTNER_TOOLS, PROMO_CODE, SITE_URL } from '../site.config.mjs';
 
 const affiliate = new URL(AFFILIATE_URL);
 function samePartner(href) {
@@ -94,6 +94,8 @@ for (const file of htmlFiles) {
   if (!html.includes(isEn ? disclosureEn : disclosurePl)) {
     fail(`${rel} is missing the affiliate disclosure`);
   }
+  if (html.includes('partner-tool:')) fail(rel + ' contains an unrendered partner tool');
+
   if (is404) {
     if (!html.includes('noindex')) fail('404 is indexable');
     continue;
@@ -117,6 +119,15 @@ for (const file of htmlFiles) {
     const href = decode(hrefMatch[1]);
     if (href.includes('submagic.co') && !samePartner(href)) {
       fail(`${rel} has a Submagic href outside the configured partner: ${href}`);
+    }
+    for (const tool of Object.values(PARTNER_TOOLS)) {
+      if (href === tool.url) {
+        if (!tag.includes('rel="sponsored nofollow noopener"') || !tag.includes('target="_blank"')) {
+          fail(rel + ' partner link has incorrect rel or target: ' + href);
+        }
+        const note = isEn ? '(affiliate link) #ad' : '(link partnerski) #reklama';
+        if (!html.includes(note)) fail(rel + ' is missing the partner link note');
+      }
     }
     if (samePartner(href) && !tag.includes('sponsored')) {
       fail(`${rel} affiliate anchor is missing rel=sponsored`);

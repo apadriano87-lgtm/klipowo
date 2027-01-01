@@ -2386,3 +2386,29 @@ caption {
 .bx-card-media {
   flex-shrink: 0;
 }
+
+/* Additional AI tool affiliate cards in articles */
+.partner-tool {
+  margin: 1rem 0 2rem;
+  padding: 1.25rem;
+  background: #fff;
+  color: #201515;
+  border: 2px solid #ffe3d1;
+  border-top-color: #ff9a3c;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+
+.partner-tool > p:first-child {
+  margin-top: 0;
+}
+
+.partner-tool .partner-tool-source,
+.partner-tool .partner-line {
+  color: #201515;
+  font-size: 0.85rem;
+}
+
+.partner-tool .cta-block {
+  margin-top: 1rem;
+}
