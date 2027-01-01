@@ -1490,11 +1490,11 @@ caption {
 
 /* BleameX Ticker Ribbon */
 .bx-ticker {
-  background: #201515;
-  color: #ffffff;
+  background: #ffe3d1;
+  color: #201515;
   overflow: hidden;
-  border-top: 1px solid color-mix(in srgb, #ff7a1a 40%, #201515);
-  border-bottom: 1px solid color-mix(in srgb, #ff7a1a 40%, #201515);
+  border-top: 1px solid #ff9a3c;
+  border-bottom: 1px solid #ff9a3c;
   padding: 0.72rem 0;
 }
 
@@ -1515,14 +1515,14 @@ caption {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   white-space: nowrap;
-  color: #ffffff;
+  color: #201515;
 }
 
 .bx-ticker-dot {
   width: 7px;
   height: 7px;
   border-radius: 999px;
-  background: #ff7a1a;
+  background: #ff4f01;
   flex: none;
 }
 
@@ -2349,4 +2349,40 @@ caption {
 /* Keep sticky CTA pinned neatly at bottom so it doesn't float over hero covers */
 .sticky-cta {
   z-index: 45;
+}
+
+/* Full-width article hero with text and cover side by side on desktop */
+.article-hero.bx-article-hero {
+  width: 100%;
+  max-width: none;
+  grid-template-columns: minmax(0, 1fr);
+  margin-inline: auto;
+}
+
+.bx-article-hero-inner,
+.bx-article-cover-frame {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bx-article-cover-frame .article-cover {
+  border: 0;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+}
+
+@media (min-width: 900px) {
+  .article-hero.bx-article-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .bx-article-hero-inner h1 {
+    font-size: clamp(1.8rem, 2.5vw, 2.35rem);
+  }
+}
+
+.bx-card-media {
+  flex-shrink: 0;
 }
