@@ -85,6 +85,8 @@ Jeśli promujesz Rolkę jako reklamę, według cytowanego wyżej poradnika autom
 
 Napisy trzymają widza, ale to pierwszy kadr decyduje, czy w ogóle zostanie. Darmowy zestaw [50 hooków do krótkich filmów (PDF)](/50-hookow.pdf) pomoże Ci wymyślić otwarcie, a na [stronie głównej Klipowo](/) znajdziesz całą metodę krok po kroku.
 
+Nowość dla osób robiących napisy po polsku: [Telegram TinyASR](/blog/telegram-tinyasr/) rozpoznaje polską mowę bez internetu, choć sam nie stylizuje napisów.
+
 ## FAQ
 
 ### Czy Instagram dodaje napisy do Rolek po polsku?

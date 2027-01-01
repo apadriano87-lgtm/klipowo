@@ -65,6 +65,8 @@ I read Captions, VEED and Descript pricing on 21 December 2026 in separate piece
 
 <p class="sources">Sources, December 2026: Submagic’s pages on captions, Magic Clips and pricing (prices read on Klipowo on 6 December 2026), CapCut help cited in our pieces from this month, Canva’s auto-caption page. Captions, VEED and Descript prices sit in separate pieces dated 21 December 2026. No stars and no user counts.</p>
 
+If you are interested in free on-device transcription, also read about [Telegram TinyASR](/en/blog/telegram-tinyasr/), a speech-to-text model that works offline.
+
 ## FAQ
 
 ### Which app is the best?

@@ -91,6 +91,7 @@ Microsoft itself notes that a legible explanation is not the same as verified be
 
 ## Read next
 
+- [What will AI do in 2027? 15 predictions from the Microsoft AI chief](/en/blog/what-will-ai-do-in-2027/)
 - [Gemini 4 leak: what was stolen from Google and is your data safe?](/en/blog/gemini-4-leak/)
 - [OpenAI Skydive: what is it and how does ChatGPT use your computer?](/en/blog/openai-skydive/)
 - [YouTube Shorts and Canva: “Edit in Canva” and one-click publishing](/en/blog/youtube-shorts-canva/)

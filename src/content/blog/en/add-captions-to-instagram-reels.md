@@ -78,6 +78,8 @@ One 2026 guide notes that Meta's automatic captions for ads are generated only i
 
 Captions help people follow, but the opening line decides whether they stay. Our free [50 hooks for short videos (PDF)](/en/50-hooks.pdf) is a good place to start, and the whole workflow is on the [Klipowo homepage](/en/).
 
+A new option for transcription: [Telegram TinyASR](/en/blog/telegram-tinyasr/) turns speech into text offline, although it does not style captions itself.
+
 ## FAQ
 
 ### How do I add captions to a Reel after posting?

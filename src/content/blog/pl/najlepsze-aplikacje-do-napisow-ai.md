@@ -67,6 +67,8 @@ Cenniki Captions, VEED i Descript odczytałem 21 grudnia 2026 w osobnych tekstac
 
 <p class="sources">Źródła, grudzień 2026: strony Submagic o napisach, Magic Clips i cenniku (odczyt cen 6 grudnia 2026 na Klipowo), pomoc CapCut cytowana w naszych tekstach z tego miesiąca, strona Canva o auto caption. Cenniki Captions, VEED i Descript są w osobnych tekstach z 21 grudnia 2026. Bez gwiazdek i bez liczby użytkowników.</p>
 
+Jeśli interesuje Cię darmowa transkrypcja działająca na urządzeniu, przeczytaj też o [Telegram TinyASR](/blog/telegram-tinyasr/), modelu do zamiany mowy na tekst bez internetu.
+
 ## FAQ
 
 ### Która aplikacja jest najlepsza?

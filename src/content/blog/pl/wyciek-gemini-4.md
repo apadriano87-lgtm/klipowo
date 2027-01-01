@@ -76,6 +76,7 @@ Dla codziennej pracy z Gemini, ChatGPT czy narzędziami do wideo ta wiadomość 
 
 ## Co czytać dalej
 
+- [Co AI zrobi w 2027? 15 przewidywań szefa Microsoft AI](/blog/co-ai-zrobi-w-2027/)
 - [OpenAI Skydive: co to jest i jak ChatGPT obsługuje komputer?](/blog/openai-skydive/)
 - [Czy AI ze sobą rozmawia w nieznanym języku?](/blog/neuralese/)
 - [Edytory wideo AI 2026](/blog/edytory-wideo-ai-2026/)

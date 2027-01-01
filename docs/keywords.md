@@ -1,6 +1,6 @@
 # Keyword map
 
-Updated 31 December 2026. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
+Updated 1 January 2027. Intent is the job behind the query, not a search-volume figure. This site does not invent search volumes. Targets are the canonical Polish or English URL. Pairs are linked with hreflang. Do not start a second article on a query that already has a target here. The bare query “Submagic” targets the overview pages; reviews and pricing keep their own URLs.
 
 | Keyword | Language | Intent | Target |
 | --- | --- | --- | --- |
@@ -92,6 +92,22 @@ Updated 31 December 2026. Intent is the job behind the query, not a search-volum
 | ChatGPT computer use | en | news | /en/blog/openai-skydive/ |
 | Skydive free hour | en | news | /en/blog/openai-skydive/ |
 | Skydive vs Gemini computer use | en | news | /en/blog/openai-skydive/ |
+| Telegram TinyASR | pl | news | /blog/telegram-tinyasr/ |
+| TinyASR po polsku | pl | news | /blog/telegram-tinyasr/ |
+| transkrypcja mowy bez internetu | pl | news | /blog/telegram-tinyasr/ |
+| darmowa transkrypcja offline | pl | news | /blog/telegram-tinyasr/ |
+| Telegram TinyASR | en | news | /en/blog/telegram-tinyasr/ |
+| TinyASR Polish support | en | news | /en/blog/telegram-tinyasr/ |
+| offline speech to text free | en | news | /en/blog/telegram-tinyasr/ |
+| TinyASR Apache 2.0 | en | news | /en/blog/telegram-tinyasr/ |
+| co AI zrobi w 2027 | pl | news | /blog/co-ai-zrobi-w-2027/ |
+| przewidywania AI 2027 | pl | news | /blog/co-ai-zrobi-w-2027/ |
+| Mustafa Suleyman przewidywania 2027 | pl | news | /blog/co-ai-zrobi-w-2027/ |
+| prognozy AI na 2027 | pl | news | /blog/co-ai-zrobi-w-2027/ |
+| what will AI do in 2027 | en | news | /en/blog/what-will-ai-do-in-2027/ |
+| AI predictions 2027 | en | news | /en/blog/what-will-ai-do-in-2027/ |
+| Mustafa Suleyman 15 predictions 2027 | en | news | /en/blog/what-will-ai-do-in-2027/ |
+| Suleyman AI 2027 | en | news | /en/blog/what-will-ai-do-in-2027/ |
 | checklista przed publikacją TikToka | pl | checklist | /blog/checklista-przed-publikacja-tiktoka/ |
 | checklist before posting a TikTok | en | checklist | /en/blog/checklist-before-posting-a-tiktok/ |
 | bezpieczna strefa napisów TikTok | pl | guide | /blog/bezpieczna-strefa-napisow/ |

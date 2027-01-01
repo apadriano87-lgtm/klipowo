@@ -70,6 +70,7 @@ For everyday work with Gemini, ChatGPT or video tools, this news does not change
 
 ## Read next
 
+- [What will AI do in 2027? 15 predictions from the Microsoft AI chief](/en/blog/what-will-ai-do-in-2027/)
 - [OpenAI Skydive: what is it and how does ChatGPT use your computer?](/en/blog/openai-skydive/)
 - [Do AI agents talk to each other in a language humans don't understand?](/en/blog/neuralese/)
 - [AI video editors 2026](/en/blog/ai-video-editors-2026/)
