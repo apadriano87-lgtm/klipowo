@@ -1,10 +1,13 @@
 ---
-import { categoryIds, categoryMeta } from '../data/categories';
+import { categoryMeta, type Category } from '../data/categories';
 import { pages, type Lang } from '../data/site';
 import { blogCopy } from '../i18n/blog';
 import { ui } from '../i18n/ui';
 import { listArticles } from '../lib/articles';
+import { formatDate } from '../lib/format';
 import Base from '../layouts/Base.astro';
+import BleamexVisuals from './BleamexVisuals.astro';
+import Icon from './Icon.astro';
 import PostCard from './PostCard.astro';
 
 interface Props {
@@ -15,6 +18,18 @@ const { lang } = Astro.props;
 const t = blogCopy(lang);
 const labels = ui[lang];
 const articles = await listArticles(lang);
+const [featured, ...rest] = articles;
+
+const counts = {
+  all: articles.length,
+  trend: articles.filter((a) => a.category === 'trend').length,
+  tools: articles.filter((a) => a.category !== 'trend').length,
+  tutorial: articles.filter((a) => a.category === 'tutorial').length,
+  comparison: articles.filter((a) => a.category === 'comparison').length,
+  guide: articles.filter((a) => a.category === 'guide').length,
+};
+
+const subCategories: Category[] = ['tutorial', 'comparison', 'guide'];
 ---
 
 <Base
@@ -25,30 +40,94 @@ const articles = await listArticles(lang);
   pathEn={pages.blog.en}
   current="blog"
 >
-  <div class="wrap">
-    <header class="page-hero">
-      <p class="kicker">{t.kicker}</p>
-      <h1>{t.h1}</h1>
-      <p class="lead">{t.lead}</p>
-    </header>
-    <ul class="tool-row">
-      <li><a href={pages.hooks[lang]}>{t.toolHooks}</a></li>
-      <li><a href={pages.checklist[lang]}>{t.toolCheck}</a></li>
-      <li><a href={pages.templates[lang]}>{t.toolTemplates}</a></li>
-      <li><a href={lang === 'pl' ? '/50-hookow.pdf' : '/en/50-hooks.pdf'}>{t.toolPdf}</a></li>
-    </ul>
-    <div class="filters" data-filter-bar role="group" aria-label={t.filters}>
-      <button type="button" data-filter="all" data-hash="" aria-pressed="true">{labels.allPosts}</button>
-      {
-        categoryIds.map((id) => (
-          <button type="button" data-filter={id} data-hash={categoryMeta[lang][id].hash} aria-pressed="false">
-            {categoryMeta[lang][id].label}
-          </button>
-        ))
-      }
+  <section class="bx-blog-hero">
+    <div class="wrap bx-blog-hero-grid">
+      <div class="bx-blog-hero-copy">
+        <p class="kicker bx-kicker-pill">{t.kicker}</p>
+        <h1>{t.h1}</h1>
+        <p class="lead">{t.lead}</p>
+        <ul class="tool-row bx-tool-row">
+          <li><a href={pages.hooks[lang]}>{t.toolHooks}</a></li>
+          <li><a href={pages.checklist[lang]}>{t.toolCheck}</a></li>
+          <li><a href={pages.templates[lang]}>{t.toolTemplates}</a></li>
+          <li><a href={lang === 'pl' ? '/50-hookow.pdf' : '/en/50-hooks.pdf'}>{t.toolPdf}</a></li>
+        </ul>
+      </div>
+      <div class="bx-blog-hero-visual">
+        <BleamexVisuals variant="blog-hero-art" />
+      </div>
     </div>
-    <div class="post-list">
-      {articles.map((article, index) => <PostCard lang={lang} article={article} eager={index < 2} />)}
+    <BleamexVisuals variant="wave-to-bg" />
+  </section>
+
+  <div class="bx-ticker" aria-hidden="true">
+    <div class="bx-ticker-track">
+      {[...labels.tickerItems, ...labels.tickerItems].map((item) => (
+        <span class="bx-ticker-item">
+          <span class="bx-ticker-dot"></span>
+          {item}
+        </span>
+      ))}
+    </div>
+  </div>
+
+  <div class="wrap bx-blog-body">
+    <div class="filters bx-filters" data-filter-bar role="group" aria-label={t.filters}>
+      <button type="button" data-filter="all" data-hash="" aria-pressed="true">
+        <span>{labels.allPosts}</span>
+        <span class="bx-filter-count">{counts.all}</span>
+      </button>
+      <button type="button" data-filter="trend" data-hash={categoryMeta[lang].trend.hash} aria-pressed="false">
+        <span>{categoryMeta[lang].trend.label}</span>
+        <span class="bx-filter-count">{counts.trend}</span>
+      </button>
+      <button type="button" data-filter="tools" data-hash={t.toolsGroupHash} aria-pressed="false">
+        <span>{t.toolsGroup}</span>
+        <span class="bx-filter-count">{counts.tools}</span>
+      </button>
+      {subCategories.map((id) => (
+        <button type="button" data-filter={id} data-hash={categoryMeta[lang][id].hash} aria-pressed="false">
+          <span>{categoryMeta[lang][id].label}</span>
+          <span class="bx-filter-count">{counts[id]}</span>
+        </button>
+      ))}
+    </div>
+
+    {featured && (
+      <article class="bx-featured-card" data-category={featured.category}>
+        <a class="bx-featured-link" href={featured.path}>
+          <div class="bx-featured-media">
+            <img
+              class="post-cover"
+              src={featured.cover}
+              alt={featured.coverAlt}
+              width="1200"
+              height="630"
+              loading="eager"
+              decoding="async"
+            />
+            <span class="bx-badge bx-badge--accent">{t.featuredLabel}</span>
+          </div>
+          <div class="bx-featured-body">
+            <p class="meta-line">
+              <span class="chip">{categoryMeta[lang][featured.category].label}</span>
+              <time datetime={featured.date}>{formatDate(featured.date, lang)}</time>
+              <span class="bx-dot" aria-hidden="true">·</span>
+              <span class="bx-read-time"><Icon name="clock" />{featured.minutes} {labels.read}</span>
+            </p>
+            <h2>{featured.title}</h2>
+            <p class="lead">{featured.description}</p>
+            <span class="bx-featured-cta">
+              <span>{t.readArticle}</span>
+              <span class="bx-arrow" aria-hidden="true"><Icon name="arrow" /></span>
+            </span>
+          </div>
+        </a>
+      </article>
+    )}
+
+    <div class="post-list bx-post-grid">
+      {rest.map((article, index) => <PostCard lang={lang} article={article} eager={index < 2} />)}
     </div>
   </div>
 </Base>

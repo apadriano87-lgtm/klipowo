@@ -3,15 +3,19 @@ import { absolute, SITE_NAME } from '../config';
 import { categoryMeta, type Category } from '../data/categories';
 import { clipById, videoObject } from '../data/clips';
 import { pages, type Lang, type Post } from '../data/site';
+import { listArticles, type ArticleCard } from '../lib/articles';
 import type { FaqItem } from '../lib/faq';
 import type { Heading } from '../lib/headings';
 import { ogFromCover } from '../lib/covers';
 import { ui } from '../i18n/ui';
 import { formatDate, seoTitle } from '../lib/format';
 import Base from '../layouts/Base.astro';
+import BleamexVisuals from './BleamexVisuals.astro';
 import CtaLink from './CtaLink.astro';
 import Icon from './Icon.astro';
+import Logo from './Logo.astro';
 import PhoneClip from './PhoneClip.astro';
+import PostCard from './PostCard.astro';
 import ShareBar from './ShareBar.astro';
 import StickyCta from './StickyCta.astro';
 
@@ -46,6 +50,12 @@ const category: Category = post.category;
 const cat = categoryMeta[lang][category];
 const clip = clipById(post.clip?.[lang] ?? '');
 const modified = updated || post.date;
+
+const allArticles = await listArticles(lang);
+const byPath = new Map(allArticles.map((item) => [item.path, item]));
+const relatedCards: ArticleCard[] = relatedLinks
+  .map((item) => byPath.get(item.path))
+  .filter((item): item is ArticleCard => Boolean(item));
 
 const articleLd = {
   '@context': 'https://schema.org',
@@ -139,35 +149,45 @@ const jsonLd = [articleLd, breadcrumbLd, faqLd, howtoLd, videoLd].filter(Boolean
         <li aria-current="page">{copy.title}</li>
       </ol>
     </nav>
-    <header class="article-hero">
-      <p class="kicker">{cat.label}</p>
-      <h1>{copy.title}</h1>
-      {disclosure && <p class="post-disclosure">{disclosure}</p>}
-      <p class="meta-line">
-        <time datetime={post.date}>{formatDate(post.date, lang)}</time>
-        {updated && updated !== post.date && (
-          <>
-            {' · '}
-            {t.updated} <time datetime={updated}>{formatDate(updated, lang)}</time>
-          </>
-        )}
-        {post.minutes > 0 && (
-          <>
-            {' · '}
-            <Icon name="clock" />
-            {post.minutes} {t.read}
-          </>
-        )}
-        {' · '}
-        <span translate="no">{SITE_NAME}</span>
-      </p>
-      <p class="lead">{copy.description}</p>
-      <img class="article-cover" src={copy.cover} alt={copy.coverAlt} width="1200" height="630" />
+
+    <header class="article-hero bx-article-hero">
+      <BleamexVisuals variant="cta-blob" />
+      <div class="bx-article-hero-inner">
+        <p class="kicker bx-kicker-pill">{cat.label}</p>
+        <h1>{copy.title}</h1>
+        <p class="lead">{copy.description}</p>
+        <div class="bx-article-meta-bar">
+          <p class="meta-line">
+            <time datetime={post.date}>{formatDate(post.date, lang)}</time>
+            {updated && updated !== post.date && (
+              <>
+                <span class="bx-dot" aria-hidden="true">·</span>
+                <span>{t.updated}: <time datetime={updated}>{formatDate(updated, lang)}</time></span>
+              </>
+            )}
+            <span class="bx-dot" aria-hidden="true">·</span>
+            <span class="bx-read-time"><Icon name="clock" />{post.minutes} {t.read}</span>
+          </p>
+          {disclosure && <p class="post-disclosure bx-disclosure-pill">{disclosure}</p>}
+        </div>
+      </div>
+      <figure class="bx-article-cover-frame">
+        <img
+          class="article-cover"
+          src={copy.cover}
+          alt={copy.coverAlt}
+          width="1200"
+          height="630"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
     </header>
+
     <div class="reading">
       {
         headings.length > 2 && (
-          <nav class="toc" aria-label={t.toc}>
+          <nav class="toc bx-toc" aria-label={t.toc}>
             <p class="toc-label">{t.toc}</p>
             <ol>
               {headings
@@ -195,36 +215,76 @@ const jsonLd = [articleLd, breadcrumbLd, faqLd, howtoLd, videoLd].filter(Boolean
             </div>
           )
         }
-        <article class="prose">
+        <article class="prose bx-prose">
           <slot />
         </article>
+
         <ShareBar lang={lang} path={copy.path} title={copy.title} />
-        {
-          relatedLinks.length > 0 && (
-            <aside class="related">
-              <h2>{t.related}</h2>
-              <ul>
-                {relatedLinks.map((item) => (
-                  <li>
-                    <a href={item.path}>
-                      <span>{item.title}</span>
-                      <small>
-                        <time datetime={item.date}>{formatDate(item.date, lang)}</time>
-                      </small>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          )
-        }
-        <aside class="end-cta">
+
+        <aside class="bx-author-box" aria-label={t.editorialName}>
+          <div class="bx-author-mark" aria-hidden="true">
+            <Logo />
+          </div>
+          <div class="bx-author-copy">
+            <p class="bx-author-name">{t.editorialName}</p>
+            <p class="fine">{t.editorialBio}</p>
+            <p class="bx-author-links">
+              <a href={pages.about[lang]}>{t.aboutUsLink}</a>
+              <span aria-hidden="true">·</span>
+              <a href={pages.blog[lang]}>{t.backToBlog}</a>
+            </p>
+          </div>
+        </aside>
+
+        <aside class="end-cta bx-cta-card">
+          <BleamexVisuals variant="cta-blob" />
           <h2>{t.endCtaTitle}</h2>
           <p class="fine">{t.endCtaText}</p>
           <CtaLink lang={lang} id={`end-${post.key}`} meta />
         </aside>
+
+        <div class="bx-back-wrap">
+          <a class="bx-back-link" href={pages.blog[lang]}>
+            <span class="bx-arrow bx-arrow--left" aria-hidden="true"><Icon name="arrow" /></span>
+            <span>{t.backToBlog}</span>
+          </a>
+        </div>
       </div>
     </div>
+
+    {
+      relatedCards.length > 0 ? (
+        <aside class="bx-related-section">
+          <div class="bx-related-head">
+            <h2>{t.related}</h2>
+            <a class="bx-pill-link" href={pages.blog[lang]}>{t.seeAllPosts}</a>
+          </div>
+          <div class="post-list bx-post-grid">
+            {relatedCards.map((item) => (
+              <PostCard lang={lang} article={item} headingLevel="h3" />
+            ))}
+          </div>
+        </aside>
+      ) : (
+        relatedLinks.length > 0 && (
+          <aside class="related">
+            <h2>{t.related}</h2>
+            <ul>
+              {relatedLinks.map((item) => (
+                <li>
+                  <a href={item.path}>
+                    <span>{item.title}</span>
+                    <small>
+                      <time datetime={item.date}>{formatDate(item.date, lang)}</time>
+                    </small>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )
+      )
+    }
   </div>
   <StickyCta lang={lang} id={`sticky-${post.key}`} />
 </Base>

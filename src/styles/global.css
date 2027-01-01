@@ -1419,3 +1419,934 @@ caption {
     grid-template-columns: 1fr 1fr 1fr;
   }
 }
+
+/* ==========================================================================
+   BleameX Paid Template Adaptation — Klipowo Brand Palette Only
+   Palette: #FF4F01, #FF7A1A, #FF9A3C, #FFE3D1, #F6F6F8, #FFFFFF, #201515
+   ========================================================================== */
+
+:root {
+  --orange-light: #ff9a3c;
+  --bx-radius-sm: 14px;
+  --bx-radius-md: 22px;
+  --bx-radius-lg: 30px;
+  --bx-shadow-soft: 0 14px 34px color-mix(in srgb, #201515 7%, transparent);
+  --bx-shadow-hover: 0 22px 44px color-mix(in srgb, #ff4f01 13%, transparent);
+  --bx-border-soft: 1px solid color-mix(in srgb, #ff9a3c 38%, #ffe3d1);
+}
+
+/* Kicker pill */
+.bx-kicker-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: fit-content;
+  padding: 0.34rem 0.85rem;
+  border-radius: 999px;
+  background: #ffe3d1;
+  color: #201515;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.bx-kicker-pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #ff4f01;
+  flex: none;
+}
+
+.bx-kicker-pill--white {
+  background: #ffffff;
+}
+
+/* Wave section dividers */
+.bx-wave-wrap {
+  line-height: 0;
+  overflow: hidden;
+}
+
+.bx-wave-on-surface {
+  background: #ffffff;
+}
+
+.bx-wave-on-bg {
+  background: #f6f6f8;
+}
+
+.bx-wave-on-peach {
+  background: #ffe3d1;
+}
+
+.bx-wave {
+  width: 100%;
+  height: clamp(26px, 3.4vw, 52px);
+  display: block;
+}
+
+/* BleameX Ticker Ribbon */
+.bx-ticker {
+  background: #201515;
+  color: #ffffff;
+  overflow: hidden;
+  border-top: 1px solid color-mix(in srgb, #ff7a1a 40%, #201515);
+  border-bottom: 1px solid color-mix(in srgb, #ff7a1a 40%, #201515);
+  padding: 0.72rem 0;
+}
+
+.bx-ticker-track {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  width: max-content;
+  animation: bx-marquee 32s linear infinite;
+}
+
+.bx-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #ffffff;
+}
+
+.bx-ticker-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #ff7a1a;
+  flex: none;
+}
+
+@keyframes bx-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bx-ticker-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
+    padding-inline: 1rem;
+    gap: 0.85rem 1.4rem;
+  }
+}
+
+/* Homepage Hero Enhancement */
+.bx-home-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, #ffffff 0%, #f6f6f8 58%, #ffe3d1 100%);
+}
+
+.bx-hero-ai-note {
+  margin-top: -0.15rem;
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.bx-hero-ai-note a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, #ffe3d1 65%, #ffffff);
+  border: 1px solid #ffe3d1;
+  text-decoration: none;
+  color: #201515;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.bx-hero-ai-note a:hover {
+  border-color: #ff7a1a;
+  background: #ffe3d1;
+}
+
+.bx-hero-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0.5rem;
+}
+
+.bx-hero-blob {
+  position: absolute;
+  inset: -14% -16%;
+  width: 132%;
+  height: 128%;
+  max-width: none;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bx-hero-stage > .device {
+  position: relative;
+  z-index: 1;
+}
+
+/* Pill links & animated arrows (BleameX animate-arrow) */
+.bx-pill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 1rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1.5px solid #ffe3d1;
+  color: #201515;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  min-height: 40px;
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.bx-pill-link:hover {
+  border-color: #ff4f01;
+  background: #ffe3d1;
+  transform: translateY(-1px);
+}
+
+.bx-arrow {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 180ms ease;
+}
+
+.bx-arrow .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.bx-arrow--left {
+  transform: rotate(180deg);
+}
+
+/* Homepage Latest Posts Section */
+.bx-latest-section {
+  background: #ffffff;
+}
+
+.bx-latest-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.bx-latest-head .section-head {
+  margin-bottom: 0;
+}
+
+.bx-latest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.bx-latest-footer {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.bx-see-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px color-mix(in srgb, #ff4f01 24%, transparent);
+}
+
+.bx-see-all:hover .bx-arrow {
+  transform: translateX(4px);
+}
+
+/* BleameX Card Grid & Article Card */
+.bx-post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 1.35rem;
+}
+
+.bx-card {
+  background: #ffffff;
+  border: var(--bx-border-soft);
+  border-radius: var(--bx-radius-md);
+  overflow: hidden;
+  box-shadow: var(--bx-shadow-soft);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.bx-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--bx-shadow-hover);
+  border-color: #ff9a3c;
+}
+
+.bx-card[hidden] {
+  display: none;
+}
+
+.bx-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.bx-card-media {
+  position: relative;
+  overflow: hidden;
+  background: #ffe3d1;
+  aspect-ratio: 1200 / 630;
+}
+
+.bx-card-media .post-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 360ms ease;
+}
+
+.bx-card:hover .bx-card-media .post-cover {
+  transform: scale(1.04);
+}
+
+.bx-badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #201515;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  box-shadow: 0 4px 12px color-mix(in srgb, #201515 12%, transparent);
+}
+
+.bx-badge--accent {
+  background: #ff4f01;
+  color: #ffffff;
+}
+
+.bx-card .post-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.6rem;
+  padding: 1.15rem 1.25rem 1.25rem;
+}
+
+.bx-card .meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.bx-read-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+}
+
+.bx-read-time .icon {
+  width: 14px;
+  height: 14px;
+  color: #ff7a1a;
+}
+
+.bx-dot {
+  color: #ff9a3c;
+  font-weight: 700;
+}
+
+.bx-card-title {
+  font-size: 1.14rem;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #201515;
+}
+
+.bx-card-desc {
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bx-card-more {
+  margin-top: auto;
+  padding-top: 0.45rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #ff4f01;
+}
+
+.bx-card:hover .bx-card-more .bx-arrow {
+  transform: translateX(4px);
+}
+
+/* Blog Index Hero (BleameX editorial banner) */
+.bx-blog-hero {
+  background: linear-gradient(145deg, #ffffff 0%, #ffe3d1 100%);
+  padding-top: clamp(2rem, 4vw, 3.2rem);
+  overflow: hidden;
+}
+
+.bx-blog-hero-grid {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (min-width: 860px) {
+  .bx-blog-hero-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+    gap: 2.5rem;
+  }
+}
+
+.bx-blog-hero-copy {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.bx-blog-hero-copy h1 {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.bx-blog-hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.bx-blog-art {
+  width: min(100%, 440px);
+  height: auto;
+}
+
+.bx-tool-row {
+  margin-top: 0.25rem;
+}
+
+.bx-tool-row a {
+  background: #ffffff;
+  border-color: color-mix(in srgb, #ff9a3c 45%, #ffe3d1);
+  border-radius: 999px;
+}
+
+.bx-tool-row a:hover {
+  border-color: #ff4f01;
+  background: #ffe3d1;
+}
+
+/* Blog Index Body & Filters */
+.bx-blog-body {
+  padding-block: 2rem 3.5rem;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.bx-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.bx-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid #ffe3d1;
+  background: #ffffff;
+  color: #201515;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  min-height: 42px;
+  transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.bx-filters button:hover {
+  border-color: #ff7a1a;
+  background: #ffe3d1;
+}
+
+.bx-filters button[aria-pressed="true"] {
+  background: #ff4f01;
+  border-color: #ff4f01;
+  color: #ffffff;
+}
+
+.bx-filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.45rem;
+  height: 1.45rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #ffe3d1;
+  color: #201515;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.bx-filters button[aria-pressed="true"] .bx-filter-count {
+  background: color-mix(in srgb, #ffffff 22%, #ff4f01);
+  color: #ffffff;
+}
+
+/* Featured Latest Post Card (BleameX collage hero card) */
+.bx-featured-card {
+  background: #ffffff;
+  border: 1.5px solid #ffe3d1;
+  border-radius: var(--bx-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--bx-shadow-soft);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.bx-featured-card[hidden] {
+  display: none;
+}
+
+.bx-featured-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--bx-shadow-hover);
+  border-color: #ff9a3c;
+}
+
+.bx-featured-link {
+  display: grid;
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (min-width: 860px) {
+  .bx-featured-link {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+}
+
+.bx-featured-media {
+  position: relative;
+  overflow: hidden;
+  background: #ffe3d1;
+  aspect-ratio: 1200 / 630;
+  align-self: center;
+}
+
+.bx-featured-media .post-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.bx-featured-card:hover .bx-featured-media .post-cover {
+  transform: scale(1.035);
+}
+
+.bx-featured-body {
+  padding: clamp(1.35rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.bx-featured-body h2 {
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+
+.bx-featured-body .lead {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.bx-featured-cta {
+  margin-top: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  background: #ffe3d1;
+  color: #201515;
+  font-weight: 800;
+  font-size: 0.92rem;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.bx-featured-card:hover .bx-featured-cta {
+  background: #ff4f01;
+  color: #ffffff;
+}
+
+.bx-featured-card:hover .bx-featured-cta .bx-arrow {
+  transform: translateX(4px);
+}
+
+/* Homepage Icon Medallions & BleameX Cards */
+.bx-icon-medallion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffe3d1 0%, color-mix(in srgb, #ff9a3c 35%, #ffffff) 100%);
+  border: 1px solid #ffe3d1;
+  margin-bottom: 0.65rem;
+}
+
+.bx-benefit-cards li,
+.bx-step-card,
+.bx-uses li {
+  border-radius: var(--bx-radius-md);
+  box-shadow: var(--bx-shadow-soft);
+  border: var(--bx-border-soft);
+  background: #ffffff;
+}
+
+.bx-step-card .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #ffe3d1;
+  color: #ff4f01;
+  font-weight: 800;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.bx-cta-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--bx-radius-lg);
+  border: 1.5px solid #ffe3d1;
+  box-shadow: var(--bx-shadow-soft);
+}
+
+.bx-cta-card > *:not(.bx-cta-blob) {
+  position: relative;
+  z-index: 1;
+}
+
+.bx-cta-blob {
+  position: absolute;
+  right: -30px;
+  top: -28px;
+  width: 240px;
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* BleameX FAQ accordion polish */
+.bx-faq details {
+  border: 1px solid #ffe3d1;
+  border-radius: 18px !important;
+  margin-bottom: 0.7rem;
+  box-shadow: 0 6px 18px color-mix(in srgb, #201515 4%, transparent);
+  overflow: hidden;
+}
+
+.bx-faq details[open] {
+  border-color: #ff9a3c;
+}
+
+/* Post Page — BleameX Editorial Hero, Cover Frame, TOC, Prose, Author Box, Related Grid */
+.bx-article-hero {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: var(--bx-border-soft);
+  border-radius: var(--bx-radius-lg);
+  padding: clamp(1.35rem, 3.2vw, 2.5rem);
+  margin: 1rem 0 2rem;
+  box-shadow: var(--bx-shadow-soft);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.bx-article-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.85rem;
+  max-width: 78ch;
+}
+
+.bx-article-hero-inner h1 {
+  font-size: clamp(1.8rem, 3.8vw, 2.75rem);
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+}
+
+.bx-article-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.2rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid #ffe3d1;
+}
+
+.bx-disclosure-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: #f6f6f8;
+  border: 1px solid #ffe3d1;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.bx-article-cover-frame {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  border-radius: var(--bx-radius-md);
+  overflow: hidden;
+  border: 1px solid #ffe3d1;
+  background: #ffe3d1;
+}
+
+.bx-article-cover-frame .article-cover {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+/* Sticky TOC Card */
+.bx-toc {
+  background: #ffffff;
+  border: var(--bx-border-soft);
+  border-radius: var(--bx-radius-md);
+  padding: 1.15rem 1.2rem;
+  box-shadow: var(--bx-shadow-soft);
+}
+
+.bx-toc .toc-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #ff4f01;
+  margin-bottom: 0.65rem;
+}
+
+.bx-toc ol {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.bx-toc a {
+  display: block;
+  padding: 0.22rem 0 0.22rem 0.65rem;
+  border-left: 2px solid #ffe3d1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  color: var(--muted);
+  transition: border-color 140ms ease, color 140ms ease;
+}
+
+.bx-toc a:hover {
+  border-left-color: #ff4f01;
+  color: #201515;
+}
+
+/* Enhanced Editorial Prose */
+.bx-prose blockquote {
+  position: relative;
+  margin: 1.5rem 0;
+  padding: 1.15rem 1.35rem 1.15rem 1.5rem;
+  border-left: 4px solid #ff4f01;
+  border-radius: 0 18px 18px 0;
+  background: linear-gradient(135deg, color-mix(in srgb, #ffe3d1 55%, #ffffff), #ffffff);
+  color: #201515;
+}
+
+.bx-prose h2 {
+  padding-top: 0.5rem;
+  border-top: 1px solid color-mix(in srgb, #ffe3d1 70%, transparent);
+}
+
+.bx-prose h2:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.bx-prose table {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #ffe3d1;
+  background: #ffffff;
+}
+
+.bx-prose th {
+  background: #ffe3d1;
+  color: #201515;
+}
+
+/* Author / Editorial Box */
+.bx-author-box {
+  margin-top: 2rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: var(--bx-radius-md);
+  background: #ffffff;
+  border: var(--bx-border-soft);
+  box-shadow: var(--bx-shadow-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+}
+
+.bx-author-mark {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 0.9rem;
+  border-radius: 16px;
+  background: #ffe3d1;
+  flex: none;
+}
+
+.bx-author-copy {
+  flex: 1;
+  min-width: 220px;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.bx-author-name {
+  font-weight: 800;
+  font-size: 1rem;
+  color: #201515;
+}
+
+.bx-author-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.bx-author-links a {
+  color: #ff4f01;
+  text-decoration: none;
+}
+
+.bx-author-links a:hover {
+  text-decoration: underline;
+}
+
+/* Back to blog link */
+.bx-back-wrap {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.bx-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: #201515;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1.5px solid #ffe3d1;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.bx-back-link:hover {
+  border-color: #ff4f01;
+  background: #ffe3d1;
+}
+
+.bx-back-link:hover .bx-arrow--left {
+  transform: rotate(180deg) translateX(4px);
+}
+
+/* Related Posts Visual Grid */
+.bx-related-section {
+  margin: 2.5rem 0 3.25rem;
+  padding-top: 2rem;
+  border-top: 1.5px solid #ffe3d1;
+}
+
+.bx-related-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.35rem;
+}
+
+.bx-related-head h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+}
+
+/* Keep sticky CTA pinned neatly at bottom so it doesn't float over hero covers */
+.sticky-cta {
+  z-index: 45;
+}

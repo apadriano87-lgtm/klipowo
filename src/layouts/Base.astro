@@ -205,17 +205,23 @@ const blocks = noindex ? [] : [organizationLd, websiteLd, webPage, ...jsonLd];
           });
           cards.forEach((card) => {
             if (!(card instanceof HTMLElement)) return;
-            const show = value === 'all' || card.dataset.category === value;
+            const cat = card.dataset.category ?? '';
+            const show =
+              value === 'all' ||
+              (value === 'tools' ? cat !== 'trend' : cat === value);
             card.hidden = !show;
           });
         };
         bar.addEventListener('click', (event) => {
-          const target = event.target;
+          const raw = event.target;
+          if (!(raw instanceof Element)) return;
+          const target = raw.closest('button[data-filter]');
           if (!(target instanceof HTMLButtonElement) || !target.dataset.filter) return;
           const value = target.dataset.filter;
           apply(value);
           const hash = target.dataset.hash;
           if (hash) history.replaceState(null, '', `#${hash}`);
+          else history.replaceState(null, '', location.pathname);
         });
         const initial = location.hash.replace('#', '');
         const match = [...bar.querySelectorAll('[data-filter]')].find(
